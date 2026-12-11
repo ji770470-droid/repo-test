@@ -1,0 +1,290 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bad2d40ff2d3ab5c3de228486f3b028b, type: 3}
+  m_Name: InputGlyphSet_PlayStation
+  m_EditorClassIdentifier:
+  deviceType: 2
+  spriteAsset: {fileID: 11400000, guid: 8d3bbdbd38a51d948b8b3b83aa183ef5, type: 2}
+  spriteAssetName: InputGlyphs_PlayStation
+  entries:
+  - glyphName: controller_playstation1
+    sprite: {fileID: 21300000, guid: 56b6b4b7a883b154d92da67eca5c7689, type: 2}
+  - glyphName: controller_playstation2
+    sprite: {fileID: 21300000, guid: f3d6f780286c54f42a188efaec62b96b, type: 2}
+  - glyphName: controller_playstation3
+    sprite: {fileID: 21300000, guid: d572abcb3a14e8c479bb221a42e3b084, type: 2}
+  - glyphName: controller_playstation4
+    sprite: {fileID: 21300000, guid: 53926bcf80e3da04d973e222d3783387, type: 2}
+  - glyphName: controller_playstation5
+    sprite: {fileID: 21300000, guid: 6ba05d17d34f61a44a5eb81088545f29, type: 2}
+  - glyphName: playstation_button_analog
+    sprite: {fileID: 21300000, guid: fa22ab57a01cb2a4a92e152b256c9066, type: 2}
+  - glyphName: playstation_button_analog_outline
+    sprite: {fileID: 21300000, guid: d3c336973d7d85a48b27b5da404c5caa, type: 2}
+  - glyphName: playstation_button_circle
+    sprite: {fileID: 21300000, guid: b81015ed6c28d1a478146a7925e346a8, type: 2}
+  - glyphName: playstation_button_circle_outline
+    sprite: {fileID: 21300000, guid: 48103958d7745fa47bef8edd0d8d9638, type: 2}
+  - glyphName: playstation_button_color_circle
+    sprite: {fileID: 21300000, guid: 8fb01c0be30088f4aa5410ffb2d1b135, type: 2}
+  - glyphName: playstation_button_color_circle_outline
+    sprite: {fileID: 21300000, guid: 379b66bd0b4e72e4d82d7289f46e2419, type: 2}
+  - glyphName: playstation_button_color_cross
+    sprite: {fileID: 21300000, guid: 95a7ad15243796b4e8237a13e9a6e2a1, type: 2}
+  - glyphName: playstation_button_color_cross_outline
+    sprite: {fileID: 21300000, guid: 6884ad08277732f42ade64264abf4b4d, type: 2}
+  - glyphName: playstation_button_color_square
+    sprite: {fileID: 21300000, guid: e60be9932c8660c40a13a91061b08104, type: 2}
+  - glyphName: playstation_button_color_square_outline
+    sprite: {fileID: 21300000, guid: 7ee516f9f8cec38438224efdbade81a8, type: 2}
+  - glyphName: playstation_button_color_triangle
+    sprite: {fileID: 21300000, guid: 7f934ce1c96f4134f98826a8016975b7, type: 2}
+  - glyphName: playstation_button_color_triangle_outline
+    sprite: {fileID: 21300000, guid: 3205d3ee486fe504fb7dd4ccbab6c6bc, type: 2}
+  - glyphName: playstation_button_cross
+    sprite: {fileID: 21300000, guid: a8115ea9baf1d0a44b2a312ec3c8cbc5, type: 2}
+  - glyphName: playstation_button_cross_outline
+    sprite: {fileID: 21300000, guid: 6587a72e10ace0a41b64cb1066e8dc81, type: 2}
+  - glyphName: playstation_button_l3
+    sprite: {fileID: 21300000, guid: 791ff5b0c0483f14f804144adebe0b7e, type: 2}
+  - glyphName: playstation_button_l3_outline
+    sprite: {fileID: 21300000, guid: 5023dcd464be007458175c87a8198f67, type: 2}
+  - glyphName: playstation_button_r3
+    sprite: {fileID: 21300000, guid: 1d5d400d870277245a73eef0ba4cbf95, type: 2}
+  - glyphName: playstation_button_r3_outline
+    sprite: {fileID: 21300000, guid: ce244ce36ba477c4d812a5b050c9bc65, type: 2}
+  - glyphName: playstation_button_square
+    sprite: {fileID: 21300000, guid: e353656ca9b319041999a51e18aafff6, type: 2}
+  - glyphName: playstation_button_square_outline
+    sprite: {fileID: 21300000, guid: a310145bedfbd5149ab6af8f15e48fe1, type: 2}
+  - glyphName: playstation_button_triangle
+    sprite: {fileID: 21300000, guid: c57ea7607803bdb42a5fb093176c5766, type: 2}
+  - glyphName: playstation_button_triangle_outline
+    sprite: {fileID: 21300000, guid: 8da57a6c86ea84340bcc7e695254dfa4, type: 2}
+  - glyphName: playstation_dpad
+    sprite: {fileID: 21300000, guid: ab3418c8d48e37d42a518e21b06e6f7c, type: 2}
+  - glyphName: playstation_dpad_all
+    sprite: {fileID: 21300000, guid: daf8a7bf2bd3c434697de580707459a9, type: 2}
+  - glyphName: playstation_dpad_down
+    sprite: {fileID: 21300000, guid: 74750f3a75e460f4bb38abe71d0bfec7, type: 2}
+  - glyphName: playstation_dpad_down_outline
+    sprite: {fileID: 21300000, guid: 362ed5803a9bca04db17bc5cb59cf2b2, type: 2}
+  - glyphName: playstation_dpad_horizontal
+    sprite: {fileID: 21300000, guid: b9a6e9a40f5fa1a408b3ee738d07c784, type: 2}
+  - glyphName: playstation_dpad_horizontal_outline
+    sprite: {fileID: 21300000, guid: ae63ad61245c59f43a3596e87f6326c4, type: 2}
+  - glyphName: playstation_dpad_left
+    sprite: {fileID: 21300000, guid: 2ff2455e6fac9934ba54cf95ccf9e4c8, type: 2}
+  - glyphName: playstation_dpad_left_outline
+    sprite: {fileID: 21300000, guid: afc0d26d4dea0054fa8d3335557f6309, type: 2}
+  - glyphName: playstation_dpad_none
+    sprite: {fileID: 21300000, guid: 256254c6d67f69241912c6a7e03a159c, type: 2}
+  - glyphName: playstation_dpad_right
+    sprite: {fileID: 21300000, guid: 642ae4be6eaa63a4098b754b2d2082dc, type: 2}
+  - glyphName: playstation_dpad_right_outline
+    sprite: {fileID: 21300000, guid: 27f107bc7693f3942b0a9097ffb954e9, type: 2}
+  - glyphName: playstation_dpad_up
+    sprite: {fileID: 21300000, guid: fc9b2cc9415ff494daf29c1c9b90151e, type: 2}
+  - glyphName: playstation_dpad_up_outline
+    sprite: {fileID: 21300000, guid: ae8d32bcea47f81438aa9399f933ce46, type: 2}
+  - glyphName: playstation_dpad_vertical
+    sprite: {fileID: 21300000, guid: bfaac08451fefdb4ca3432c2a973985f, type: 2}
+  - glyphName: playstation_dpad_vertical_outline
+    sprite: {fileID: 21300000, guid: e3e420b31eaa0d24487d6e169e2ec238, type: 2}
+  - glyphName: playstation_stick_l
+    sprite: {fileID: 21300000, guid: 033c7dff777b7bc4791edee90dbab5f5, type: 2}
+  - glyphName: playstation_stick_l_down
+    sprite: {fileID: 21300000, guid: bcaa828a0484d5841ab50cba5c65e831, type: 2}
+  - glyphName: playstation_stick_l_horizontal
+    sprite: {fileID: 21300000, guid: 74fcbeaa41327ab42ad0af5a061175a1, type: 2}
+  - glyphName: playstation_stick_l_left
+    sprite: {fileID: 21300000, guid: 97585c85ca674d349b87441f366b471b, type: 2}
+  - glyphName: playstation_stick_l_press
+    sprite: {fileID: 21300000, guid: e99d8e21c65018e40898715d17900754, type: 2}
+  - glyphName: playstation_stick_l_right
+    sprite: {fileID: 21300000, guid: 25302016ff058e444b83bcfbf928e4d6, type: 2}
+  - glyphName: playstation_stick_l_up
+    sprite: {fileID: 21300000, guid: dc597d4d12459e749b760c40e8e1d03d, type: 2}
+  - glyphName: playstation_stick_l_vertical
+    sprite: {fileID: 21300000, guid: a9556c347bc455547beade641c062e30, type: 2}
+  - glyphName: playstation_stick_r
+    sprite: {fileID: 21300000, guid: 43e2db0d9b0be314dae12da74e153499, type: 2}
+  - glyphName: playstation_stick_r_down
+    sprite: {fileID: 21300000, guid: 1974dcc7fc27a8e4eb21c3d4ebc16d00, type: 2}
+  - glyphName: playstation_stick_r_horizontal
+    sprite: {fileID: 21300000, guid: c6c5ae0839602524b8346d0698e9f3e1, type: 2}
+  - glyphName: playstation_stick_r_left
+    sprite: {fileID: 21300000, guid: 9de5ce5b7a591864287087b85e90825d, type: 2}
+  - glyphName: playstation_stick_r_press
+    sprite: {fileID: 21300000, guid: 92d58b7e96b18c54a88a7f22ef36711e, type: 2}
+  - glyphName: playstation_stick_r_right
+    sprite: {fileID: 21300000, guid: f12c20edcea88c343b5dff71c1b99995, type: 2}
+  - glyphName: playstation_stick_r_up
+    sprite: {fileID: 21300000, guid: 76d304e3d8dc1764188be3f534879015, type: 2}
+  - glyphName: playstation_stick_r_vertical
+    sprite: {fileID: 21300000, guid: 6e8a4b2819269d847b1d7aa6b8d0a10e, type: 2}
+  - glyphName: playstation_stick_side_l
+    sprite: {fileID: 21300000, guid: 1d8b150704992a847bc1bce97a76619d, type: 2}
+  - glyphName: playstation_stick_side_r
+    sprite: {fileID: 21300000, guid: fa8f36abf5f00de4cb149fd749b0cd7c, type: 2}
+  - glyphName: playstation_stick_top_l
+    sprite: {fileID: 21300000, guid: 2906822c1d8638e499c22fc87d37991a, type: 2}
+  - glyphName: playstation_stick_top_r
+    sprite: {fileID: 21300000, guid: 457fc76792be34a4987ea32d6719f779, type: 2}
+  - glyphName: playstation_trigger_l1
+    sprite: {fileID: 21300000, guid: bcf00e66651ee104e8a61a2924dc9d18, type: 2}
+  - glyphName: playstation_trigger_l1_alternative
+    sprite: {fileID: 21300000, guid: 66f99232d1185d1498c1260aa282a559, type: 2}
+  - glyphName: playstation_trigger_l1_alternative_outline
+    sprite: {fileID: 21300000, guid: b4231be3a3c73be4e8748e91fddfc7cd, type: 2}
+  - glyphName: playstation_trigger_l1_outline
+    sprite: {fileID: 21300000, guid: 3f12692422095404f9f86ed61d2d477f, type: 2}
+  - glyphName: playstation_trigger_l2
+    sprite: {fileID: 21300000, guid: a7a4cb9ade2dfd541ba7a7a9807dd1e5, type: 2}
+  - glyphName: playstation_trigger_l2_alternative
+    sprite: {fileID: 21300000, guid: a7ee78e32b975cf49b5a5b78cba91f4a, type: 2}
+  - glyphName: playstation_trigger_l2_alternative_outline
+    sprite: {fileID: 21300000, guid: 18c7c2f2beb41ba43873db405b6fc130, type: 2}
+  - glyphName: playstation_trigger_l2_outline
+    sprite: {fileID: 21300000, guid: ee2886f32d19710448dc3c0f99159f01, type: 2}
+  - glyphName: playstation_trigger_r1
+    sprite: {fileID: 21300000, guid: 10c908b210016d04aaa13d6f2b4e87aa, type: 2}
+  - glyphName: playstation_trigger_r1_alternative
+    sprite: {fileID: 21300000, guid: aa720d5628663e946b3677b5a74df799, type: 2}
+  - glyphName: playstation_trigger_r1_alternative_outline
+    sprite: {fileID: 21300000, guid: 6020c8ebb933f934d9cc4218cb5860ba, type: 2}
+  - glyphName: playstation_trigger_r1_outline
+    sprite: {fileID: 21300000, guid: 47b1e9928da6a6b47b6d1b6505e2c6fb, type: 2}
+  - glyphName: playstation_trigger_r2
+    sprite: {fileID: 21300000, guid: 4c87926ff1ff4ee40aa21d3dd572c12d, type: 2}
+  - glyphName: playstation_trigger_r2_alternative
+    sprite: {fileID: 21300000, guid: be6e6ba66735c324fadf20bbd4d25400, type: 2}
+  - glyphName: playstation_trigger_r2_alternative_outline
+    sprite: {fileID: 21300000, guid: e77d36cfb64b3e34cb35dd61ad0f0f2c, type: 2}
+  - glyphName: playstation_trigger_r2_outline
+    sprite: {fileID: 21300000, guid: fbfc142bbf3a3594aa5777e6f9da6f45, type: 2}
+  - glyphName: playstation3_button_select
+    sprite: {fileID: 21300000, guid: 77af086faf09db94088ce93464748fa6, type: 2}
+  - glyphName: playstation3_button_select_outline
+    sprite: {fileID: 21300000, guid: c9b2a3c44665058429e769469dcf6579, type: 2}
+  - glyphName: playstation3_button_start
+    sprite: {fileID: 21300000, guid: 0b6a3c9e266f3814b9704240ce970789, type: 2}
+  - glyphName: playstation3_button_start_outline
+    sprite: {fileID: 21300000, guid: 7c4f10a924cd45d4b9a851ee3592fdf6, type: 2}
+  - glyphName: playstation4_button_options
+    sprite: {fileID: 21300000, guid: 86a330c5ce877f347b1c7391d37b32c5, type: 2}
+  - glyphName: playstation4_button_options_outline
+    sprite: {fileID: 21300000, guid: 336f4d9b21b2d4e4e93d56ee8abda686, type: 2}
+  - glyphName: playstation4_button_share
+    sprite: {fileID: 21300000, guid: 10555a2bb0f21384aa8dc058d8512bd0, type: 2}
+  - glyphName: playstation4_button_share_outline
+    sprite: {fileID: 21300000, guid: 3490d57c48f9b104791209211173cf25, type: 2}
+  - glyphName: playstation4_touchpad
+    sprite: {fileID: 21300000, guid: ca43b4040edc77f44a6ac39d66a3208a, type: 2}
+  - glyphName: playstation4_touchpad_grid
+    sprite: {fileID: 21300000, guid: 2e2973bbec797c244ac28c33b1fcd5b6, type: 2}
+  - glyphName: playstation4_touchpad_grid_outline
+    sprite: {fileID: 21300000, guid: be3cdf9073b2c934e931c8c991325e71, type: 2}
+  - glyphName: playstation4_touchpad_outline
+    sprite: {fileID: 21300000, guid: f7b85eace71552b42a045fe54c65e4c2, type: 2}
+  - glyphName: playstation4_touchpad_press
+    sprite: {fileID: 21300000, guid: 0c50eb70c032f424ba6a3f8d7a57ab5c, type: 2}
+  - glyphName: playstation4_touchpad_press_center
+    sprite: {fileID: 21300000, guid: c4ff8b50d22e6d74aae47994b631a390, type: 2}
+  - glyphName: playstation4_touchpad_press_left
+    sprite: {fileID: 21300000, guid: 1e5f24f688523af4a8bcce8699a525aa, type: 2}
+  - glyphName: playstation4_touchpad_press_right
+    sprite: {fileID: 21300000, guid: c4ad6d9bde7c6dc45a06e105f5833850, type: 2}
+  - glyphName: playstation4_touchpad_selected
+    sprite: {fileID: 21300000, guid: 16f760eec34f2824284b4fed8895f946, type: 2}
+  - glyphName: playstation4_touchpad_swipe_down
+    sprite: {fileID: 21300000, guid: 4b96bec9bb72a3a43a8492fae22938d1, type: 2}
+  - glyphName: playstation4_touchpad_swipe_horizontal
+    sprite: {fileID: 21300000, guid: d684c443dad6bdc4e9627b8b217584ba, type: 2}
+  - glyphName: playstation4_touchpad_swipe_left
+    sprite: {fileID: 21300000, guid: ec34bacecece10b47a697d4a91312933, type: 2}
+  - glyphName: playstation4_touchpad_swipe_right
+    sprite: {fileID: 21300000, guid: 4879525880cd63142a02c9a8bcad7da9, type: 2}
+  - glyphName: playstation4_touchpad_swipe_up
+    sprite: {fileID: 21300000, guid: 5ee233ffb37c644488e4e447fb2dd5e4, type: 2}
+  - glyphName: playstation4_touchpad_swipe_vertical
+    sprite: {fileID: 21300000, guid: adeda0c863c936e4795f5eb1b465373b, type: 2}
+  - glyphName: playstation4_touchpad_touch
+    sprite: {fileID: 21300000, guid: 8ba2c9d91aca4154a9e03805f89fe8bb, type: 2}
+  - glyphName: playstation4_touchpad_touch_outline
+    sprite: {fileID: 21300000, guid: 368d6afd6151ab54fbc6959631c5717f, type: 2}
+  - glyphName: playstation5_button_create
+    sprite: {fileID: 21300000, guid: 8e2b10b0317b7e9458f360dc75dae237, type: 2}
+  - glyphName: playstation5_button_create_alternative
+    sprite: {fileID: 21300000, guid: 4d37ffc0d06443a4882c604c2a1692dd, type: 2}
+  - glyphName: playstation5_button_create_alternative_outline
+    sprite: {fileID: 21300000, guid: 3b77cff836401974c81b262e02190636, type: 2}
+  - glyphName: playstation5_button_create_outline
+    sprite: {fileID: 21300000, guid: 885e3cbcae8061f4c939cbf8bdf8be9c, type: 2}
+  - glyphName: playstation5_button_mute
+    sprite: {fileID: 21300000, guid: 2f49da76d0c5e3d4aa8c8ed25f274362, type: 2}
+  - glyphName: playstation5_button_mute_outline
+    sprite: {fileID: 21300000, guid: dbb8d64d950e5b54ba48ba30497f9b41, type: 2}
+  - glyphName: playstation5_button_options
+    sprite: {fileID: 21300000, guid: 31b15f74532e70c43a3aa60cd289f992, type: 2}
+  - glyphName: playstation5_button_options_alternative
+    sprite: {fileID: 21300000, guid: bb2fe66dffaa0a54785347229d65b24d, type: 2}
+  - glyphName: playstation5_button_options_alternative_outline
+    sprite: {fileID: 21300000, guid: 94972a285ec247647aa08c8f33581f81, type: 2}
+  - glyphName: playstation5_button_options_outline
+    sprite: {fileID: 21300000, guid: d34f2539b233be241be960741e9f4361, type: 2}
+  - glyphName: playstation5_elite_fn_l
+    sprite: {fileID: 21300000, guid: d07ff5d1b94b55d4fbc11686c000fdec, type: 2}
+  - glyphName: playstation5_elite_fn_l_outline
+    sprite: {fileID: 21300000, guid: 857aa14030cb907429cd1957a7c6888c, type: 2}
+  - glyphName: playstation5_elite_fn_r
+    sprite: {fileID: 21300000, guid: 2c8f7e1e12507ea4fb13e43ae810db90, type: 2}
+  - glyphName: playstation5_elite_fn_r_outline
+    sprite: {fileID: 21300000, guid: b0310940aefae254f876da2fbce0cb2d, type: 2}
+  - glyphName: playstation5_elite_lb
+    sprite: {fileID: 21300000, guid: b4ec5fb0387e0284fac9137dd6a215c6, type: 2}
+  - glyphName: playstation5_elite_lb_outline
+    sprite: {fileID: 21300000, guid: 12cd2797171e23a46964d74804ac9559, type: 2}
+  - glyphName: playstation5_elite_rb
+    sprite: {fileID: 21300000, guid: f42605ac8c8eece49a79c92f52b5036b, type: 2}
+  - glyphName: playstation5_elite_rb_outline
+    sprite: {fileID: 21300000, guid: 895a55a5a70181e48aa5970e0079576b, type: 2}
+  - glyphName: playstation5_touchpad
+    sprite: {fileID: 21300000, guid: 7e3c90d83e1727c46bde4b9e4e83e8c4, type: 2}
+  - glyphName: playstation5_touchpad_outline
+    sprite: {fileID: 21300000, guid: 0bfda53e4f00b694a9a6a6616b44de22, type: 2}
+  - glyphName: playstation5_touchpad_press
+    sprite: {fileID: 21300000, guid: bd57ea968c47f324e8c8ebedd2778b2f, type: 2}
+  - glyphName: playstation5_touchpad_press_center
+    sprite: {fileID: 21300000, guid: 1957c30a97407e74cae18c292d96081d, type: 2}
+  - glyphName: playstation5_touchpad_press_left
+    sprite: {fileID: 21300000, guid: 4373f2032c4bc4f47931f7a486241b66, type: 2}
+  - glyphName: playstation5_touchpad_press_right
+    sprite: {fileID: 21300000, guid: 4f3f145d6fcdf7e4aa9adf0e4d19c3ce, type: 2}
+  - glyphName: playstation5_touchpad_selected
+    sprite: {fileID: 21300000, guid: 86dd49a149bd72d42b3a95733e3d26ff, type: 2}
+  - glyphName: playstation5_touchpad_swipe_down
+    sprite: {fileID: 21300000, guid: 4132e76fad2609f45bba8712b3bb9760, type: 2}
+  - glyphName: playstation5_touchpad_swipe_horizontal
+    sprite: {fileID: 21300000, guid: f0eba041184ddcd48b0f4c7297684260, type: 2}
+  - glyphName: playstation5_touchpad_swipe_left
+    sprite: {fileID: 21300000, guid: 5b82a5f56277a2f4a9fdff8a26d87301, type: 2}
+  - glyphName: playstation5_touchpad_swipe_right
+    sprite: {fileID: 21300000, guid: bfd3c411507c6264198ae48e5e87c8ea, type: 2}
+  - glyphName: playstation5_touchpad_swipe_up
+    sprite: {fileID: 21300000, guid: 529c33117f926f94c9ab2820d96ad707, type: 2}
+  - glyphName: playstation5_touchpad_swipe_vertical
+    sprite: {fileID: 21300000, guid: 3ca149c9322ed3f4f8c054261a4bc007, type: 2}
+  - glyphName: playstation5_touchpad_touch
+    sprite: {fileID: 21300000, guid: 508f4ced51f89f54a989da035b535021, type: 2}
+  - glyphName: playstation5_touchpad_touch_outline
+    sprite: {fileID: 21300000, guid: e76a942cd3e6c0a4e84414688a326597, type: 2}

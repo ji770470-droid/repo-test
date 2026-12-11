@@ -1,0 +1,1773 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_zh-TW
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-TW
+  m_SharedData: {fileID: 11400000, guid: 50cb28d3a51fe414989a9b72a420bf4b, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324498
+  m_TableData:
+  - m_Id: 33712689940168712
+    m_Localized: "你目前使用的版本：{versionSelf}\n大廳版本：{version}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324498
+  - m_Id: 53350507566661632
+    m_Localized: "是否確定加入？\n{lobbyName}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324498
+  - m_Id: 5801515992834048
+    m_Localized: '{players:list:{}|、   |   和   }'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324498
+  - m_Id: 33437954593423360
+    m_Localized: 存檔數上限為{limit}。刪除目前一些存檔，就能夠再加入新的存檔。
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324498
+  - m_Id: 23207164712574976
+    m_Localized: '{ping} 毫秒'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324498
+  - m_Id: 23197572767145984
+    m_Localized: '{ping} 毫秒'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324498
+  - m_Id: 30862829524254720
+    m_Localized: 第 {number} 關
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324498
+  - m_Id: 62270994624512
+    m_Localized: 私人遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790336
+    m_Localized: 公開遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790337
+    m_Localized: 加入好友遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790338
+    m_Localized: 單人遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790339
+    m_Localized: 遊戲教學
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21739271462313984
+    m_Localized: 自訂角色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790340
+    m_Localized: 設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790341
+    m_Localized: 離開遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728038916096
+    m_Localized: 創建遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887616
+    m_Localized: "電腦性能最好的\n那個人要負責創建遊戲！\n\n是你嗎，電腦性能最好的那個人？！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887617
+    m_Localized: 沒錯，就是我！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887618
+    m_Localized: 不是，我的電腦沒那麼厲害…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887619
+    m_Localized: 警告
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887620
+    m_Localized: 跟不認識的玩家一起玩的話，有時候可能會碰到作弊或態度不善的玩家…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887621
+    m_Localized: 了解
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887622
+    m_Localized: 算了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170002669568
+    m_Localized: 離開遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029696
+    m_Localized: 是否關閉應用程式？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029697
+    m_Localized: 是
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029698
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735488
+    m_Localized: 主選單
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735489
+    m_Localized: 是否返回主選單？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735490
+    m_Localized: 是
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735491
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029699
+    m_Localized: 自爆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029700
+    m_Localized: 真的假的？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029701
+    m_Localized: 對我來說，已經結束了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029702
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689910808576
+    m_Localized: 已被踢出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168704
+    m_Localized: 房主已將你踢出遊戲大廳。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168705
+    m_Localized: 哇，好喔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168706
+    m_Localized: 已斷線
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390400
+    m_Localized: 原因：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168708
+    m_Localized: 卡在載入畫面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168709
+    m_Localized: 房主已斷線
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390401
+    m_Localized: 你已被禁止進入此大廳。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168710
+    m_Localized: 哇，好喔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168711
+    m_Localized: 不正確的遊戲版本
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168713
+    m_Localized: 哇，好喔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168714
+    m_Localized: 大廳已經關閉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168715
+    m_Localized: 大廳已經關閉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168716
+    m_Localized: 哇，好喔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507528912896
+    m_Localized: 加入伺服器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661633
+    m_Localized: 是的！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661634
+    m_Localized: 不要！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235048194048
+    m_Localized: 選單
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554176
+    m_Localized: 繼續
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554177
+    m_Localized: 自訂角色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554178
+    m_Localized: 設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554179
+    m_Localized: 自爆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554180
+    m_Localized: 活躍中的月亮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554181
+    m_Localized: 主選單
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554182
+    m_Localized: 離開遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118074785792
+    m_Localized: 活躍中的月亮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757312
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757313
+    m_Localized: 彎月
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757314
+    m_Localized: 現在開始，車內生命值恢復器會恢復 35 點生命值。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757315
+    m_Localized: 用貴重物品砸倒怪物的難度增加了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757316
+    m_Localized: 半月
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757317
+    m_Localized: 現在開始，怪物會對你的爪子造成過載。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757318
+    m_Localized: 怪物摔入坑裡會承受嚴重傷害，但不會死亡。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757319
+    m_Localized: 現在開始，車內生命值恢復器會恢復 25 點生命值。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757320
+    m_Localized: 滿月
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757321
+    m_Localized: 現在開始，怪物會對你的爪子造成 25% 的過載。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757322
+    m_Localized: 現在開始，怪物因為摔入坑裡所承受的傷害會降低。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757323
+    m_Localized: 超級月亮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757324
+    m_Localized: 現在開始，敵人死亡後落下的光球，被摧毀時會爆炸。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757325
+    m_Localized: 現在開始，怪物會對你的爪子造成 50% 的過載。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757326
+    m_Localized: 現在開始，怪物因為摔入坑裡所承受的傷害又更低了。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029706
+    m_Localized: '< 返回'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029707
+    m_Localized: 另開新局
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029708
+    m_Localized: 單人模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029709
+    m_Localized: 多人模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029710
+    m_Localized: 遊戲存檔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029711
+    m_Localized: 遊戲存檔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029712
+    m_Localized: 曾經的快樂時光都在這裡，還可以從上次停下來的地方繼續玩下去。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029713
+    m_Localized: 刪除存檔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029714
+    m_Localized: 載入存檔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029715
+    m_Localized: 使用備份檔案
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10257803930230784
+    m_Localized: （按下之後可重新命名）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7715786482245632
+    m_Localized: 存檔已損毀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029717
+    m_Localized: 當前月亮狀態：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549056
+    m_Localized: 總獎金：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549057
+    m_Localized: 不好意思！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549058
+    m_Localized: "\n按下「刪除存檔」來刪除整個存檔資料夾。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33065608682569728
+    m_Localized: 憑一己之力完成了！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730571982659584
+    m_Localized: 喔不！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730572012019712
+    m_Localized: 存檔已損毀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179729825792
+    m_Localized: 重新命名存檔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991616
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991617
+    m_Localized: 確認
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296960
+    m_Localized: 另開新局
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296961
+    m_Localized: 是否確定另開新局？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296962
+    m_Localized: 是！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296963
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954568257536
+    m_Localized: 已達存檔數上限
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954593423361
+    m_Localized: 了解
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853696
+    m_Localized: 載入存檔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853697
+    m_Localized: 是否載入此存檔？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853698
+    m_Localized: 是！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853699
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853700
+    m_Localized: 刪除存檔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853701
+    m_Localized: 是否確定永久刪除此存檔？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853702
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853703
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853704
+    m_Localized: 從備份檔案中復原
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853705
+    m_Localized: "是否以最新備份檔案覆蓋此存檔？\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853706
+    m_Localized: 是！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853707
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853708
+    m_Localized: 區域
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853709
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853710
+    m_Localized: 選擇最佳區域
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853711
+    m_Localized: 亞洲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853712
+    m_Localized: 澳洲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853713
+    m_Localized: 加東
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853714
+    m_Localized: 中國大陸
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853715
+    m_Localized: 歐洲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853716
+    m_Localized: 香港
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853717
+    m_Localized: 印度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853718
+    m_Localized: 日本
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853719
+    m_Localized: 南非
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853720
+    m_Localized: 南美
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853721
+    m_Localized: 南韓
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853722
+    m_Localized: 土耳其
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853723
+    m_Localized: 阿聯
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853724
+    m_Localized: 美東
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853725
+    m_Localized: 美西
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853726
+    m_Localized: 美國中南部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074834644992
+    m_Localized: 公開遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810816
+    m_Localized: 隨機配對
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810817
+    m_Localized: 伺服器選單
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810818
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810819
+    m_Localized: 伺服器選單
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810820
+    m_Localized: 搜尋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810821
+    m_Localized: 建立新伺服器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810822
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810823
+    m_Localized: 搜尋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810824
+    m_Localized: 確認
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810825
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810826
+    m_Localized: 建立新伺服器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810827
+    m_Localized: 確認
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810828
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343564980224
+    m_Localized: 設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534656
+    m_Localized: 遊戲設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534657
+    m_Localized: 畫面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534658
+    m_Localized: 音效
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534659
+    m_Localized: 操作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534660
+    m_Localized: 語言設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534661
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534662
+    m_Localized: 開啟
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534663
+    m_Localized: 關閉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534664
+    m_Localized: 切換
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534665
+    m_Localized: 長按
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938048
+    m_Localized: 關閉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938049
+    m_Localized: 極低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938050
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938051
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938052
+    m_Localized: 預設值
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938053
+    m_Localized: 關閉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938054
+    m_Localized: 極簡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938055
+    m_Localized: 全開
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938056
+    m_Localized: 視窗化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938057
+    m_Localized: 全螢幕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938058
+    m_Localized: 無限制
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938059
+    m_Localized: 極低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938060
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938061
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938062
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938063
+    m_Localized: 極高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938064
+    m_Localized: 極低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938065
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938066
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938067
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938068
+    m_Localized: 極高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938069
+    m_Localized: 極低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938070
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938071
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938072
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938073
+    m_Localized: 極高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938074
+    m_Localized: 小
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938075
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938076
+    m_Localized: 預設值
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938077
+    m_Localized: 無麥克風裝置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534674
+    m_Localized: 遊戲設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534675
+    m_Localized: 重置為預設值
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605050462208
+    m_Localized: 重置遊戲設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822336
+    m_Localized: 是否確定將遊戲設定重置為預設值？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822337
+    m_Localized: 是！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822338
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534676
+    m_Localized: 提示
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534677
+    m_Localized: 玩家名稱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534678
+    m_Localized: 光敏性設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534679
+    m_Localized: 蜘蛛恐懼症模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534680
+    m_Localized: 瞄準靈敏度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534681
+    m_Localized: 鏡頭平滑度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534682
+    m_Localized: 鏡頭震動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534683
+    m_Localized: 鏡頭噪點
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534684
+    m_Localized: 鏡頭動畫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36617102426701824
+    m_Localized: 垂直瞄準反轉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534686
+    m_Localized: 物品卸下自動持握
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534687
+    m_Localized: 遊戲狀態分享
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534688
+    m_Localized: 配件
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822339
+    m_Localized: 畫面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534689
+    m_Localized: 重置為預設值
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822340
+    m_Localized: 重置畫面設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822341
+    m_Localized: 是否確定將畫面重置為預設值？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822342
+    m_Localized: 是！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822343
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534690
+    m_Localized: 視窗模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534691
+    m_Localized: 垂直同步
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534692
+    m_Localized: 畫面亮度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534693
+    m_Localized: 最高每秒影格率
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534694
+    m_Localized: 光源距離
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534695
+    m_Localized: 陰影品質
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534696
+    m_Localized: 陰影距離
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534697
+    m_Localized: 動態模糊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534698
+    m_Localized: 透鏡變形
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534699
+    m_Localized: 光暈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534700
+    m_Localized: 色差
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534701
+    m_Localized: 顆粒感
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534702
+    m_Localized: 故障循環
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534703
+    m_Localized: 像素化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54361496021958656
+    m_Localized: 鏡面品質
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534704
+    m_Localized: 音效
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534705
+    m_Localized: 重置為預設值
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723968
+    m_Localized: 重置音效設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723969
+    m_Localized: 是否確定將音效重置為預設值？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723970
+    m_Localized: 是！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723971
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534706
+    m_Localized: 主音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534707
+    m_Localized: 音樂音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444544
+    m_Localized: 音效音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534709
+    m_Localized: 空間語音音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444545
+    m_Localized: 文字轉語音音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534711
+    m_Localized: 麥克風
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534712
+    m_Localized: 麥克風音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534713
+    m_Localized: 按下以說話
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534714
+    m_Localized: 操作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534715
+    m_Localized: 重置為預設值
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723972
+    m_Localized: 重置操作設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723973
+    m_Localized: 是否確定將操作重置為預設值？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723974
+    m_Localized: 是！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723975
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53646107088584704
+    m_Localized: 按下新按鍵
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534716
+    m_Localized: 移動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534717
+    m_Localized: 前進
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534718
+    m_Localized: 左移
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534719
+    m_Localized: 後退
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534720
+    m_Localized: 右移
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534721
+    m_Localized: 跳躍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534722
+    m_Localized: 蹲下
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534723
+    m_Localized: 衝刺
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534724
+    m_Localized: 翻滾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534725
+    m_Localized: 抓取
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534726
+    m_Localized: 抓取
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534727
+    m_Localized: 旋轉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534728
+    m_Localized: 推
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534729
+    m_Localized: 拉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534730
+    m_Localized: 其他
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534731
+    m_Localized: 地圖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534732
+    m_Localized: 互動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534733
+    m_Localized: 道具欄 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534734
+    m_Localized: 道具欄 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534735
+    m_Localized: 道具欄 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534736
+    m_Localized: 聊天
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534737
+    m_Localized: 確認
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534738
+    m_Localized: 返回
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534739
+    m_Localized: 選單
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534740
+    m_Localized: 觀看下一位玩家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534741
+    m_Localized: 觀看上一位玩家
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534742
+    m_Localized: 按下以說話
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534743
+    m_Localized: 切換靜音
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534744
+    m_Localized: 玩家表情
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145570844672
+    m_Localized: 生氣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593408
+    m_Localized: 難過
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593409
+    m_Localized: 懷疑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593410
+    m_Localized: 閉眼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593411
+    m_Localized: 害怕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593412
+    m_Localized: 開心
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534751
+    m_Localized: 語言設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534752
+    m_Localized: 預設組合
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534753
+    m_Localized: 頭部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534754
+    m_Localized: 手臂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534755
+    m_Localized: 上身
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534756
+    m_Localized: 下身
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534757
+    m_Localized: 確認
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534758
+    m_Localized: 選擇顏色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534759
+    m_Localized: 確認
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534760
+    m_Localized: 刪除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534761
+    m_Localized: 帽子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534762
+    m_Localized: 右手裝備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534763
+    m_Localized: 左手裝備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534764
+    m_Localized: 右腿裝備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534765
+    m_Localized: 左腿裝備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534766
+    m_Localized: 頭部上方
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534767
+    m_Localized: 頭部下方
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534768
+    m_Localized: 上半身
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534769
+    m_Localized: 下半身
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534770
+    m_Localized: 右臂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534771
+    m_Localized: 左臂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534772
+    m_Localized: 右腿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534773
+    m_Localized: 左腿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534774
+    m_Localized: 爪子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534775
+    m_Localized: 右眼皮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728960
+    m_Localized: 左眼皮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840070594560
+    m_Localized: 臉部上段
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840091566080
+    m_Localized: 臉部中段
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728962
+    m_Localized: 耳朵
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728963
+    m_Localized: 眼部配飾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403103870976
+    m_Localized: 右腳鞋子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728965
+    m_Localized: 上身服飾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728966
+    m_Localized: 下身服飾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403133231104
+    m_Localized: 左腳鞋子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728969
+    m_Localized: 頭部上方圖樣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728970
+    m_Localized: 頭部下方圖樣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728961
+    m_Localized: 上身圖樣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728968
+    m_Localized: 下身圖樣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008624496640
+    m_Localized: 右臂圖樣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468160
+    m_Localized: 左臂圖樣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468161
+    m_Localized: 右腿圖樣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468162
+    m_Localized: 左腿圖樣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16702161813680128
+    m_Localized: 臉部下段
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728971
+    m_Localized: 刪除預設組合
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728972
+    m_Localized: 是否確定永久刪除此預設組合？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728973
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728974
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241957765120
+    m_Localized: 清除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930944
+    m_Localized: "是否確定卸除所有部位和配件？\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930945
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930946
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930947
+    m_Localized: 清除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930948
+    m_Localized: "是否確定卸除所有部位？\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930949
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930950
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930951
+    m_Localized: 清除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930952
+    m_Localized: "是否確定卸除所有配件？\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930953
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930954
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930955
+    m_Localized: 隨機設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930956
+    m_Localized: "是否確定隨機設定所有部位和配件？\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930957
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930958
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930959
+    m_Localized: 隨機設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930960
+    m_Localized: "是否確定隨機設定所有部位？\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930961
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930962
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930963
+    m_Localized: 隨機設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930964
+    m_Localized: "是否確定隨機設定所有配件？\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930965
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930966
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835840
+    m_Localized: 變更顏色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835841
+    m_Localized: "此動作將會變更所有部位和配件的顏色。\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835842
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835843
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930967
+    m_Localized: 變更顏色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930968
+    m_Localized: "此動作將會變更所有部位的顏色。\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930969
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930970
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930971
+    m_Localized: 變更顏色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930972
+    m_Localized: "此動作將會變更所有配件的顏色。\n\n注意：此動作無法復原！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930973
+    m_Localized: 是的 :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930974
+    m_Localized: 否…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857783631872
+    m_Localized: 密碼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857808797696
+    m_Localized: 跳過
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15673645669015552
+    m_Localized: 確認
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116045647872
+    m_Localized: 大廳
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008000
+    m_Localized: 按下[chat]開始聊天
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008001
+    m_Localized: 開始遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16030297698066432
+    m_Localized: 玩家加入中…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008002
+    m_Localized: 邀請
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008003
+    m_Localized: 設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008004
+    m_Localized: 自訂角色
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008005
+    m_Localized: 離開
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008006
+    m_Localized: 開始遊戲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008007
+    m_Localized: "是否所有人都準備就緒？\n\n遊戲開始後，\n新玩家將無法加入。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008008
+    m_Localized: 是！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008009
+    m_Localized: 等一下！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008010
+    m_Localized: 離開大廳
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008011
+    m_Localized: 是否確定？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008012
+    m_Localized: 是
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008013
+    m_Localized: 否
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650059841536
+    m_Localized: 光敏性警告
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007360
+    m_Localized: 本遊戲包含閃爍光線效果。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007361
+    m_Localized: 部分玩家在接觸特定光線模式或閃爍光線時，可能會引發癲癇發作。若你在遊玩過程中感到任何不適，請立即停止遊玩並諮詢醫師。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972608
+    m_Localized: 載入中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972609
+    m_Localized: 載入進度卡住了嗎？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972610
+    m_Localized: 按下[back]返回主選單
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829494894592
+    m_Localized: 商店
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829524254721
+    m_Localized: 遊戲結束
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599407521792
+    m_Localized: 補給站
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687616
+    m_Localized: 廢鐵處理廠
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687617
+    m_Localized: 極地科研站
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687618
+    m_Localized: 領主古宅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687619
+    m_Localized: 人類藝術博物館
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687620
+    m_Localized: 黑魔法學院
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474048
+    m_Localized: 日光石山谷度假村
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474049
+    m_Localized: '{hours:conditional:{hours}小時 |}{minutes:conditional:{minutes}分鐘 |}{seconds:conditional:{seconds}秒|}'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324498
+  - m_Id: 74362528585474050
+    m_Localized: 文字轉語音語言
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81298091666300928
+    m_Localized: 跟隨遊戲語言
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856340672512
+    m_Localized: 推／拉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615552
+    m_Localized: 使用者介面
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615553
+    m_Localized: 切換至下一分頁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615554
+    m_Localized: 切換至上一分頁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615555
+    m_Localized: 點擊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87379731429711872
+    m_Localized: 瞄準加速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062029873152
+    m_Localized: 載具
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010496
+    m_Localized: 加速
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010497
+    m_Localized: 煞車／倒車
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010498
+    m_Localized: 左甩尾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010499
+    m_Localized: 右甩尾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010500
+    m_Localized: 搭乘載具
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010501
+    m_Localized: 表情轉盤
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269605806080
+    m_Localized: 抓取預判距離
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166208
+    m_Localized: 抓取預判速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166209
+    m_Localized: 近戰抓取預判距離
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166210
+    m_Localized: 近戰抓取預判速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166211
+    m_Localized: 震動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94776138692288512
+    m_Localized: 震動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484512382976
+    m_Localized: 合併
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484554326016
+    m_Localized: 分開
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338642206720
+    m_Localized: 表情模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338684149760
+    m_Localized: 推／拉模式
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442817417216
+    m_Localized: 右
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442855165952
+    m_Localized: 左
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93863369772097536
+    m_Localized: 表情轉盤搖桿
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324498
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 33712689940168712
+        - id: 53350507566661632
+        - id: 5801515992834048
+        - id: 33437954593423360
+        - id: 23207164712574976
+        - id: 23197572767145984
+        - id: 30862829524254720
+        - id: 74362528585474049

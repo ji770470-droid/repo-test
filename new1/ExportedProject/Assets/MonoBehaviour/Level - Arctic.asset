@@ -1,0 +1,367 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409054382c13ee7d4e9126c1b58d3c2b, type: 3}
+  m_Name: Level - Arctic
+  m_EditorClassIdentifier:
+  status: 1
+  NarrativeName: McJannek Station
+  NarrativeNameLocalized: {fileID: 11400000, guid: e1615818a5fed6f42bced7911b8e1a12, type: 2}
+  ModuleAmount: 5
+  PassageMaxAmount: 5
+  HasEnemies: 1
+  LoadingGraphic01:
+    prefabName: level arctic 01
+    resourcePath: Level/Arctic/Loading Graphics/level arctic 01
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic02:
+    prefabName: level arctic 02
+    resourcePath: Level/Arctic/Loading Graphics/level arctic 02
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic03:
+    prefabName: level arctic 03
+    resourcePath: Level/Arctic/Loading Graphics/level arctic 03
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ConnectObject:
+    prefabName: Arctic Door
+    resourcePath: Level/Arctic/Other/Arctic Door
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  BlockObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  StartRooms:
+  - prefabName: Start Room - Arctic - Lobby
+    resourcePath: Level/Arctic/Start Room/Start Room - Arctic - Lobby
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Arctic - Garage
+    resourcePath: Level/Arctic/Start Room/Start Room - Arctic - Garage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Arctic - Rec Room
+    resourcePath: Level/Arctic/Start Room/Start Room - Arctic - Rec Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Arctic - Lab
+    resourcePath: Level/Arctic/Start Room/Start Room - Arctic - Lab
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Arctic - Lab 2
+    resourcePath: Level/Arctic/Start Room/Start Room - Arctic - Lab 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Arctic - Small Storage
+    resourcePath: Level/Arctic/Start Room/Start Room - Arctic - Small Storage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Arctic - Walkway
+    resourcePath: Level/Arctic/Start Room/Start Room - Arctic - Walkway
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Arctic - Base Entrance
+    resourcePath: Level/Arctic/Start Room/Start Room - Arctic - Base Entrance
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesNormal1:
+  - prefabName: Module - Arctic - N - 1 - Cafeteria
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Cafeteria
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Cross Corridors
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Cross Corridors
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Kitchen, bathroom and small rec room
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Kitchen, bathroom and small rec room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Labs
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Labs
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Lounge
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Lounge
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Slush Cargo
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Slush Cargo
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Two rooms and a corridor
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Two rooms and a corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Vat Research
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Vat Research
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Vat Research 2
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Vat Research 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 1 - Warehouse
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 1 - Warehouse
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage1:
+  - prefabName: Module - Arctic - P - 1 - Corridor
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 1 - Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 1 - Corridor 2
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 1 - Corridor 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 1 - Outside Ice Walls
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 1 - Outside Ice Walls
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 1 - Outside Ice Walls 2
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 1 - Outside Ice Walls 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 1 - The C
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 1 - The C
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd1:
+  - prefabName: Module - Arctic - DE - 1 - Barrel Room
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 1 - Barrel Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 1 - Bathroom Stalls
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 1 - Bathroom Stalls
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 1 - Garage
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 1 - Garage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 1 - Single Bedroom
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 1 - Single Bedroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 1 - Small Office
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 1 - Small Office
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction1:
+  - prefabName: Module - Arctic - E - 1 - Bath Extract
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 1 - Bath Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 1 - Outside Snowy Passage
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 1 - Outside Snowy Passage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 1 - Simple Room
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 1 - Simple Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 1 - Small Office
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 1 - Small Office
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 1 - Stalls
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 1 - Stalls
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 1 - Lab Storage
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 1 - Lab Storage
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesMega1: []
+  ModulesNormal2:
+  - prefabName: Module - Arctic - N - 2 - Center Specimen
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 2 - Center Specimen
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 2 - Snow Dump
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 2 - Snow Dump
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 2 - Storage Room
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 2 - Storage Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 2 - Storage Room 2
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 2 - Storage Room 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 2 - Triple Portapotty
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 2 - Triple Portapotty
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage2:
+  - prefabName: Module - Arctic - P - 2 - Container Yard
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 2 - Container Yard
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 2 - Infirmary basement
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 2 - Infirmary basement
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 2 - Stair Corridor
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 2 - Stair Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 2 - Study Passage
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 2 - Study Passage
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesDeadEnd2:
+  - prefabName: Module - Arctic - DE - 2 - Container in the basement
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 2 - Container in the basement
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 2 - Lower Labs
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 2 - Lower Labs
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 2 - Outside Loading Dock
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 2 - Outside Loading Dock
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 2 - Wide Stairs and bedroom
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 2 - Wide Stairs and bedroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 2 - Outside Storage
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 2 - Outside Storage
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesExtraction2:
+  - prefabName: Module - Arctic - E - 2 - Cooling Hall
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 2 - Cooling Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 2 - Outside Cargo
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 2 - Outside Cargo
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 2 - Outside Tunnel
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 2 - Outside Tunnel
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 2 - Runway Lights
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 2 - Runway Lights
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega2:
+  - prefabName: Module - Arctic - M - 2 - Mama Spewer
+    resourcePath: Level/Arctic/Modules/Module - Arctic - M - 2 - Mama Spewer
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesNormal3:
+  - prefabName: Module - Arctic - N - 3 - Botanical Sector
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 3 - Botanical Sector
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 3 - Cooling Center
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 3 - Cooling Center
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 3 - Storage Sideroom
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 3 - Storage Sideroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 3 - Storage Sideroom 2
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 3 - Storage Sideroom 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - N - 3 - Vents
+    resourcePath: Level/Arctic/Modules/Module - Arctic - N - 3 - Vents
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage3:
+  - prefabName: Module - Arctic - P - 3 - Catwalks
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 3 - Catwalks
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 3 - Catwalks Wide
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 3 - Catwalks Wide
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 3 - Maintenance
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 3 - Maintenance
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - P - 3 - Maintenance 2
+    resourcePath: Level/Arctic/Modules/Module - Arctic - P - 3 - Maintenance 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd3:
+  - prefabName: Module - Arctic - DE - 3 - Outside Loading Dock 2
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 3 - Outside Loading Dock 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 3 - Outside Overlook
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 3 - Outside Overlook
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 3 - Outside Overlook 2
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 3 - Outside Overlook 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 3 - Outside Overlook 3
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 3 - Outside Overlook 3
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - DE - 3 - Stairway & Deathpit
+    resourcePath: Level/Arctic/Modules/Module - Arctic - DE - 3 - Stairway & Deathpit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction3:
+  - prefabName: Module - Arctic - E - 3 - Catwalks
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 3 - Catwalks
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 3 - Coolant Leak
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 3 - Coolant Leak
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 3 - Outside Ledge
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 3 - Outside Ledge
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Arctic - E - 3 - Pools
+    resourcePath: Level/Arctic/Modules/Module - Arctic - E - 3 - Pools
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega3: []
+  ModulesSpecialAmount: 0
+  ModulesSpecial: []
+  ValuablePresets:
+  - {fileID: 11400000, guid: 9781ae6a251fff04384c07f38c976629, type: 2}
+  MusicPreset: {fileID: 11400000, guid: 0dd8cb4c7cd92724fb7dafb07b842fad, type: 2}
+  ConstantMusicPreset: {fileID: 0}
+  AmbiencePresets:
+  - {fileID: 11400000, guid: c3e5f5bc3b3ca05478d8e0d4296f7146, type: 2}
+  FogColor: {r: 0, g: 0, b: 0, a: 1}
+  FogStartDistance: 0
+  FogEndDistance: 15
+  AmbientColor: {r: 0.11868102, g: 0.14204343, b: 0.1981132, a: 0}
+  AmbientColorAdaptation: {r: 0.20425418, g: 0.25279608, b: 0.3207547, a: 0}
+  ColorTemperature: -1.5
+  ColorFilter: {r: 0.8726415, g: 0.92736584, b: 1, a: 1}
+  BloomIntensity: 10
+  BloomThreshold: 0.9
+  LensDistortionIntensity: 30
+  VignetteColor: {r: 0, g: 0.016015826, b: 0.254717, a: 0}
+  VignetteIntensity: 0.25
+  VignetteSmoothness: 0.6
+  DiscordIcon: level_arctic

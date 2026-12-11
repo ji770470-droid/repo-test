@@ -1,0 +1,839 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_zh-CN
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: 93c94f2962b709d4993a3af1e160d6cf, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324466
+  m_TableData:
+  - m_Id: 26547416404832256
+    m_Localized: 长按刷新（{cost}）
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324466
+  - m_Id: 22956499448881152
+    m_Localized: 按[back]跳过
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229311066112
+    m_Localized: 提取点已激活
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: 提取点已完成
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: 目标
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: 用贵重物品填充提取点
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: 躲避手雷！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: 寻找下个提取点
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: 返回卡车！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: 在商店购买物品
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: 坐舒服点，补充能量，整装待发！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: 干得漂亮！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: 使用[move]移动。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: 动起来，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: 在设备上使用[move]，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: 按[jump]跳跃。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: 跳起来，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: 按[jump]跳跃，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: 按[crouch]潜行，这样更难被怪物发现。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: 蹲下来，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: 按住[crouch]期间使用[move]，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: 按[crouch]钻到物体下方躲起来。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: 躲起来，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: 按住[crouch]走到道具下方待着别动，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: 长按[sprint]冲刺。这会消耗能量。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: 冲起来，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: 按住[sprint]期间使用[move]冲刺，直到进度条填满！若能量耗尽，则等待其恢复！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: 奔跑并按[tumble]帅气扑倒。还可以跳起来飞扑！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: 奔跑、跳跃并扑倒，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: 先使用[sprint]奔跑，接着使用[jump]跳跃，最后按[tumble]扑出去。重复以上操作，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: 使用[grab]抓取物体。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: 搬运那个物件，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: 长按[grab]抓取物体，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: 使用[pushAndPull]调整所抓取物体的距离。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: 调整所抓取物品的距离！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: 对物体长按[grab]，再使用[pushAndPull]调整所抓取物品的距离！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: 使用[grab2]旋转抓取的物体。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: 旋转物体，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: 使用[grab]抓住物体时，长按[grab2]并移动准星来旋转它。旋转物体，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: 抓取后按[interact]切换物品状态。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: 切换那玩意的开关！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: 用[grab]抓住球，再用[interact]反复开关，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: 抓取物品后使用[inventory1]/[inventory2]/[inventory3]将其放进物品栏。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: 填满你的物品栏！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: 使用[grab]抓住物品时，再按[inventory1]/[inventory2]/[inventory3]。填充物品栏所有栏位，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: 使用[inventory1]/[inventory2]/[inventory3]从物品栏中取出物品。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: 清空你的物品栏！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: 使用[inventory1]/[inventory2]/[inventory3]清空所有栏位，让进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: 使用[map]查看地图。地图是认路的<b><u>关键</u></b>。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: 查看地图！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: 长按[map]查看地图，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: 这是一辆推车。抓住它的把手。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: 推着推车四处走走！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: 使用[grab]抓住推车的把手，推着它走动，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: 将贵重物品放入推车。推车是搬运更多物品的<b><u>关键</u></b>。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: 将贵重物品放入推车！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: 将三件物品放入推车。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: 激活<b><u>提取点</u></b>并将贵重物品放入其中。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: 提取贵重物品！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: 喂！快将贵重物品放入<b><u>提取点</u></b>！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: 进入<b><u>卡车</u></b>并给老板发信息，以离开当前关卡。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: 进入卡车并发送信息！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: 走进卡车，使用[grab]抓住并长按卡车屏幕上的信息区域来发送信息！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: 抓住其他玩家的颈部可分享你的生命值！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: 提取其他玩家的头部就能将其复活！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: 为<b><u>充能站</u></b>购买<b><u>能量水晶</u></b>，可给装备充能和实施修复！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: 每次只能激活一个<b><u>提取点</u></b>，使用地图找到当前提取点！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: 按[chat]开启聊天！很好玩的！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: 该走了，卡车会恢复你的生命值，并复活你所携带的只剩头部的玩家！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: 本关有多个<b><u>提取点</u></b>，必须全部完成才能离开！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: 这里是<b><u>商店</u></b>，通过提取物品将其购入。如果在这里受到伤害，离开时将会复原！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: 使用[expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6]做出表情。甚至可以混合搭配！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: 抓住怪物现在会导致过载，过载到极限时你会被震飞。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: 多人合作会减弱过载效果。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: 死亡时你的头部会充能，使用该能量可短暂附身你的头部。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: 附身头部时，按住[jump]跳跃。按住更长时间可跳得更高，但消耗更多能量。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: 抚摸狗狗！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: 将贵重物品放入<b><u>提取点</u></b>。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: 这是<b><u>装饰品箱</u></b>，提取后可获得奖励。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: 如果箱子受损，可以用你自己的生命值来为它<b><u>治疗</u></b>。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: 将<b><u>税币</u></b>投入商店机器来领取奖励。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: 按[interact]投入税币
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: 推车加农炮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: 推车激光炮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: 模式：强
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: 模式：弱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: 推车
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: 便携式推车
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: 充能无人机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: 羽毛无人机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: 无敌无人机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: 翻滚无人机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: 零重力无人机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: 鸭桶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: 提取点追踪器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: 胶带手雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: 手雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: 人类手雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: 冲击手雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: 眩晕手雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: 手枪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: 光子爆能枪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: 脉冲手枪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: 霰弹枪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: 电击弩
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: 麻醉枪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: 大型医疗包（100）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: 中型医疗包（50）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: 小型医疗包（25）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: 吹叶机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: 棒球棍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: 平底锅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: 充气锤
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: 大锤
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: 电能刺棒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: 剑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: 爆炸地雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: 冲击地雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: 捕兽夹
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: 零重力球
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: 相位桥
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: 能量水晶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: 除颤仪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: 橡皮鸭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: 翻滚法杖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: 虚空法杖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: 零重力法杖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: 死后头部电量升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: 地图玩家数量升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: 蹲伏恢复升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: 体力升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: 额外跳跃升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: 抓取范围升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: 抓取力量升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: 生命值升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: 冲刺速度升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: 翻滚攀爬升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: 翻滚弹射升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: 翻滚之翼升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: 贵重物品追踪器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: 搬运车
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: 侦察车
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: 半机器人对讲机
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: 半机器人对讲机套装
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: 关卡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: 升级
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: 蹲伏恢复
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: 死后头部电量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: 额外跳跃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: 生命值
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: 翻滚弹射
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: 地图玩家数量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: 抓取范围
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: 冲刺速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: 体力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: 抓取力量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: 翻滚攀爬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: 翻滚之翼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: 畜生
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: 自爆骷髅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: 小丑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: 寿星男孩
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: 清道夫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: 领结怪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: 天眼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: 掠食系霸主
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: 艾尔莎
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: 念力大师
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: 侏儒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: 大头
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: 掠头崽
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: 爱心抱抱狂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: 隐身怪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: 猎人
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: 飞蝇
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: 长袍怪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: 杀戮狂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: 织布老妇
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: 呕吐怪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: 重锤肉坦
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: 赌徒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: 暗影幼童
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: 蜱虫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: 贝拉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: 主厨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: 尖叫蛛
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: 熊孩子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: 小马
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567563980800
+    m_Localized: 废物中的王者！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: 人人都是废物！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: 最后存活的废物
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: 游戏结束
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 已损毁：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: 聊天：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: 按[interact]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: 信号离线
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: 采购单
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: 空
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: 使用[pushPull]并瞄准[aim]来调整抓取物体的距离。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: 使用[grab]抓取物体时，长按[pushPull]并通过[aim]来调整距离，直到进度条填满！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: 人类枪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: 充电球
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324466
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

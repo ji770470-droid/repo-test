@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83d3dfa33e5cb3a6119d9ea1e7d4d714, type: 3}
+  m_Name: Level Ambience - Museum Outside
+  m_EditorClassIdentifier:
+  loopClip: {fileID: 8300000, guid: eb4c98e3c004b7e4282d2229397e8f2c, type: 3}
+  loopVolume: 0.468
+  breakers:
+  - name: AMBIENCE BREAKER MUSEUM SUB FLOOR01
+    sound: {fileID: 8300000, guid: 11681c77bdffdea4d85780fc86a554ff, type: 3}
+    volume: 0.869
+  - name: AMBIENCE BREAKER MUSEUM SUB FLOOR02
+    sound: {fileID: 8300000, guid: 67ed8424c8ccd774aa649d6fd54e24b4, type: 3}
+    volume: 0.5
+  - name: AMBIENCE BREAKER MUSEUM SUB FLOOR03
+    sound: {fileID: 8300000, guid: d392fe34a5b0d7c41b117d9c777b9619, type: 3}
+    volume: 0.5
+  - name: AMBIENCE BREAKER MUSEUM SUB FLOOR04
+    sound: {fileID: 8300000, guid: a271b8159b6347e4787376391e3c0ef0, type: 3}
+    volume: 0.5
+  - name: AMBIENCE BREAKER MUSEUM SUB FLOOR05
+    sound: {fileID: 8300000, guid: 4a588137474d00d48993bc6afbb9abd0, type: 3}
+    volume: 0.5

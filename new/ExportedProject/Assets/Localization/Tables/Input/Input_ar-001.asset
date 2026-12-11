@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Input_ar-001
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ar-001
+  m_SharedData: {fileID: 11400000, guid: c69adf7ed2590d245bc2fea81168de73, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324478
+  m_TableData:
+  - m_Id: 981428330519
+    m_Localized: لوحة الأرقام {value}
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324478
+  - m_Id: 981428330528
+    m_Localized: زر الفأرة {value}
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324478
+  - m_Id: 981386387456
+    m_Localized: Escape
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981424136192
+    m_Localized: مسافة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981424136193
+    m_Localized: Enter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981424136194
+    m_Localized: Tab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330496
+    m_Localized: السهم لأعلى
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330497
+    m_Localized: السهم لأسفل
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330498
+    m_Localized: السهم لليسار
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330499
+    m_Localized: السهم لليمين
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330500
+    m_Localized: Shift الأيسر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330501
+    m_Localized: Shift الأيمن
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330502
+    m_Localized: Alt الأيسر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330503
+    m_Localized: Alt الأيمن
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330504
+    m_Localized: Ctrl الأيسر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330505
+    m_Localized: Ctrl الأيمن
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330508
+    m_Localized: القائمة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330509
+    m_Localized: Backspace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330510
+    m_Localized: Page Down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330511
+    m_Localized: Page Up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330512
+    m_Localized: Home
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330513
+    m_Localized: End
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330514
+    m_Localized: Insert
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330515
+    m_Localized: Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330516
+    m_Localized: Caps Lock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330517
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330518
+    m_Localized: Num Lock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330520
+    m_Localized: Enter في لوحة الأرقام
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2676774395904
+    m_Localized: تشغيل/إيقاف الوسائط
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330521
+    m_Localized: زر الفأرة الأيسر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330522
+    m_Localized: زر الفأرة الأوسط
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330523
+    m_Localized: زر الفأرة الأيمن
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330524
+    m_Localized: زر الفأرة الأمامي
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302213200076800
+    m_Localized: زر الفأرة الخلفي
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330526
+    m_Localized: التمرير لأعلى/لأسفل
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330527
+    m_Localized: التمرير لليسار/لليمين
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324478
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 981428330519
+        - id: 981428330528

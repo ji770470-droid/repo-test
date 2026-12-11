@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409054382c13ee7d4e9126c1b58d3c2b, type: 3}
+  m_Name: Level - Lobby Menu
+  m_EditorClassIdentifier:
+  status: 1
+  NarrativeName: Lobby Menu
+  NarrativeNameLocalized: {fileID: 0}
+  ModuleAmount: 0
+  PassageMaxAmount: 0
+  HasEnemies: 0
+  LoadingGraphic01:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic02:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic03:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ConnectObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  BlockObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  StartRooms:
+  - prefabName: Start Room - Lobby Menu
+    resourcePath: Level/Lobby Menu/Start Room/Start Room - Lobby Menu
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesNormal1: []
+  ModulesPassage1: []
+  ModulesDeadEnd1: []
+  ModulesExtraction1: []
+  ModulesMega1: []
+  ModulesNormal2: []
+  ModulesPassage2: []
+  ModulesDeadEnd2: []
+  ModulesExtraction2: []
+  ModulesMega2: []
+  ModulesNormal3: []
+  ModulesPassage3: []
+  ModulesDeadEnd3: []
+  ModulesExtraction3: []
+  ModulesMega3: []
+  ModulesSpecialAmount: 0
+  ModulesSpecial: []
+  ValuablePresets: []
+  MusicPreset: {fileID: 0}
+  ConstantMusicPreset: {fileID: 11400000, guid: eb828355a62254b4ea289eed40eca52f, type: 2}
+  AmbiencePresets:
+  - {fileID: 11400000, guid: 4adbfd5dd2f5c49498e98acd9e30ef32, type: 2}
+  FogColor: {r: 0, g: 0.07432621, b: 0.2830189, a: 1}
+  FogStartDistance: 0
+  FogEndDistance: 300
+  AmbientColor: {r: 0, g: 0.039215688, b: 0.14117648, a: 1}
+  AmbientColorAdaptation: {r: 0, g: 0.038593475, b: 0.14150941, a: 1}
+  ColorTemperature: -10
+  ColorFilter: {r: 0.9575472, g: 0.97665095, b: 1, a: 1}
+  BloomIntensity: 5
+  BloomThreshold: 1
+  LensDistortionIntensity: 30
+  VignetteColor: {r: 0, g: 0, b: 0, a: 0}
+  VignetteIntensity: 0.35
+  VignetteSmoothness: 1
+  DiscordIcon:

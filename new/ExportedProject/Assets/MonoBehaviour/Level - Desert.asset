@@ -1,0 +1,397 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409054382c13ee7d4e9126c1b58d3c2b, type: 3}
+  m_Name: Level - Desert
+  m_EditorClassIdentifier:
+  status: 0
+  NarrativeName: Sunstone Valley Resort
+  NarrativeNameLocalized: {fileID: 11400000, guid: e98026ebe0147ef4685be3bde5c09ed3, type: 2}
+  ModuleAmount: 8
+  PassageMaxAmount: 2
+  HasEnemies: 1
+  LoadingGraphic01:
+    prefabName: level desert 01
+    resourcePath: Level/Desert/Loading Graphics/level desert 01
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic02:
+    prefabName: level desert 02
+    resourcePath: Level/Desert/Loading Graphics/level desert 02
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic03:
+    prefabName: level desert 03
+    resourcePath: Level/Desert/Loading Graphics/level desert 03
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ConnectObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  BlockObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  StartRooms:
+  - prefabName: Start Room - Desert - Outside
+    resourcePath: Level/Desert/Start Room/Start Room - Desert - Outside
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Desert - Loo Mine
+    resourcePath: Level/Desert/Start Room/Start Room - Desert - Loo Mine
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Desert - Sleepy Cowboy
+    resourcePath: Level/Desert/Start Room/Start Room - Desert - Sleepy Cowboy
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Desert - Downstairs
+    resourcePath: Level/Desert/Start Room/Start Room - Desert - Downstairs
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Desert - Exit
+    resourcePath: Level/Desert/Start Room/Start Room - Desert - Exit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Desert - Incident
+    resourcePath: Level/Desert/Start Room/Start Room - Desert - Incident
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Desert - Hotel Room
+    resourcePath: Level/Desert/Start Room/Start Room - Desert - Hotel Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Desert - Park Entrance
+    resourcePath: Level/Desert/Start Room/Start Room - Desert - Park Entrance
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesNormal1:
+  - prefabName: Module - Desert - N - 1 - Rocky Hall
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Rocky Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Minecart Underground
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Minecart Underground
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Rocky Tunnel
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Rocky Tunnel
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Crystal Miners
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Crystal Miners
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Surprise Hotel Room
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Surprise Hotel Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Pool Party
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Pool Party
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Mine Shack Maze
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Mine Shack Maze
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Stone Arch
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Stone Arch
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Circle
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Circle
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Cowboy Hotel
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Cowboy Hotel
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 1 - Small Pool Courtyard
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 1 - Small Pool Courtyard
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage1:
+  - prefabName: Module - Desert - P - 1 - Rocky Passage
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 1 - Rocky Passage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - P - 1 - Cave Tunnel
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 1 - Cave Tunnel
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - P - 1 - Double Rooms
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 1 - Double Rooms
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - P - 1 - Zigzag Cave
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 1 - Zigzag Cave
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - P - 1 - Food Stalls Passage
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 1 - Food Stalls Passage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd1:
+  - prefabName: Module - Desert - DE - 1 - Well
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 1 - Well
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - DE - 1 - Picnic spot
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 1 - Picnic spot
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - DE - 1 - Hotel Room
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 1 - Hotel Room
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - DE - 1 - Cave End Short
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 1 - Cave End Short
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - DE - 1 - Small Bathroom
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 1 - Small Bathroom
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesExtraction1:
+  - prefabName: Module - Desert - E - 1 - Lone Cowboy
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 1 - Lone Cowboy
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - E - 1 - Miner Head
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 1 - Miner Head
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - E - 1 - Cacti Trouble
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 1 - Cacti Trouble
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 1 - Sand Extract
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 1 - Sand Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 1 - Small Extract
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 1 - Small Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesMega1:
+  - prefabName: Module - Desert - M - 1 - Shacks
+    resourcePath: Level/Desert/Modules/Module - Desert - M - 1 - Shacks
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - M - 1 - Big House
+    resourcePath: Level/Desert/Modules/Module - Desert - M - 1 - Big House
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesNormal2:
+  - prefabName: Module - Desert - N - 2 - Small Town
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 2 - Small Town
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 2 - Lone Broken Shack
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 2 - Lone Broken Shack
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 2 - Stage Performance
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 2 - Stage Performance
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 2 - Crawl Hole Corners
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 2 - Crawl Hole Corners
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 2 - Food Court
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 2 - Food Court
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesPassage2:
+  - prefabName: Module - Desert - P - 2 - Mine Passage
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 2 - Mine Passage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - P - 2 - Rock Slide Shack
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 2 - Rock Slide Shack
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - P - 2 - Hotel room with roof slide into pool
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 2 - Hotel room with roof slide into pool
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - P - 2 - Rooftop Thriller
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 2 - Rooftop Thriller
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - P - 2 - Plank ramp small shack and mine
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 2 - Plank ramp small shack and mine
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - P - 2 - Pool Room
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 2 - Pool Room
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesDeadEnd2:
+  - prefabName: Module - Desert - DE - 2 - Shaft
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 2 - Shaft
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - DE - 2 - Big crystal
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 2 - Big crystal
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - DE - 2 - Hotel Tunnel
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 2 - Hotel Tunnel
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - DE - 2 - Staff Closet
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 2 - Staff Closet
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction2:
+  - prefabName: Module - Desert - E - 2 - Tall Shack
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 2 - Tall Shack
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - E - 2 - Arrows
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 2 - Arrows
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 2 - Staff Room Extract
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 2 - Staff Room Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 2 - Fallen Horse
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 2 - Fallen Horse
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesMega2:
+  - prefabName: Module - Desert - M - 2 - Ghost Town
+    resourcePath: Level/Desert/Modules/Module - Desert - M - 2 - Ghost Town
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesNormal3:
+  - prefabName: Module - Desert - N - 3 - Mine Crossroads
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 3 - Mine Crossroads
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 3 - Liminal hotel
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 3 - Liminal hotel
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - N - 3 - Tall Mine Shaft
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 3 - Tall Mine Shaft
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - N - 3 - Nightmare Shack
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 3 - Nightmare Shack
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - N - 3 - Room Around The Rosie
+    resourcePath: Level/Desert/Modules/Module - Desert - N - 3 - Room Around The Rosie
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage3:
+  - prefabName: Module - Desert - P - 3 - Shack Pit
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 3 - Shack Pit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Desert - P - 3 - Spikey Hole
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 3 - Spikey Hole
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - P - 3 - Collapsed Hotel Room
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 3 - Collapsed Hotel Room
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - P - 3 - Rooms Above
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 3 - Rooms Above
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - P - 3 - Scary Bridge
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 3 - Scary Bridge
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - P - 3 - Staffroom Pit
+    resourcePath: Level/Desert/Modules/Module - Desert - P - 3 - Staffroom Pit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd3:
+  - prefabName: Module - Desert - DE - 3 - Cowboy Skyscraper
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 3 - Cowboy Skyscraper
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - DE - 3 - Shaft Hideout
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 3 - Shaft Hideout
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - DE - 3 - Deathpit shafts
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 3 - Deathpit shafts
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - DE - 3 - Climbing Caver
+    resourcePath: Level/Desert/Modules/Module - Desert - DE - 3 - Climbing Caver
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction3:
+  - prefabName: Module - Desert - E - 3 - Bridge Hole
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 3 - Bridge Hole
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 3 - Liminal Pool
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 3 - Liminal Pool
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 3 - Free Falling
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 3 - Free Falling
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 3 - Helpful Brothers
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 3 - Helpful Brothers
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 3 - Ruination of room 123
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 3 - Ruination of room 123
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  - prefabName: Module - Desert - E - 3 - Minecart Madness
+    resourcePath: Level/Desert/Modules/Module - Desert - E - 3 - Minecart Madness
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesMega3:
+  - prefabName: Module - Desert - M - 3 - Vista
+    resourcePath: Level/Desert/Modules/Module - Desert - M - 3 - Vista
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesSpecialAmount: 0
+  ModulesSpecial: []
+  ValuablePresets:
+  - {fileID: 11400000, guid: e920ff2baa04c3e45b76bba04430e33b, type: 2}
+  MusicPreset: {fileID: 11400000, guid: 075c4d61605e5754da10626042e3edc0, type: 2}
+  ConstantMusicPreset: {fileID: 0}
+  AmbiencePresets:
+  - {fileID: 11400000, guid: cda99ab9c7695a642b5777ec6ef4be8f, type: 2}
+  - {fileID: 11400000, guid: 66ef30bc5f3ecd34799666a547c8099f, type: 2}
+  - {fileID: 11400000, guid: 6453ff529f5440845afc3363fadd3204, type: 2}
+  FogColor: {r: 0.102379255, g: 0.042986833, b: 0.13207549, a: 1}
+  FogStartDistance: 0
+  FogEndDistance: 15
+  AmbientColor: {r: 0.15152188, g: 0.06301175, b: 0.2264151, a: 0}
+  AmbientColorAdaptation: {r: 0.25422108, g: 0.11213955, b: 0.3773585, a: 0}
+  ColorTemperature: 30
+  ColorFilter: {r: 1, g: 0.85740054, b: 0.4764151, a: 1}
+  BloomIntensity: 8
+  BloomThreshold: 0.8
+  LensDistortionIntensity: 30
+  VignetteColor: {r: 0.2264151, g: 0.21518531, b: 0, a: 1}
+  VignetteIntensity: 0.3
+  VignetteSmoothness: 0.7
+  DiscordIcon: level_desert

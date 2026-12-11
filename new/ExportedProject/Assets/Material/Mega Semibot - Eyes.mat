@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mega Semibot - Eyes
+  m_Shader: {fileID: 4800000, guid: a88c07977c8ad1340bb6731e43b65367, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _DETAILBUMP_ON
+  - _GRIME_ON
+  - _MOUNT_ON
+  m_InvalidKeywords: []
+  m_LightmapFlags: 0
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _DetailBumpTexture:
+        m_Texture: {fileID: 2800000, guid: 00bfed7580f981a42ad394223f8d63aa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _GrimeTexture:
+        m_Texture: {fileID: 2800000, guid: 8da6a15fa4dfbc64ba7036e8cd1fca8d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MountBumpTexture:
+        m_Texture: {fileID: 2800000, guid: 5aba45bf21174494094e3be0dbdf3d60, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MountTexture:
+        m_Texture: {fileID: 2800000, guid: c31388f3ef2f9a449a0a75e5b50d80e9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _ApertureEdgeSoftness: 0.193
+      _ApertureHeatBleed: 0.35
+      _ApertureSize: 0.535
+      _BladeCount: 9.06
+      _BladeSeamWidth: 0.3
+      _BladeShadeIntensity: 1
+      _BladeTwist: 0.98
+      _DetailBumpOn: 1
+      _DetailBumpStrength: 1.95
+      _DetailBumpTiling: 0.5
+      _FireDepth: 1
+      _FireIntensity: 2
+      _FireScale: 3
+      _FireSharpness: 3.64
+      _FireSpeed: 0.6
+      _GrimeAmount: 0.86
+      _GrimeMetallicDampen: 1
+      _GrimeOn: 1
+      _GrimeSmoothnessDampen: 0.596
+      _GrimeTiling: 0.6
+      _IrisDepth: 0.554
+      _IrisEdgeSoftness: 0.231
+      _IrisFiberIntensity: 0.908
+      _IrisFiberScale: 7
+      _IrisGlow: 1.56
+      _IrisOrientationOn: 0
+      _IrisRimIntensity: 0.43
+      _IrisSize: 0.465
+      _IrisSmoothness: 1
+      _MountBumpStrength: 1.16
+      _MountEdgeSoftness: 0.05
+      _MountMetallic: 0.819
+      _MountOn: 1
+      _MountRepeats: 1
+      _MountSmoothness: 0.381
+      _MountWidth: 0.733
+      _ScleraMetallic: 0.296
+      _ScleraSmoothness: 0.516
+      _TubeGrooveCount: 2
+      _TubeGrooveIntensity: 0.835
+    m_Colors:
+      _BladeColor: {r: 0.342318, g: 0.2154481, b: 0.2154481, a: 1}
+      _EyeColor: {r: 0, g: 1, b: 0.2, a: 1}
+      _FireColor: {r: 0.01341176, g: 1, b: 0, a: 1}
+      _GrimeColor: {r: 1, g: 0.5, b: 0, a: 1}
+      _GrimeShift: {r: 0, g: 0, b: 0, a: 0}
+      _IrisForward: {r: 0, g: 0, b: 1, a: 0}
+      _MountColor: {r: 0.7520215, g: 0.6233062, b: 0.6233062, a: 1}
+      _ScleraColor: {r: 0.1913746, g: 0.1913746, b: 0.1913746, a: 1}
+      _TubeColor: {r: 0.1083797, g: 0.31536376, b: 0.1279368, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

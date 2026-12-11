@@ -1,0 +1,532 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bad2d40ff2d3ab5c3de228486f3b028b, type: 3}
+  m_Name: InputGlyphSet_KeyboardMouse
+  m_EditorClassIdentifier:
+  deviceType: 0
+  spriteAsset: {fileID: 11400000, guid: f95b42658c238ae4282e0690f6b3c07f, type: 2}
+  spriteAssetName: InputGlyphs_KeyboardMouse
+  entries:
+  - glyphName: keyboard
+    sprite: {fileID: 21300000, guid: 6aa66bd0e2068bf40a4a9c73b080e46a, type: 2}
+  - glyphName: keyboard_0
+    sprite: {fileID: 21300000, guid: c88cfae119229ed4086f97255d387337, type: 2}
+  - glyphName: keyboard_0_outline
+    sprite: {fileID: 21300000, guid: 70e54f7449a82ff40b251f9d902bb4d5, type: 2}
+  - glyphName: keyboard_1
+    sprite: {fileID: 21300000, guid: 344c1521ac703ca418eeeaa3f2a250f4, type: 2}
+  - glyphName: keyboard_1_outline
+    sprite: {fileID: 21300000, guid: f75ff0f5c91a6a044957d79ed322766d, type: 2}
+  - glyphName: keyboard_2
+    sprite: {fileID: 21300000, guid: a3fc49e4025ffec4293764d26603cc51, type: 2}
+  - glyphName: keyboard_2_outline
+    sprite: {fileID: 21300000, guid: b3362f118feb5ab47b68188047478f87, type: 2}
+  - glyphName: keyboard_3
+    sprite: {fileID: 21300000, guid: e25532ab034a4dc42933feeb5d190deb, type: 2}
+  - glyphName: keyboard_3_outline
+    sprite: {fileID: 21300000, guid: a68f62b5537761f46a73b7bb365fcbc8, type: 2}
+  - glyphName: keyboard_4
+    sprite: {fileID: 21300000, guid: c181c301d77d03c4b924473d577786aa, type: 2}
+  - glyphName: keyboard_4_outline
+    sprite: {fileID: 21300000, guid: 320a668c9dcf69b4fab79794955b9df6, type: 2}
+  - glyphName: keyboard_5
+    sprite: {fileID: 21300000, guid: 8a994167d90ee08488853ae0db4771a1, type: 2}
+  - glyphName: keyboard_5_outline
+    sprite: {fileID: 21300000, guid: 9d5f5fba06834654b994f56a2acf5476, type: 2}
+  - glyphName: keyboard_6
+    sprite: {fileID: 21300000, guid: de63f7a86a204cf43858e6eecb4cd206, type: 2}
+  - glyphName: keyboard_6_outline
+    sprite: {fileID: 21300000, guid: fcc3ea3867beef1459e353f40288edf1, type: 2}
+  - glyphName: keyboard_7
+    sprite: {fileID: 21300000, guid: c8a98a06c7002eb4eb82db74ee7a8414, type: 2}
+  - glyphName: keyboard_7_outline
+    sprite: {fileID: 21300000, guid: 67aa9161447c72044b42592f6467f842, type: 2}
+  - glyphName: keyboard_8
+    sprite: {fileID: 21300000, guid: dc87c4e295f9f98409411c874e2c9d75, type: 2}
+  - glyphName: keyboard_8_outline
+    sprite: {fileID: 21300000, guid: 9f89e78ecd6053c458cf9da0fa03e667, type: 2}
+  - glyphName: keyboard_9
+    sprite: {fileID: 21300000, guid: 50c336415514cfc4a91dacda1757ac4b, type: 2}
+  - glyphName: keyboard_9_outline
+    sprite: {fileID: 21300000, guid: e8cb5721f295b8c49ae3253a82f8cdfa, type: 2}
+  - glyphName: keyboard_a
+    sprite: {fileID: 21300000, guid: 67d42c3c4e1f7ce4f8e48c7fd040dbfc, type: 2}
+  - glyphName: keyboard_a_outline
+    sprite: {fileID: 21300000, guid: 8751475cf11836c4b80dec318955d907, type: 2}
+  - glyphName: keyboard_alt
+    sprite: {fileID: 21300000, guid: bdb58fdcf7169654e881f6042cf09a5e, type: 2}
+  - glyphName: keyboard_alt_outline
+    sprite: {fileID: 21300000, guid: 4487ba3217d8b8347992292cc1004b40, type: 2}
+  - glyphName: keyboard_any
+    sprite: {fileID: 21300000, guid: 2c9e1dc6c5063e84b83069a695a0b30d, type: 2}
+  - glyphName: keyboard_any_outline
+    sprite: {fileID: 21300000, guid: ac38588871ce0064196cc6bb023e11e8, type: 2}
+  - glyphName: keyboard_apostrophe
+    sprite: {fileID: 21300000, guid: c47ee7712bafe834596b21eb5b6c3592, type: 2}
+  - glyphName: keyboard_apostrophe_outline
+    sprite: {fileID: 21300000, guid: d9f35aaa8e97c9d44a93ce20a1bffb2f, type: 2}
+  - glyphName: keyboard_arrow_down
+    sprite: {fileID: 21300000, guid: fafaf068f9e7c5145baab0e23d5fa59b, type: 2}
+  - glyphName: keyboard_arrow_down_outline
+    sprite: {fileID: 21300000, guid: 5e73faa255652904b9d34651182e1623, type: 2}
+  - glyphName: keyboard_arrow_left
+    sprite: {fileID: 21300000, guid: f03723db673562f4bad1d3bd8488d73f, type: 2}
+  - glyphName: keyboard_arrow_left_outline
+    sprite: {fileID: 21300000, guid: e4d3d402c28810c4f9d32d6af45ff686, type: 2}
+  - glyphName: keyboard_arrow_right
+    sprite: {fileID: 21300000, guid: c781f36fe75fb864cb208815142f12bc, type: 2}
+  - glyphName: keyboard_arrow_right_outline
+    sprite: {fileID: 21300000, guid: 73b3097e2558685499a6c6424a3b9dd7, type: 2}
+  - glyphName: keyboard_arrow_up
+    sprite: {fileID: 21300000, guid: 238dbf70333bfe84db46c915324f41a5, type: 2}
+  - glyphName: keyboard_arrow_up_outline
+    sprite: {fileID: 21300000, guid: 2d01284f71f3a0c4695d133dd6d8ecf5, type: 2}
+  - glyphName: keyboard_arrows
+    sprite: {fileID: 21300000, guid: d9f94d74c14736b4fbe81057455db4ca, type: 2}
+  - glyphName: keyboard_arrows_all
+    sprite: {fileID: 21300000, guid: 015c7fd607cfa9e4ca1e9c30015f0f60, type: 2}
+  - glyphName: keyboard_arrows_down
+    sprite: {fileID: 21300000, guid: d6bd342790ebde9438402fc5d3e15dd6, type: 2}
+  - glyphName: keyboard_arrows_down_outline
+    sprite: {fileID: 21300000, guid: 998378ac48d885b47816b1ddde6e0b0c, type: 2}
+  - glyphName: keyboard_arrows_horizontal
+    sprite: {fileID: 21300000, guid: 6be629fbb0794564bae4abd319f42baa, type: 2}
+  - glyphName: keyboard_arrows_horizontal_outline
+    sprite: {fileID: 21300000, guid: 4a59d199ddaa01941821a30a9d157e8c, type: 2}
+  - glyphName: keyboard_arrows_left
+    sprite: {fileID: 21300000, guid: 26322d9d61eac4e4f92ce3d39204f7b7, type: 2}
+  - glyphName: keyboard_arrows_left_outline
+    sprite: {fileID: 21300000, guid: 33559843270db3f41af137a53dea57a0, type: 2}
+  - glyphName: keyboard_arrows_none
+    sprite: {fileID: 21300000, guid: dcb4d3f45eace7d4eadeda6ef8a21032, type: 2}
+  - glyphName: keyboard_arrows_right
+    sprite: {fileID: 21300000, guid: 6f8e3592e703af44fb4dbc10768566d5, type: 2}
+  - glyphName: keyboard_arrows_right_outline
+    sprite: {fileID: 21300000, guid: 16db248f177ece54a86c04e5d01c08bd, type: 2}
+  - glyphName: keyboard_arrows_up
+    sprite: {fileID: 21300000, guid: 49feb6c5a33eee3468a4d6cfd4e10db6, type: 2}
+  - glyphName: keyboard_arrows_up_outline
+    sprite: {fileID: 21300000, guid: 89d82be0d3c88bb418e43dab42b16976, type: 2}
+  - glyphName: keyboard_arrows_vertical
+    sprite: {fileID: 21300000, guid: b2d0a208f8633a54391cfd019b68e232, type: 2}
+  - glyphName: keyboard_arrows_vertical_outline
+    sprite: {fileID: 21300000, guid: 07f4a10a2439f9840bfa11dacd9a62b4, type: 2}
+  - glyphName: keyboard_asterisk
+    sprite: {fileID: 21300000, guid: 88f9e44df641a65489327e95dbd24ac7, type: 2}
+  - glyphName: keyboard_asterisk_outline
+    sprite: {fileID: 21300000, guid: c0a04e0c950ce3349a87cd4d0f6a786c, type: 2}
+  - glyphName: keyboard_b
+    sprite: {fileID: 21300000, guid: 5a52f5166a7ac484796bf93ed379c00f, type: 2}
+  - glyphName: keyboard_b_outline
+    sprite: {fileID: 21300000, guid: 0838af7eb61e36445b9d3f906e190948, type: 2}
+  - glyphName: keyboard_backspace
+    sprite: {fileID: 21300000, guid: c97c55c0f8c0d834cb385613b9fb34fa, type: 2}
+  - glyphName: keyboard_backspace_icon
+    sprite: {fileID: 21300000, guid: c96db5c5648dab143a4acafd074e5f02, type: 2}
+  - glyphName: keyboard_backspace_icon_alternative
+    sprite: {fileID: 21300000, guid: 663ca9e63641a9e4996cf66dddc7482e, type: 2}
+  - glyphName: keyboard_backspace_icon_alternative_outline
+    sprite: {fileID: 21300000, guid: 3d470af6f667cee47b6d2253791b054e, type: 2}
+  - glyphName: keyboard_backspace_icon_outline
+    sprite: {fileID: 21300000, guid: 73dea9abbe21a704291dc248799a8e82, type: 2}
+  - glyphName: keyboard_backspace_outline
+    sprite: {fileID: 21300000, guid: 56a81669830a9464080d0e5d3f882a20, type: 2}
+  - glyphName: keyboard_bracket_close
+    sprite: {fileID: 21300000, guid: 1e84b4502e07ffb45a5bc2650571997e, type: 2}
+  - glyphName: keyboard_bracket_close_outline
+    sprite: {fileID: 21300000, guid: 8c2ee1053bbcdbf4aabd432ab001324b, type: 2}
+  - glyphName: keyboard_bracket_greater
+    sprite: {fileID: 21300000, guid: 53cd641901e06af4cba7905c9c44796d, type: 2}
+  - glyphName: keyboard_bracket_greater_outline
+    sprite: {fileID: 21300000, guid: 74212c42539201d4d9764bdd3cb2308a, type: 2}
+  - glyphName: keyboard_bracket_less
+    sprite: {fileID: 21300000, guid: 2175e55d3ade28b4faa30d03272ebc78, type: 2}
+  - glyphName: keyboard_bracket_less_outline
+    sprite: {fileID: 21300000, guid: 24313bc33498ada4ba6227c943f956c8, type: 2}
+  - glyphName: keyboard_bracket_open
+    sprite: {fileID: 21300000, guid: b99982e26117ebf419552e1c08f04597, type: 2}
+  - glyphName: keyboard_bracket_open_outline
+    sprite: {fileID: 21300000, guid: 200e05e077e9efa4b886761d9bdc470a, type: 2}
+  - glyphName: keyboard_c
+    sprite: {fileID: 21300000, guid: 30bbcfa7155ddc94d8850a3179634868, type: 2}
+  - glyphName: keyboard_c_outline
+    sprite: {fileID: 21300000, guid: 6038c48838b68754a9ee1d5c92b063e5, type: 2}
+  - glyphName: keyboard_capslock
+    sprite: {fileID: 21300000, guid: ebbc93bd61f4cca4e967a3f287add0b6, type: 2}
+  - glyphName: keyboard_capslock_icon
+    sprite: {fileID: 21300000, guid: 5fdda47a49b72394ab778cef5cb37599, type: 2}
+  - glyphName: keyboard_capslock_icon_outline
+    sprite: {fileID: 21300000, guid: db3eae61e22dc8949a7b4f4912e02d55, type: 2}
+  - glyphName: keyboard_capslock_outline
+    sprite: {fileID: 21300000, guid: cb41959353095ea4e804fa7baf7a1a60, type: 2}
+  - glyphName: keyboard_caret
+    sprite: {fileID: 21300000, guid: a9808336c6303e44dab9750f87ef7624, type: 2}
+  - glyphName: keyboard_caret_outline
+    sprite: {fileID: 21300000, guid: 8d85b6130ef0e20438f0e0012e3aa229, type: 2}
+  - glyphName: keyboard_colon
+    sprite: {fileID: 21300000, guid: bb0e4f6b223580a4793ecdf0e85e09fc, type: 2}
+  - glyphName: keyboard_colon_outline
+    sprite: {fileID: 21300000, guid: 376a6e4930af5814fb4b65046afad89c, type: 2}
+  - glyphName: keyboard_comma
+    sprite: {fileID: 21300000, guid: 013cbab024985c44da9a95fe5b8f0bc5, type: 2}
+  - glyphName: keyboard_comma_outline
+    sprite: {fileID: 21300000, guid: 5690936d4e287d642927b5ff27c44042, type: 2}
+  - glyphName: keyboard_command
+    sprite: {fileID: 21300000, guid: 10072c65a659ca949944a1c8047e491b, type: 2}
+  - glyphName: keyboard_command_outline
+    sprite: {fileID: 21300000, guid: 5c5e4f1427c81e342b67762dbe245218, type: 2}
+  - glyphName: keyboard_ctrl
+    sprite: {fileID: 21300000, guid: 3dbb09ab6446a444786cb53b63c74bb0, type: 2}
+  - glyphName: keyboard_ctrl_outline
+    sprite: {fileID: 21300000, guid: fd072a4f37ac63546b527ad1c5baf283, type: 2}
+  - glyphName: keyboard_d
+    sprite: {fileID: 21300000, guid: 7618058cad4446b49bf97c604d731b70, type: 2}
+  - glyphName: keyboard_d_outline
+    sprite: {fileID: 21300000, guid: 47207659afa0bba498fcf32f126301af, type: 2}
+  - glyphName: keyboard_delete
+    sprite: {fileID: 21300000, guid: 609ed834514d047479a178fde520610e, type: 2}
+  - glyphName: keyboard_delete_outline
+    sprite: {fileID: 21300000, guid: af8f7e3b5683c89449d78af70f4709c9, type: 2}
+  - glyphName: keyboard_e
+    sprite: {fileID: 21300000, guid: de0cb904de53ff140b6afbdcb13f73a6, type: 2}
+  - glyphName: keyboard_e_outline
+    sprite: {fileID: 21300000, guid: 9ccb79c923e7e564f8b8c3369403356a, type: 2}
+  - glyphName: keyboard_end
+    sprite: {fileID: 21300000, guid: 26ec34da5a5ee8b4d9a131bbcd1337a7, type: 2}
+  - glyphName: keyboard_end_outline
+    sprite: {fileID: 21300000, guid: ed3e8d120dc38ca408ec800e713d097d, type: 2}
+  - glyphName: keyboard_enter
+    sprite: {fileID: 21300000, guid: a6d29f6ddab34a44a9af48b2f1a0604f, type: 2}
+  - glyphName: keyboard_enter_outline
+    sprite: {fileID: 21300000, guid: 0efd7bdf84af5f148b9ee12ef84dd2ce, type: 2}
+  - glyphName: keyboard_equals
+    sprite: {fileID: 21300000, guid: 6f4129c15c8eeaa48ab28eaf3b5ad138, type: 2}
+  - glyphName: keyboard_equals_outline
+    sprite: {fileID: 21300000, guid: d4a7236e4cd82784ca59898416ceb99b, type: 2}
+  - glyphName: keyboard_escape
+    sprite: {fileID: 21300000, guid: 181185f6f77c5da448fc1a5aeb6006bc, type: 2}
+  - glyphName: keyboard_escape_outline
+    sprite: {fileID: 21300000, guid: c0a77350b6e63474f92b313363c27078, type: 2}
+  - glyphName: keyboard_exclamation
+    sprite: {fileID: 21300000, guid: 85897f239bb435b4fa44f1f09f235c4a, type: 2}
+  - glyphName: keyboard_exclamation_outline
+    sprite: {fileID: 21300000, guid: a4d7f03672e259f40a09e310d3821dcb, type: 2}
+  - glyphName: keyboard_f
+    sprite: {fileID: 21300000, guid: 9ce1c7df53d6b1442b54de4fa01b7992, type: 2}
+  - glyphName: keyboard_f_outline
+    sprite: {fileID: 21300000, guid: b5789694de5f98a41a0fd186b7d394c4, type: 2}
+  - glyphName: keyboard_f1
+    sprite: {fileID: 21300000, guid: 3881e04105087884a9e884eef53723dd, type: 2}
+  - glyphName: keyboard_f1_outline
+    sprite: {fileID: 21300000, guid: d6cd9914794e6114ba81eaeef9868d46, type: 2}
+  - glyphName: keyboard_f10
+    sprite: {fileID: 21300000, guid: afac88dce63c47d4e92118d5eea630e8, type: 2}
+  - glyphName: keyboard_f10_outline
+    sprite: {fileID: 21300000, guid: 6ed6dc8c9f2fb7a4c97bd0d622199e09, type: 2}
+  - glyphName: keyboard_f11
+    sprite: {fileID: 21300000, guid: 3288de6754b9774468ffc8b4155bfa07, type: 2}
+  - glyphName: keyboard_f11_outline
+    sprite: {fileID: 21300000, guid: c596d18b57fee294fb6aee8a9f04b2be, type: 2}
+  - glyphName: keyboard_f12
+    sprite: {fileID: 21300000, guid: 24c9182f08ff249428d6af569c7b437f, type: 2}
+  - glyphName: keyboard_f12_outline
+    sprite: {fileID: 21300000, guid: 2a7850e9d212715448e64d9641b0c7a5, type: 2}
+  - glyphName: keyboard_f2
+    sprite: {fileID: 21300000, guid: 234ff68afde2a8e47bda725c18ac60f3, type: 2}
+  - glyphName: keyboard_f2_outline
+    sprite: {fileID: 21300000, guid: b9954cbf7ea5964429e22c568b8cd71b, type: 2}
+  - glyphName: keyboard_f3
+    sprite: {fileID: 21300000, guid: ea3ced4b91fd20a42b1b84341d228b81, type: 2}
+  - glyphName: keyboard_f3_outline
+    sprite: {fileID: 21300000, guid: 048626c09b1a82b429b80d8b4f09db69, type: 2}
+  - glyphName: keyboard_f4
+    sprite: {fileID: 21300000, guid: a4974193d56c2474da212cd608a9c854, type: 2}
+  - glyphName: keyboard_f4_outline
+    sprite: {fileID: 21300000, guid: 8d28b8f97aa3e0b42a08d24ae37e7f76, type: 2}
+  - glyphName: keyboard_f5
+    sprite: {fileID: 21300000, guid: a7c36b4fffdfe4a41acc8a52ee55a0d5, type: 2}
+  - glyphName: keyboard_f5_outline
+    sprite: {fileID: 21300000, guid: 7af84aa7c944a6e4d9606271b066fb81, type: 2}
+  - glyphName: keyboard_f6
+    sprite: {fileID: 21300000, guid: c0b0308069b9724428a33e62543b2820, type: 2}
+  - glyphName: keyboard_f6_outline
+    sprite: {fileID: 21300000, guid: a8410b159d14fbc4c816f77040409720, type: 2}
+  - glyphName: keyboard_f7
+    sprite: {fileID: 21300000, guid: beeb5e7df103a9647835445bfa6d02fb, type: 2}
+  - glyphName: keyboard_f7_outline
+    sprite: {fileID: 21300000, guid: b3401aa01367e7149af96342830803f3, type: 2}
+  - glyphName: keyboard_f8
+    sprite: {fileID: 21300000, guid: 179ac3bf934556a428ec37497f8f4ab5, type: 2}
+  - glyphName: keyboard_f8_outline
+    sprite: {fileID: 21300000, guid: a735ea68546302944b9097862a334220, type: 2}
+  - glyphName: keyboard_f9
+    sprite: {fileID: 21300000, guid: 88a65888936e5694094d9775429a37e0, type: 2}
+  - glyphName: keyboard_f9_outline
+    sprite: {fileID: 21300000, guid: 98ab40c3bb09ac44abafc3fbc2e93344, type: 2}
+  - glyphName: keyboard_function
+    sprite: {fileID: 21300000, guid: ba5f547a2751e41458f7d78bdff41620, type: 2}
+  - glyphName: keyboard_function_outline
+    sprite: {fileID: 21300000, guid: 4355c3723e68c41449d931b642e6b09e, type: 2}
+  - glyphName: keyboard_g
+    sprite: {fileID: 21300000, guid: 8255fc46a46782b4fa581fed354cd747, type: 2}
+  - glyphName: keyboard_g_outline
+    sprite: {fileID: 21300000, guid: b916e921e2e7d4d46bf04a3071e34e70, type: 2}
+  - glyphName: keyboard_h
+    sprite: {fileID: 21300000, guid: d2fb072bdbaab0b48b852ddbbcc901d5, type: 2}
+  - glyphName: keyboard_h_outline
+    sprite: {fileID: 21300000, guid: 2dec2ec28bd1d364f80c0d93acc5f8d4, type: 2}
+  - glyphName: keyboard_home
+    sprite: {fileID: 21300000, guid: 60fb8242aaff32c47bf304020a28dcf0, type: 2}
+  - glyphName: keyboard_home_outline
+    sprite: {fileID: 21300000, guid: 9c2dce1ef0ddc57409abb5ff5fc6fe56, type: 2}
+  - glyphName: keyboard_i
+    sprite: {fileID: 21300000, guid: e57423c3a0c77ce4394f1864e9086c87, type: 2}
+  - glyphName: keyboard_i_outline
+    sprite: {fileID: 21300000, guid: 09b27f7a3c6374044b3baab27ec2ce75, type: 2}
+  - glyphName: keyboard_insert
+    sprite: {fileID: 21300000, guid: 66b51de603288174a8888c5d5785b471, type: 2}
+  - glyphName: keyboard_insert_outline
+    sprite: {fileID: 21300000, guid: 61fe2067adeadd54b8b9f68b3ac7abf7, type: 2}
+  - glyphName: keyboard_j
+    sprite: {fileID: 21300000, guid: 1db1aaabf86e5be4da181400b4cbb7bf, type: 2}
+  - glyphName: keyboard_j_outline
+    sprite: {fileID: 21300000, guid: fc95a1c6878eade48b457e75cbf8f8de, type: 2}
+  - glyphName: keyboard_k
+    sprite: {fileID: 21300000, guid: 89241c6b09b216c479a247674caec6e7, type: 2}
+  - glyphName: keyboard_k_outline
+    sprite: {fileID: 21300000, guid: 19045c3c8820f79449a2069d830cdd68, type: 2}
+  - glyphName: keyboard_l
+    sprite: {fileID: 21300000, guid: a8fe00264745ac042ad9c7dede3e5d43, type: 2}
+  - glyphName: keyboard_l_outline
+    sprite: {fileID: 21300000, guid: 4f54e0cb59d56474c98e0ea4ef8cecbc, type: 2}
+  - glyphName: keyboard_m
+    sprite: {fileID: 21300000, guid: f74f255d9a30c794b9325f02ad634131, type: 2}
+  - glyphName: keyboard_m_outline
+    sprite: {fileID: 21300000, guid: 7272d828c98c8a64e8bfbf326456c689, type: 2}
+  - glyphName: keyboard_minus
+    sprite: {fileID: 21300000, guid: beee921c562b61a4aa83a350275bed17, type: 2}
+  - glyphName: keyboard_minus_outline
+    sprite: {fileID: 21300000, guid: 8643cc0b553e19149b76d33d08b069a2, type: 2}
+  - glyphName: keyboard_n
+    sprite: {fileID: 21300000, guid: 107fcd7e138a09c46ae8af26b780c069, type: 2}
+  - glyphName: keyboard_n_outline
+    sprite: {fileID: 21300000, guid: 7d508fa83c4e01545b07412728f77c81, type: 2}
+  - glyphName: keyboard_numlock
+    sprite: {fileID: 21300000, guid: d5e5b476e6854a94daf23d48954c527b, type: 2}
+  - glyphName: keyboard_numlock_outline
+    sprite: {fileID: 21300000, guid: aaf96a06dd864ce4aaa93c3e4ae63c3d, type: 2}
+  - glyphName: keyboard_numpad_enter
+    sprite: {fileID: 21300000, guid: bfea81747c61b454ca5b48a7ec21660a, type: 2}
+  - glyphName: keyboard_numpad_enter_outline
+    sprite: {fileID: 21300000, guid: 4ac6c67467237854da20b8999759aaaf, type: 2}
+  - glyphName: keyboard_numpad_plus
+    sprite: {fileID: 21300000, guid: ed53565cc751f814aa7153b116068354, type: 2}
+  - glyphName: keyboard_numpad_plus_outline
+    sprite: {fileID: 21300000, guid: bc9d3bf779a14e247a61653e3b427cf4, type: 2}
+  - glyphName: keyboard_o
+    sprite: {fileID: 21300000, guid: 054947e48922ba74e8f0b86a52dbe722, type: 2}
+  - glyphName: keyboard_o_outline
+    sprite: {fileID: 21300000, guid: bac812b0233f94d4fa8be6dda81eaa4c, type: 2}
+  - glyphName: keyboard_option
+    sprite: {fileID: 21300000, guid: 765e71005c1eb3549a14fa806f89045d, type: 2}
+  - glyphName: keyboard_option_outline
+    sprite: {fileID: 21300000, guid: fb4169274cc264743a48b4d9dee423bf, type: 2}
+  - glyphName: keyboard_outline
+    sprite: {fileID: 21300000, guid: 7ec426c5cf20e404d89dc855144eac6f, type: 2}
+  - glyphName: keyboard_p
+    sprite: {fileID: 21300000, guid: 7a1a7d9458ebbf847ae551a831d4610c, type: 2}
+  - glyphName: keyboard_p_outline
+    sprite: {fileID: 21300000, guid: 3b8970c35363c7448bd2d219f3409626, type: 2}
+  - glyphName: keyboard_page_down
+    sprite: {fileID: 21300000, guid: 4c7f4180183a9144792fec79246eb561, type: 2}
+  - glyphName: keyboard_page_down_outline
+    sprite: {fileID: 21300000, guid: bdad09be9801a17428e7627255fa6d13, type: 2}
+  - glyphName: keyboard_page_up
+    sprite: {fileID: 21300000, guid: 3149955a54be7c947bfd932734f01c88, type: 2}
+  - glyphName: keyboard_page_up_outline
+    sprite: {fileID: 21300000, guid: 401eba4c6b6a6b44ea42f58816dad1a3, type: 2}
+  - glyphName: keyboard_pause
+    sprite: {fileID: 21300000, guid: 7d79a73e32c5637409e2ef35ae92275b, type: 2}
+  - glyphName: keyboard_pause_break
+    sprite: {fileID: 21300000, guid: 3152e58090a01a94fbdd224f92844282, type: 2}
+  - glyphName: keyboard_pause_break_outline
+    sprite: {fileID: 21300000, guid: e56933a2ab0107346ac75d658c008e4b, type: 2}
+  - glyphName: keyboard_pause_outline
+    sprite: {fileID: 21300000, guid: ac9647eb41a1d7341adaef2f9a3024d9, type: 2}
+  - glyphName: keyboard_period
+    sprite: {fileID: 21300000, guid: e09d8648cc5b2f444b36067ace6da21d, type: 2}
+  - glyphName: keyboard_period_outline
+    sprite: {fileID: 21300000, guid: ad735a82ce76f8a4c842609a344312ec, type: 2}
+  - glyphName: keyboard_plus
+    sprite: {fileID: 21300000, guid: f2fa68d71cc9f6542bc2b023b50d517b, type: 2}
+  - glyphName: keyboard_plus_outline
+    sprite: {fileID: 21300000, guid: 0ef6e04078c29c24997715c828fa36f7, type: 2}
+  - glyphName: keyboard_printscreen
+    sprite: {fileID: 21300000, guid: 7b7e4fad002e45a4ba7bf2e573405a6f, type: 2}
+  - glyphName: keyboard_printscreen_outline
+    sprite: {fileID: 21300000, guid: a735e56fedc941b4b9619f89dad63743, type: 2}
+  - glyphName: keyboard_q
+    sprite: {fileID: 21300000, guid: ba2f3e75e3d3ea449901539a85a6cbab, type: 2}
+  - glyphName: keyboard_q_outline
+    sprite: {fileID: 21300000, guid: 35884221cccfd1943b0f3912d3848caf, type: 2}
+  - glyphName: keyboard_question
+    sprite: {fileID: 21300000, guid: 18c975a22012207428d9cb0e44e2c6ed, type: 2}
+  - glyphName: keyboard_question_outline
+    sprite: {fileID: 21300000, guid: 286294e575b1a51489725b9a17889bad, type: 2}
+  - glyphName: keyboard_quote
+    sprite: {fileID: 21300000, guid: 1b7bd5c3fde5c954caf36543b6a18709, type: 2}
+  - glyphName: keyboard_quote_outline
+    sprite: {fileID: 21300000, guid: 7f2837ff71e4a0546ac150a28d539d7d, type: 2}
+  - glyphName: keyboard_r
+    sprite: {fileID: 21300000, guid: 7d8683ea6d4461442abe2963cd51b703, type: 2}
+  - glyphName: keyboard_r_outline
+    sprite: {fileID: 21300000, guid: a0cd844d693f3324fb1906c3f4b8d7ab, type: 2}
+  - glyphName: keyboard_return
+    sprite: {fileID: 21300000, guid: bc6d4fad075c36a4daf31ea3f5a35759, type: 2}
+  - glyphName: keyboard_return_outline
+    sprite: {fileID: 21300000, guid: c6639434b55166c45a7a49bd88e16741, type: 2}
+  - glyphName: keyboard_s
+    sprite: {fileID: 21300000, guid: d5a6adedf4dac2b4fb1da4a475421986, type: 2}
+  - glyphName: keyboard_s_outline
+    sprite: {fileID: 21300000, guid: a4cb16c8fa857c643a53db0161acaf05, type: 2}
+  - glyphName: keyboard_scroll_lock
+    sprite: {fileID: 21300000, guid: 5947c81af341f8543b2fb02a8198cceb, type: 2}
+  - glyphName: keyboard_scroll_lock_outline
+    sprite: {fileID: 21300000, guid: c7dc12c37a9df3e43a64603ff0b22f62, type: 2}
+  - glyphName: keyboard_semicolon
+    sprite: {fileID: 21300000, guid: 09624f3b25d2b80499d65c6e4647365c, type: 2}
+  - glyphName: keyboard_semicolon_outline
+    sprite: {fileID: 21300000, guid: 9a26323afffc5dd4990fab0f9c1cec40, type: 2}
+  - glyphName: keyboard_shift
+    sprite: {fileID: 21300000, guid: c4ff3a188f081794298b5b7235f725d5, type: 2}
+  - glyphName: keyboard_shift_icon
+    sprite: {fileID: 21300000, guid: b88ab7e90d5a6d94da4c7dde360024d5, type: 2}
+  - glyphName: keyboard_shift_icon_outline
+    sprite: {fileID: 21300000, guid: ddda009baadc2d347816440ce3015b33, type: 2}
+  - glyphName: keyboard_shift_outline
+    sprite: {fileID: 21300000, guid: 300488719d204ba4987051139719a47d, type: 2}
+  - glyphName: keyboard_slash_back
+    sprite: {fileID: 21300000, guid: 194f4be65df20b94c98ef9e02fb2dd9d, type: 2}
+  - glyphName: keyboard_slash_back_outline
+    sprite: {fileID: 21300000, guid: fd06304905b4aae4b98ad501cca24c7d, type: 2}
+  - glyphName: keyboard_slash_forward
+    sprite: {fileID: 21300000, guid: 637791c7e7b5f9b47819d3d0e64afa7e, type: 2}
+  - glyphName: keyboard_slash_forward_outline
+    sprite: {fileID: 21300000, guid: 3d642b130d402e3408400c1b71509750, type: 2}
+  - glyphName: keyboard_space
+    sprite: {fileID: 21300000, guid: 45ca098c656b57d45b58889c875bee24, type: 2}
+  - glyphName: keyboard_space_icon
+    sprite: {fileID: 21300000, guid: fb39279fe6b1b33418906a631322f431, type: 2}
+  - glyphName: keyboard_space_icon_outline
+    sprite: {fileID: 21300000, guid: 8ff3a0beb03681e43bd7981629591df4, type: 2}
+  - glyphName: keyboard_space_outline
+    sprite: {fileID: 21300000, guid: ec876a0a316ad3641b26e740f59b7baa, type: 2}
+  - glyphName: keyboard_t
+    sprite: {fileID: 21300000, guid: 1fee3b9a41190f84aa17eabf6be1bc79, type: 2}
+  - glyphName: keyboard_t_outline
+    sprite: {fileID: 21300000, guid: 7407909f5e0cfd244a2e2d18877ca598, type: 2}
+  - glyphName: keyboard_tab
+    sprite: {fileID: 21300000, guid: af0430cd26913bf46b4502751d4fad71, type: 2}
+  - glyphName: keyboard_tab_icon
+    sprite: {fileID: 21300000, guid: 604a8f1e100e2754e9186f7343161092, type: 2}
+  - glyphName: keyboard_tab_icon_alternative
+    sprite: {fileID: 21300000, guid: ab867df228501c54f8adf5645f531b0e, type: 2}
+  - glyphName: keyboard_tab_icon_alternative_outline
+    sprite: {fileID: 21300000, guid: 0b9d3e660160b0c4c8ba8f01adc7a0e7, type: 2}
+  - glyphName: keyboard_tab_icon_outline
+    sprite: {fileID: 21300000, guid: 503608016865875439d9be306511bdbd, type: 2}
+  - glyphName: keyboard_tab_outline
+    sprite: {fileID: 21300000, guid: 9608cd5e292f0b942977300da281b2b0, type: 2}
+  - glyphName: keyboard_tilde
+    sprite: {fileID: 21300000, guid: 320473aa0693f144a957f3c6ee618f58, type: 2}
+  - glyphName: keyboard_tilde_outline
+    sprite: {fileID: 21300000, guid: 0fe7828022a5be143868b3ab07aa18b9, type: 2}
+  - glyphName: keyboard_u
+    sprite: {fileID: 21300000, guid: a10895d9e85e88d40902a6291c4e3523, type: 2}
+  - glyphName: keyboard_u_outline
+    sprite: {fileID: 21300000, guid: cb05aff935074cf48bcde568f8cc3604, type: 2}
+  - glyphName: keyboard_underscore
+    sprite: {fileID: 21300000, guid: f66a5af3cdd963549b9e69c851835468, type: 2}
+  - glyphName: keyboard_underscore_outline
+    sprite: {fileID: 21300000, guid: 6e7b356db5fddab43a7e74623c8ad3ec, type: 2}
+  - glyphName: keyboard_v
+    sprite: {fileID: 21300000, guid: 07f1b0c42e6446d4da0ba820c9b25335, type: 2}
+  - glyphName: keyboard_v_outline
+    sprite: {fileID: 21300000, guid: bda3782de305e374b9f8ccd85211237b, type: 2}
+  - glyphName: keyboard_w
+    sprite: {fileID: 21300000, guid: e08445ca0dbce464ebb995cff0839cf4, type: 2}
+  - glyphName: keyboard_w_outline
+    sprite: {fileID: 21300000, guid: 5083db98015998e4fb86ca33b768e4dc, type: 2}
+  - glyphName: keyboard_win
+    sprite: {fileID: 21300000, guid: ece647f5d012fc54398d7d5b325ad0da, type: 2}
+  - glyphName: keyboard_win_outline
+    sprite: {fileID: 21300000, guid: 088c1dade7cd4a549874d79cef48749c, type: 2}
+  - glyphName: keyboard_x
+    sprite: {fileID: 21300000, guid: c40e092d9eb40c64ebdbe1fb7b58162a, type: 2}
+  - glyphName: keyboard_x_outline
+    sprite: {fileID: 21300000, guid: ed91a27dd905e7b4e80e253bdd5f43d6, type: 2}
+  - glyphName: keyboard_y
+    sprite: {fileID: 21300000, guid: e4f37ff34840dba49a9627a09e609942, type: 2}
+  - glyphName: keyboard_y_outline
+    sprite: {fileID: 21300000, guid: cb7ae22aeb2229148b67f3430da13b39, type: 2}
+  - glyphName: keyboard_z
+    sprite: {fileID: 21300000, guid: 497ded83071b9e444882c92e702cd893, type: 2}
+  - glyphName: keyboard_z_outline
+    sprite: {fileID: 21300000, guid: 4f2d90244c77a744ea50ec772e329303, type: 2}
+  - glyphName: mouse
+    sprite: {fileID: 21300000, guid: fe8149348e2260b49a64749dd44f6aea, type: 2}
+  - glyphName: mouse_horizontal
+    sprite: {fileID: 21300000, guid: 58699832802f9fc4a8c16d2ab3798f0a, type: 2}
+  - glyphName: mouse_left
+    sprite: {fileID: 21300000, guid: 25cb9fd34a6990a48bf322242836555d, type: 2}
+  - glyphName: mouse_left_outline
+    sprite: {fileID: 21300000, guid: cab16199a1713684ca64d5122cbda9a2, type: 2}
+  - glyphName: mouse_move
+    sprite: {fileID: 21300000, guid: 3aa9867503cde424ea82c447c6456936, type: 2}
+  - glyphName: mouse_outline
+    sprite: {fileID: 21300000, guid: b79903e5268e8f6409b3b970e4871bad, type: 2}
+  - glyphName: mouse_right
+    sprite: {fileID: 21300000, guid: aff8088dfbf934d4eb601f7e25989715, type: 2}
+  - glyphName: mouse_right_outline
+    sprite: {fileID: 21300000, guid: 01ec13249708f634ab1568c614c8ca6a, type: 2}
+  - glyphName: mouse_scroll
+    sprite: {fileID: 21300000, guid: 70d9d56ed16d31c4aa0a436ff1d39984, type: 2}
+  - glyphName: mouse_scroll_down
+    sprite: {fileID: 21300000, guid: 0ab2207484ee82848bd77f1cccc31c59, type: 2}
+  - glyphName: mouse_scroll_down_outline
+    sprite: {fileID: 21300000, guid: 7d59772e6ef86e34e80e84ab82d47738, type: 2}
+  - glyphName: mouse_scroll_outline
+    sprite: {fileID: 21300000, guid: 5b8e8e5d21d21844ea34b2e8c00982bd, type: 2}
+  - glyphName: mouse_scroll_up
+    sprite: {fileID: 21300000, guid: c2244cbee22f4174aa1671349650292c, type: 2}
+  - glyphName: mouse_scroll_up_outline
+    sprite: {fileID: 21300000, guid: 8de1992616f96934f8fa14f5bea056eb, type: 2}
+  - glyphName: mouse_scroll_vertical
+    sprite: {fileID: 21300000, guid: 71994656caf12504c8ee24611edd25a2, type: 2}
+  - glyphName: mouse_scroll_vertical_outline
+    sprite: {fileID: 21300000, guid: b02458d85fa55b04491b70da0bde80a8, type: 2}
+  - glyphName: mouse_side
+    sprite: {fileID: 21300000, guid: 7e79e3d3e71b0f04da5627b4f63d37cb, type: 2}
+  - glyphName: mouse_side_back
+    sprite: {fileID: 21300000, guid: 1e96b80db1062ee4abebe50fd733b998, type: 2}
+  - glyphName: mouse_side_back_outline
+    sprite: {fileID: 21300000, guid: db6dcf48d1cedca4e8b5814becff7981, type: 2}
+  - glyphName: mouse_side_forward
+    sprite: {fileID: 21300000, guid: e7d8c5c73a60b7d4fb3745669eb33dd4, type: 2}
+  - glyphName: mouse_side_forward_outline
+    sprite: {fileID: 21300000, guid: 149abdfb100658f4f99f232027e6f6e0, type: 2}
+  - glyphName: mouse_side_outline
+    sprite: {fileID: 21300000, guid: 474fbb7213497de44b00c3d5b28dc640, type: 2}
+  - glyphName: mouse_small
+    sprite: {fileID: 21300000, guid: 3703fc7c254481b489fa755d24498589, type: 2}
+  - glyphName: mouse_vertical
+    sprite: {fileID: 21300000, guid: 7f708dde895a07f4cbaa3408fb6751d2, type: 2}

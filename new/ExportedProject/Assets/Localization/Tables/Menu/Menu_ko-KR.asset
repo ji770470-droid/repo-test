@@ -1,0 +1,1773 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: 34eb52076fbb290499e6ba6b36f372e8, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324496
+  m_TableData:
+  - m_Id: 33712689940168712
+    m_Localized: "내 버전: {versionSelf}\n방 버전: {version}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324496
+  - m_Id: 53350507566661632
+    m_Localized: "정말 참여할 거예요?\n{lobbyName}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324496
+  - m_Id: 5801515992834048
+    m_Localized: '{players:list:{}|,   |   및   }'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324496
+  - m_Id: 33437954593423360
+    m_Localized: 저장 파일은 동시에 {limit}개까지 만들 수 있습니다. 저장 파일을 몇 개 지워서 공간을 만들어야 새 저장 파일을 만들 수 있습니다.
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324496
+  - m_Id: 23207164712574976
+    m_Localized: '{ping}ms'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324496
+  - m_Id: 23197572767145984
+    m_Localized: '{ping}ms'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324496
+  - m_Id: 30862829524254720
+    m_Localized: 레벨 {number}
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324496
+  - m_Id: 62270994624512
+    m_Localized: 비공개 게임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790336
+    m_Localized: 공개 게임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790337
+    m_Localized: 친구 방에 합류
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790338
+    m_Localized: 싱글플레이어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790339
+    m_Localized: 튜토리얼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21739271462313984
+    m_Localized: 커스터마이징
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790340
+    m_Localized: 설정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790341
+    m_Localized: 게임 종료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728038916096
+    m_Localized: 게임 주최
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887616
+    m_Localized: "컴퓨터 사양이 제일 좋은 친구가\n주최해야 합니다.\n\n그게 본인인가요?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887617
+    m_Localized: 그럼요!  :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887618
+    m_Localized: 아뇨...  :'(
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887619
+    m_Localized: 주의
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887620
+    m_Localized: 모르는 사람과 플레이하면 부정행위자나 아주 무례한 사람을 만날 수 있습니다...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887621
+    m_Localized: 알겠어요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887622
+    m_Localized: 그러면 안 할래요 :(
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170002669568
+    m_Localized: 게임 종료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029696
+    m_Localized: 게임을 아예 종료할까요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029697
+    m_Localized: 네
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029698
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735488
+    m_Localized: 메인 메뉴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735489
+    m_Localized: 메인 메뉴로 나갈까요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735490
+    m_Localized: 네
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735491
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029699
+    m_Localized: 자폭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029700
+    m_Localized: 진심인가요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029701
+    m_Localized: 전 글렀네요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029702
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689910808576
+    m_Localized: 추방당함
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168704
+    m_Localized: 방장이 추방했습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168705
+    m_Localized: 헉 알겠어요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168706
+    m_Localized: 연결 끊김
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390400
+    m_Localized: '원인:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168708
+    m_Localized: 로딩에서 멈춤
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168709
+    m_Localized: 방장이 연결 끊김
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390401
+    m_Localized: 이 방에서 추방당했습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168710
+    m_Localized: 헉 알겠어요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168711
+    m_Localized: 게임 버전 불일치
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168713
+    m_Localized: 헉 알겠어요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168714
+    m_Localized: 방 닫힘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168715
+    m_Localized: 방이 닫혔습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168716
+    m_Localized: 헉 알겠어요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507528912896
+    m_Localized: 서버 참여
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661633
+    m_Localized: 넹!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661634
+    m_Localized: 아뇨!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235048194048
+    m_Localized: 메뉴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554176
+    m_Localized: 계속
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554177
+    m_Localized: 커스터마이징
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554178
+    m_Localized: 설정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554179
+    m_Localized: 자폭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554180
+    m_Localized: 달 상태
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554181
+    m_Localized: 메인 메뉴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554182
+    m_Localized: 게임 종료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118074785792
+    m_Localized: 달 상태
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757312
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757313
+    m_Localized: 초승달
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757314
+    m_Localized: 트럭의 치유 장치가 체력을 35 회복시킵니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757315
+    m_Localized: 이제 귀중품으로 몬스터를 쓰러트리기가 어려워졌습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757316
+    m_Localized: 반달
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757317
+    m_Localized: 몬스터로 인해 그래버에 과부하가 걸립니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757318
+    m_Localized: 몬스터가 구덩이에 빠져서 큰 피해를 받아도 생존할 수 있습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757319
+    m_Localized: 트럭의 치유 장치가 체력을 25 회복시킵니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757320
+    m_Localized: 보름달
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757321
+    m_Localized: 몬스터로 인해 그래버에 과부하가 총 25% 더 걸립니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757322
+    m_Localized: 몬스터가 구덩이에 빠져도 피해를 덜 받습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757323
+    m_Localized: 슈퍼 문
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757324
+    m_Localized: 몬스터 구체가 부서지면 폭발합니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757325
+    m_Localized: 몬스터로 인해 그래버에 과부하가 총 50% 더 걸립니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757326
+    m_Localized: 몬스터는 구덩이에 빠져도 피해를 훨씬 덜 받습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029706
+    m_Localized: '< 뒤로'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029707
+    m_Localized: 새 게임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029708
+    m_Localized: 싱글플레이어 모드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029709
+    m_Localized: 멀티플레이어 모드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029710
+    m_Localized: 저장된 게임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029711
+    m_Localized: 저장된 게임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029712
+    m_Localized: 재미있게 플레이한 게임을 지난번에 끊은 지점부터 이어서 할 수 있습니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029713
+    m_Localized: 저장 파일 삭제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029714
+    m_Localized: 저장 파일 불러오기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029715
+    m_Localized: 백업 사용
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10257803930230784
+    m_Localized: (클릭으로 이름 변경)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7715786482245632
+    m_Localized: 손상된 저장 파일
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029717
+    m_Localized: '현재 달:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549056
+    m_Localized: '총 회수액:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549057
+    m_Localized: 죄송합니다!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549058
+    m_Localized: "\"저장 파일 삭제\"를 누르면 저장 파일 폴더를\n통째로 지울 수 있습니다."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33065608682569728
+    m_Localized: 혼자 해내셨네요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730571982659584
+    m_Localized: 이런!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730572012019712
+    m_Localized: 손상된 저장 파일
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179729825792
+    m_Localized: 저장 파일 이름 변경
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991616
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991617
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296960
+    m_Localized: 새 게임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296961
+    m_Localized: 게임을 시작할까요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296962
+    m_Localized: 네!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296963
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954568257536
+    m_Localized: 저장 파일 한도 도달
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954593423361
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853696
+    m_Localized: 저장 파일 불러오기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853697
+    m_Localized: 이 저장 파일을 불러올까요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853698
+    m_Localized: 네!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853699
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853700
+    m_Localized: 저장 파일 삭제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853701
+    m_Localized: 이 저장 파일을 정말 정말 영원히 삭제하시겠어요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853702
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853703
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853704
+    m_Localized: 백업 파일로 복원
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853705
+    m_Localized: "이 저장 파일을 최신 백업 파일로 덮어쓸까요?\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853706
+    m_Localized: 네!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853707
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853708
+    m_Localized: 지역
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853709
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853710
+    m_Localized: 최적 지역 선택
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853711
+    m_Localized: 아시아
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853712
+    m_Localized: 오스트레일리아
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853713
+    m_Localized: 캐나다 동부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853714
+    m_Localized: 중국 본토
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853715
+    m_Localized: 유럽
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853716
+    m_Localized: 홍콩
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853717
+    m_Localized: 인도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853718
+    m_Localized: 일본
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853719
+    m_Localized: 남아프리카
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853720
+    m_Localized: 남미
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853721
+    m_Localized: 한국
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853722
+    m_Localized: 터키
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853723
+    m_Localized: 아랍 에미리트
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853724
+    m_Localized: 미국 동부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853725
+    m_Localized: 미국 서부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853726
+    m_Localized: 미국 중남부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074834644992
+    m_Localized: 공개 게임
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810816
+    m_Localized: 무작위 매칭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810817
+    m_Localized: 서버 목록
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810818
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810819
+    m_Localized: 서버 목록
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810820
+    m_Localized: 검색
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810821
+    m_Localized: 새로 생성
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810822
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810823
+    m_Localized: 검색
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810824
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810825
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810826
+    m_Localized: 새 서버 생성
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810827
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810828
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343564980224
+    m_Localized: 설정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534656
+    m_Localized: 게임플레이
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534657
+    m_Localized: 그래픽
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534658
+    m_Localized: 음향
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534659
+    m_Localized: 조작
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534660
+    m_Localized: 언어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534661
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534662
+    m_Localized: 켜기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534663
+    m_Localized: 끄기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534664
+    m_Localized: 토글
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534665
+    m_Localized: 길게 누르기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938048
+    m_Localized: 끄기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938049
+    m_Localized: 매우 낮음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938050
+    m_Localized: 낮음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938051
+    m_Localized: 보통
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938052
+    m_Localized: 기본
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938053
+    m_Localized: 끄기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938054
+    m_Localized: 최소
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938055
+    m_Localized: 전부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938056
+    m_Localized: 창 모드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938057
+    m_Localized: 전체 화면
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938058
+    m_Localized: 무제한
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938059
+    m_Localized: 매우 낮음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938060
+    m_Localized: 낮음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938061
+    m_Localized: 보통
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938062
+    m_Localized: 높음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938063
+    m_Localized: 매우 높음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938064
+    m_Localized: 매우 낮음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938065
+    m_Localized: 낮음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938066
+    m_Localized: 보통
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938067
+    m_Localized: 높음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938068
+    m_Localized: 매우 높음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938069
+    m_Localized: 매우 낮음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938070
+    m_Localized: 낮음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938071
+    m_Localized: 보통
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938072
+    m_Localized: 높음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938073
+    m_Localized: 매우 높음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938074
+    m_Localized: 작음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938075
+    m_Localized: 보통
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938076
+    m_Localized: 기본
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938077
+    m_Localized: 없음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534674
+    m_Localized: 게임플레이
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534675
+    m_Localized: 기본 설정으로 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605050462208
+    m_Localized: 게임플레이 설정 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822336
+    m_Localized: 게임플레이 설정을 기본값으로 초기화할까요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822337
+    m_Localized: 네!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822338
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534676
+    m_Localized: 팁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534677
+    m_Localized: 플레이어 이름
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534678
+    m_Localized: 광과민증
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534679
+    m_Localized: 거미 공포증
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534680
+    m_Localized: 조준 감도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534681
+    m_Localized: 카메라 움직임 보정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534682
+    m_Localized: 카메라 흔들림
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534683
+    m_Localized: 카메라 노이즈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534684
+    m_Localized: 카메라 애니메이션
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36617102426701824
+    m_Localized: 수직 축 반전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534686
+    m_Localized: 아이템 장착 해제 시 자동 잡기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534687
+    m_Localized: 내 활동 표시
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534688
+    m_Localized: 치장품
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822339
+    m_Localized: 그래픽
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534689
+    m_Localized: 기본 설정으로 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822340
+    m_Localized: 그래픽 설정 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822341
+    m_Localized: 그래픽 설정을 초기화할까요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822342
+    m_Localized: 네!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822343
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534690
+    m_Localized: 창 모드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534691
+    m_Localized: 수직 동기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534692
+    m_Localized: 감마
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534693
+    m_Localized: 최대 FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534694
+    m_Localized: 빛 거리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534695
+    m_Localized: 그림자 품질
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534696
+    m_Localized: 그림자 거리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534697
+    m_Localized: 모션 블러
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534698
+    m_Localized: 렌즈 왜곡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534699
+    m_Localized: 블룸
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534700
+    m_Localized: 색수차
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534701
+    m_Localized: 그레인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534702
+    m_Localized: 반복 글리치 효과
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534703
+    m_Localized: 픽셀화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54361496021958656
+    m_Localized: 거울 품질
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534704
+    m_Localized: 음향
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534705
+    m_Localized: 기본 설정으로 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723968
+    m_Localized: 음향 설정 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723969
+    m_Localized: 음향 설정을 초기화할까요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723970
+    m_Localized: 네!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723971
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534706
+    m_Localized: 전체 음량
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534707
+    m_Localized: 음악 음량
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444544
+    m_Localized: 효과음 음량
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534709
+    m_Localized: 거리 기반 음성 음량
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444545
+    m_Localized: 문자 변환 음성 음량
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534711
+    m_Localized: 마이크
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534712
+    m_Localized: 마이크 음량
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534713
+    m_Localized: 눌러서 말하기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534714
+    m_Localized: 조작
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534715
+    m_Localized: 기본 설정으로 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723972
+    m_Localized: 조작 설정 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723973
+    m_Localized: 조작 설정을 초기화할까요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723974
+    m_Localized: 네!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723975
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53646107088584704
+    m_Localized: 새로 지정할 버튼을 누르세요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534716
+    m_Localized: 이동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534717
+    m_Localized: 앞으로 이동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534718
+    m_Localized: 왼쪽으로 이동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534719
+    m_Localized: 뒤로 이동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534720
+    m_Localized: 오른쪽으로 이동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534721
+    m_Localized: 점프
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534722
+    m_Localized: 웅크리기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534723
+    m_Localized: 달리기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534724
+    m_Localized: 구르기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534725
+    m_Localized: 잡기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534726
+    m_Localized: 잡기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534727
+    m_Localized: 돌리기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534728
+    m_Localized: 밀기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534729
+    m_Localized: 당기기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534730
+    m_Localized: 기타
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534731
+    m_Localized: 지도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534732
+    m_Localized: 상호작용
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534733
+    m_Localized: 인벤토리 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534734
+    m_Localized: 인벤토리 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534735
+    m_Localized: 인벤토리 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534736
+    m_Localized: 채팅
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534737
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534738
+    m_Localized: 뒤로
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534739
+    m_Localized: 메뉴
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534740
+    m_Localized: 다음 대상 관전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534741
+    m_Localized: 이전 대상 관전
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534742
+    m_Localized: 눌러서 말하기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534743
+    m_Localized: 음소거/해제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534744
+    m_Localized: 플레이어 감정표현
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145570844672
+    m_Localized: 분노
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593408
+    m_Localized: 슬픔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593409
+    m_Localized: 의심
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593410
+    m_Localized: 눈 감음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593411
+    m_Localized: 두려움
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593412
+    m_Localized: 기쁨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534751
+    m_Localized: 언어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534752
+    m_Localized: 프리셋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534753
+    m_Localized: 머리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534754
+    m_Localized: 팔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534755
+    m_Localized: 몸통
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534756
+    m_Localized: 다리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534757
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534758
+    m_Localized: 색 선택
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534759
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534760
+    m_Localized: 삭제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534761
+    m_Localized: 모자
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534762
+    m_Localized: 오른팔 장식
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534763
+    m_Localized: 왼팔 장식
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534764
+    m_Localized: 오른 다리 장식
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534765
+    m_Localized: 왼 다리 장식
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534766
+    m_Localized: 머리 상부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534767
+    m_Localized: 머리 하부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534768
+    m_Localized: 상체
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534769
+    m_Localized: 하체
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534770
+    m_Localized: 오른팔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534771
+    m_Localized: 왼팔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534772
+    m_Localized: 오른 다리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534773
+    m_Localized: 왼 다리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534774
+    m_Localized: 그래버
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534775
+    m_Localized: 오른쪽 눈꺼풀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728960
+    m_Localized: 왼쪽 눈꺼풀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840070594560
+    m_Localized: 얼굴 상부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840091566080
+    m_Localized: 얼굴 중부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728962
+    m_Localized: 귀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728963
+    m_Localized: 아이웨어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403103870976
+    m_Localized: 오른쪽 신발
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728965
+    m_Localized: 상의
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728966
+    m_Localized: 하의
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403133231104
+    m_Localized: 왼쪽 신발
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728969
+    m_Localized: 머리 상부 무늬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728970
+    m_Localized: 머리 하부 무늬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728961
+    m_Localized: 상의 무늬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728968
+    m_Localized: 하의 무늬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008624496640
+    m_Localized: 오른팔 무늬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468160
+    m_Localized: 왼팔 무늬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468161
+    m_Localized: 오른 다리 무늬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468162
+    m_Localized: 왼 다리 무늬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16702161813680128
+    m_Localized: 얼굴 하부
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728971
+    m_Localized: 프리셋 삭제
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728972
+    m_Localized: 이 프리셋을 정말 정말 영원히 삭제하시겠어요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728973
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728974
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241957765120
+    m_Localized: 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930944
+    m_Localized: "정말 모든 신체 부위와 치장품을 장착 해제할까요?\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930945
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930946
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930947
+    m_Localized: 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930948
+    m_Localized: "정말 모든 신체 부위를 장착 해제할까요?\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930949
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930950
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930951
+    m_Localized: 초기화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930952
+    m_Localized: "정말 모든 치장품을 장착 해제할까요?\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930953
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930954
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930955
+    m_Localized: 랜덤화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930956
+    m_Localized: "정말 모든 신체 부위와 치장품을 랜덤화할까요?\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930957
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930958
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930959
+    m_Localized: 랜덤화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930960
+    m_Localized: "정말 모든 신체 부위를 랜덤화할까요?\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930961
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930962
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930963
+    m_Localized: 랜덤화
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930964
+    m_Localized: "정말 모든 치장품을 랜덤화할까요?\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930965
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930966
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835840
+    m_Localized: 색 변경
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835841
+    m_Localized: "진행하면 모든 신체 부위와 치장품의 색이 바뀝니다.\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835842
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835843
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930967
+    m_Localized: 색 변경
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930968
+    m_Localized: "진행하면 모든 신체 부위의 색이 바뀝니다.\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930969
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930970
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930971
+    m_Localized: 색 변경
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930972
+    m_Localized: "진행하면 모든 치장품의 색이 바뀝니다.\n\n돌이킬 수 없습니다!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930973
+    m_Localized: 네! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930974
+    m_Localized: 아니요...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857783631872
+    m_Localized: 비밀번호
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857808797696
+    m_Localized: 건너뛰기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15673645669015552
+    m_Localized: 확인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116045647872
+    m_Localized: 방
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008000
+    m_Localized: '[chat] 눌러 채팅하기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008001
+    m_Localized: 게임 시작
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16030297698066432
+    m_Localized: 플레이어 합류 중...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008002
+    m_Localized: 초대
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008003
+    m_Localized: 설정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008004
+    m_Localized: 커스터마이징
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008005
+    m_Localized: 나가기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008006
+    m_Localized: 게임 시작
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008007
+    m_Localized: "다들 준비됐나요?\n\n일단 게임이 시작되면\n다른 플레이어가 참가할 수 없어요."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008008
+    m_Localized: 네!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008009
+    m_Localized: 앗, 잠깐만요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008010
+    m_Localized: 방 나가기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008011
+    m_Localized: 진심이세요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008012
+    m_Localized: 네
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008013
+    m_Localized: 아니요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650059841536
+    m_Localized: 광과민증 경고
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007360
+    m_Localized: 이 게임은 빛이 번쩍입니다.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007361
+    m_Localized: 어떤 사람은 빛 패턴과 번쩍이는 빛에 노출되면 간질성 발작을 일으킬 수 있습니다. 플레이하다 몸이 불편하면 즉시 플레이를 멈추고 의사와 상담하세요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972608
+    m_Localized: 로딩 중
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972609
+    m_Localized: 로딩이 멈췄나요?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972610
+    m_Localized: 메인 메뉴로 나가려면 [back] 누르기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829494894592
+    m_Localized: 상점
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829524254721
+    m_Localized: 게임 오버
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599407521792
+    m_Localized: 주유소
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687616
+    m_Localized: 폐경기장
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687617
+    m_Localized: 맥자넥 연구소
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687618
+    m_Localized: 헤드맨 저택
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687619
+    m_Localized: 인간 예술 박물관
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687620
+    m_Localized: 스위프트브룸 학교
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474048
+    m_Localized: 선스톤 밸리 리조트
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474049
+    m_Localized: '{hours:conditional:{hours}시간 |}{minutes:conditional:{minutes}분 |}{seconds:conditional:{seconds}초|}'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324496
+  - m_Id: 74362528585474050
+    m_Localized: 문자 음성 변환에 사용할 언어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81298091666300928
+    m_Localized: 게임 언어와 일치
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856340672512
+    m_Localized: 밀기 / 당기기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615552
+    m_Localized: UI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615553
+    m_Localized: 다음 항목 탭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615554
+    m_Localized: 이전 항목 탭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615555
+    m_Localized: 클릭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87379731429711872
+    m_Localized: 조준 가속
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062029873152
+    m_Localized: 차량
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010496
+    m_Localized: 가속
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010497
+    m_Localized: 브레이크 / 후진
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010498
+    m_Localized: 왼쪽 드리프트
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010499
+    m_Localized: 오른쪽 드리프트
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010500
+    m_Localized: 차량 탑승
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010501
+    m_Localized: 감정 표현 휠
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269605806080
+    m_Localized: 붙잡기 예측
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166208
+    m_Localized: 붙잡기 예측 속도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166209
+    m_Localized: 근접 붙잡기 예측
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166210
+    m_Localized: 근접 붙잡기 예측 속도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166211
+    m_Localized: 진동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94776138692288512
+    m_Localized: 진동
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484512382976
+    m_Localized: 합체
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484554326016
+    m_Localized: 분리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338642206720
+    m_Localized: 감정 표현 모드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338684149760
+    m_Localized: 밀기/당기기 모드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442817417216
+    m_Localized: 오른쪽
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442855165952
+    m_Localized: 왼쪽
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93863369772097536
+    m_Localized: 감정 표현 휠 스틱
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324496
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 33712689940168712
+        - id: 53350507566661632
+        - id: 5801515992834048
+        - id: 33437954593423360
+        - id: 23207164712574976
+        - id: 23197572767145984
+        - id: 30862829524254720
+        - id: 74362528585474049

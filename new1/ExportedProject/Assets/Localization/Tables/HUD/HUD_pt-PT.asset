@@ -1,0 +1,843 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_pt-PT
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pt-PT
+  m_SharedData: {fileID: 11400000, guid: 93c94f2962b709d4993a3af1e160d6cf, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6163163424511229957
+  m_TableData:
+  - m_Id: 2984229311066112
+    m_Localized: Ponto de extração ativado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: Ponto de extração concluído
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: Enche o ponto de extração com objetos de valor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: Evita as granadas!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: Encontra o próximo ponto de extração
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: Volta para o camião!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: Bom trabalho!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: Usa [move] para te mover.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: Move-te para encher a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: Usa [move] no teclado até a barra de progresso ficar cheia!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: Prime [jump] para saltar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: Salta para encher a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: Prime [jump] para saltar até a barra de progresso ficar cheia!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: Prime [crouch] para te esgueirares. Assim, é menos provável que os monstros te vejam.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: Esgueira-te para encher a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: Mantém [crouch] premido e usa [move] até a barra de progresso ficar cheia!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: Mantém [crouch] premido para te esconderes debaixo de objetos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: Esconde-te para encher a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: Mantendo [crouch], passa por baixo de um objeto e fica lá até encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: Mantém [sprint] premido para correr. Isto consome energia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: Corre para encher a barra de progresso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: Mantém [sprint] premido e usa [move] para correr até encheres a barra de progresso! Se ficares sem energia, espera que recupere!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: Corre e prime [tumble] para caíres com estilo. Saltar também ajuda!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: Corre, salta e cai para encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: Corre com [sprint], salta com [jump] e prime [tumble] para te lançares. Repete até encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: Agarra objetos com [grab].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: Transporta esse objeto para encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: Mantém [grab] premido num objeto até encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: Usa [pushAndPull] para ajustar a distância dos objetos agarrados.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: Ajusta a distância de um objeto agarrado!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: Mantém [grab] premido num objeto e usa [pushAndPull] para ajustar a distância do objeto agarrado!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: Gira os objetos agarrados com [grab2].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: Gira objetos para encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: Enquanto seguras um objeto com [grab], mantém [grab2] premido e move a mira para o girares. Continua até encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: Pega num objeto e prime [interact] para o ligar ou desligar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: Liga e desliga esse objeto!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: Agarra a bola com [grab] e usa [interact] para a ligares e desligares até encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: Agarra um objeto e usa [inventory1]/[inventory2]/[inventory3] para o guardares no inventário.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: Enche todo o inventário!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: Enquanto seguras um objeto com [grab], prime [inventory1]/[inventory2]/[inventory3]. Preenche todos os espaços do inventário para completares a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: Use [inventory1]/[inventory2]/[inventory3] para retirar itens do inventário.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: Esvazia todo o inventário!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: Usa [inventory1]/[inventory2]/[inventory3] e esvazia todos os espaços para encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: Usa [map] para veres o mapa. O mapa é <b><u>IMPORTANTE</u></b> para te orientares.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: Consulta o mapa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: Mantém [map] premido e consulta o mapa até encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: Isto é um C.A.R.T. Agarra-o pelo puxador.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: Anda um pouco com o C.A.R.T.!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: Agarra o C.A.R.T. pelo puxador com [grab] e anda com ele até encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: Enche os C.A.R.T.s com objetos de valor. Os C.A.R.T.s são <b><u>IMPORTANTES</u></b> para transportares mais coisas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: Enche o C.A.R.T. com objetos de valor!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: Coloca três objetos no C.A.R.T.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: Ativa e enche os <b><u>PONTOS DE EXTRAÇÃO</u></b> com objetos de valor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: Extrai os objetos de valor!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: OLÁ! ENCHE O <b><u>PONTO DE EXTRAÇÃO</u></b> COM OBJETOS DE VALOR!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: Entra no <b><u>CAMIÃO</u></b> e envia uma mensagem ao teu chefe para saíres do nível.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: Entra no camião e envia uma mensagem!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: Entra no camião, agarra a área da mensagem no ecrã com [grab] e mantém premido para enviar a mensagem!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: Partilha a tua saúde com outros jogadores agarrando-os pelo pescoço!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: Reanima outros jogadores extraindo-lhes a cabeça!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: Compra <b><u>CRISTAIS DE ENERGIA</u></b> para a <b><u>ESTAÇÃO DE CARREGAMENTO</u></b> recarregar e reparar o teu equipamento!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: Só pode estar ativo um <b><u>PONTO DE EXTRAÇÃO</u></b> de cada vez. Usa o mapa para encontrares o ponto ativo!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: Prime [chat] para abrir o chat! É divertido!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: Está na hora de sair! O camião cura-te e reanima as cabeças de jogadores que levares contigo!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: Este nível tem vários <b><u>PONTOS DE EXTRAÇÃO</u></b>. Tens de concluir todos para poderes sair!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: Esta é a <b><u>LOJA</u></b>. Extrai os objetos que quiseres comprar. Aqui, nenhum dano é permanente!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: Usa [expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6] para fazeres expressões. Até podes combiná-las!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: Agarrar um monstro passa agora a causar sobrecarga. Quando chegar ao máximo, és lançado pelos ares.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: Várias pessoas reduzem o efeito da sobrecarga.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: Enquanto estás morto, a tua cabeça acumula carga. Usa-a para controlares a cabeça por breves instantes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: Enquanto controlas a tua cabeça, mantém [jump] premido para saltar. Quanto mais tempo mantiveres, mais alto saltas e mais carga gastas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: FAZ FESTAS À CADELA!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22956499448881152
+    m_Localized: '[back] para ignorar'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: Enche os <b><u>PONTOS DE EXTRAÇÃO</u></b> com objetos de valor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: Esta é uma <b><u>CAIXA DE COSMÉTICOS</u></b>. Extrai-a para receberes algo especial!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: Se a caixa sofrer danos, podes <b><u>REPARÁ-LA</u></b> usando a tua própria saúde.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: Insere <b><u>TOKENS DE IMPOSTO</u></b> na máquina da loja para receberes as tuas recompensas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: FOCO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: Compra coisas na loja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: Aproveita a viagem, recupera energias e PREPARA-TE!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: Prime [interact] para inserires o token de imposto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: C.A.R.T Canhão
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: C.A.R.T. Laser
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: C.A.R.T.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: C.A.R.T. de Bolso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: Drone de recarga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: Drone de Leveza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: Drone de Invulnerabilidade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: Drone Rola-Tudo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: Drone de Gravidade Zero
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: Bal-de-Pato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: Localizador de Pontos de Extração
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: Granada com Fita Adesiva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: Granada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: Granada Humana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: Granada Onda Choque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: Granada Atordoante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: Arma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: Blaster de Fótons
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: Pistola de Pulso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: Caçadeira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: Boltzap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: Arma Tranquilizante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: Kit de Vida Grande (100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: Kit de Vida Médio (50)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: Kit de Vida Pequeno (25)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: Soprador de Folhas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: Taco de Basebol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: Frigideira
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: Martelo Insuflável
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: Marreta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: 'Taser Zap '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: Espada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: Mina Explosiva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: Mina Onda Choque
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: MinaZap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: Orbe Zero Gravidade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: Ponte Energética
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: Cristal Energético
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: Defi-Bro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: Pato de Borracha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: Cajado Rolante
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: Cajado do Abismo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: Cajado Zero Gravidade
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: Upgrade Carga Cabeça Solta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: Upgrade Jogadores no Mapa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: Upgrade Descanso Agachado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: Upgrade de Stamina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: Upgrade Salto Extra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: Upgrade de Alcance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: Upgrade de Força
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: Upgrade de Vida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: Upgrade de Sprint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: Upgrade de Escalada em Tombo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: Upgrade de Lançe em Tombo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: Upgrade Asas de Tombo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: Localizador de Objetos de Valor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: Carregador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: Explorador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: 'Semi Walkie-Talkie '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: 'Semi Walkie-Talkies '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: Upgrades
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: Nível
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: Descanso Agachado
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: Carga da Cabeça Solta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: Salto Extra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: Vida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: Lançe em Tombo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: Número de Jogadores no Mapa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: Alcance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: Velocidade de Corrida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: Stamina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: Força
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: Escalada em Tombo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: Asas de Tombo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: Animal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: Bomba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: Nariz Vermelho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: Liga Limpeza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: Gravatinha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: Olháki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: Pato chato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: Elsa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: Mentalista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: Gnomo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: Cabeçudo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: Agarra-Cabeças
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: Abraça-Corações
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: Oculto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: Caçador
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: Oogly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: Manto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: Espanta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: Loom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: Parasita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: Pé-de-chumbo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: Gambito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: Sombrinha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: Carraça
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: Bella
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: Chef
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: Gritão
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: Pestinha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: João Balão
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26547416404832256
+    m_Localized: Manter para sortear ({cost})
+    m_Metadata:
+      m_Items:
+      - rid: 6163163424511229957
+  - m_Id: 26602567563980800
+    m_Localized: Rei dos cromos!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: São todos uns cromos!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: Último cromo de pé
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: Game Over
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 'Os Arruinados:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: 'Modo: Potente'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: 'Modo: Reduzido'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: 'Chat:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: Prime [interact]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: Usa [pushPull] e aponta com [aim] para ajustar a distância dos objetos agarrados.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: Pónei
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: 'Sinal Offline '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: Lista de compras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: Vazio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: Enquanto agarras um objeto com [grab], mantém [pushPull] premido para ajustar a distância com [aim] até encheres a barra de progresso!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: Arma humana
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: Orbe de carregamento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102925565021904896
+    m_Localized: 'Cabo de aventuras '
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 6163163424511229957
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

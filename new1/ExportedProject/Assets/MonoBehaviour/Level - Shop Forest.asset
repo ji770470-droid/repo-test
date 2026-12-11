@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409054382c13ee7d4e9126c1b58d3c2b, type: 3}
+  m_Name: Level - Shop Forest
+  m_EditorClassIdentifier:
+  status: 1
+  NarrativeName: Service Station
+  NarrativeNameLocalized: {fileID: 11400000, guid: 284826797d04a4a4a91b31657b245d09, type: 2}
+  ModuleAmount: 1
+  PassageMaxAmount: 0
+  HasEnemies: 0
+  LoadingGraphic01:
+    prefabName: level shop forest 01
+    resourcePath: Level/Shop/Loading Graphics/Shop - Forest/level shop forest 01
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic02:
+    prefabName: level shop forest 02
+    resourcePath: Level/Shop/Loading Graphics/Shop - Forest/level shop forest 02
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic03:
+    prefabName: level shop forest 03
+    resourcePath: Level/Shop/Loading Graphics/Shop - Forest/level shop forest 03
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ConnectObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  BlockObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  StartRooms:
+  - prefabName: Start Room - Shop Forest - 1
+    resourcePath: Level/Shop/Start Room/Start Room - Shop Forest - 1
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Shop Forest - 2
+    resourcePath: Level/Shop/Start Room/Start Room - Shop Forest - 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesNormal1:
+  - prefabName: Module - Shop - N - Center Extract
+    resourcePath: Level/Shop/Modules/Module - Shop - N - Center Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - N - Corner Stands
+    resourcePath: Level/Shop/Modules/Module - Shop - N - Corner Stands
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - N - Middle Stands
+    resourcePath: Level/Shop/Modules/Module - Shop - N - Middle Stands
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage1: []
+  ModulesDeadEnd1:
+  - prefabName: Module - Shop - DE - Bath Attic
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Bath Attic
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - DE - Car Service
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Car Service
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - DE - Drink Machines
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Drink Machines
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - DE - Painting Secret Shop
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Painting Secret Shop
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - DE - Attic above diner
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Attic above diner
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - DE - Bunker
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Bunker
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - DE - Bunker 2
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Bunker 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - DE - Upper Office
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Upper Office
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Shop - DE - Diner
+    resourcePath: Level/Shop/Modules/Module - Shop - DE - Diner
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction1: []
+  ModulesMega1: []
+  ModulesNormal2: []
+  ModulesPassage2: []
+  ModulesDeadEnd2: []
+  ModulesExtraction2: []
+  ModulesMega2: []
+  ModulesNormal3: []
+  ModulesPassage3: []
+  ModulesDeadEnd3: []
+  ModulesExtraction3: []
+  ModulesMega3: []
+  ModulesSpecialAmount: 1
+  ModulesSpecial:
+  - prefabName: Module - Shop - S - Cosmetic Machine 01
+    resourcePath: Level/Shop/Modules/Module - Shop - S - Cosmetic Machine 01
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ValuablePresets: []
+  MusicPreset: {fileID: 0}
+  ConstantMusicPreset: {fileID: 0}
+  AmbiencePresets:
+  - {fileID: 11400000, guid: dccc00c1a280a9645b92674f3b68e2b8, type: 2}
+  FogColor: {r: 0.8584906, g: 0.8584906, b: 0.8584906, a: 1}
+  FogStartDistance: 20
+  FogEndDistance: 300
+  AmbientColor: {r: 0.26415092, g: 0.26415092, b: 0.26415092, a: 1}
+  AmbientColorAdaptation: {r: 0.2627451, g: 0.2627451, b: 0.2627451, a: 0}
+  ColorTemperature: 5
+  ColorFilter: {r: 1, g: 1, b: 1, a: 1}
+  BloomIntensity: 2.5
+  BloomThreshold: 0.75
+  LensDistortionIntensity: 30
+  VignetteColor: {r: 0.3773585, g: 0.3773585, b: 0.3773585, a: 0}
+  VignetteIntensity: 0.12
+  VignetteSmoothness: 0.558
+  DiscordIcon: level_shop

@@ -1,0 +1,1769 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: 50cb28d3a51fe414989a9b72a420bf4b, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324495
+  m_TableData:
+  - m_Id: 33712689940168712
+    m_Localized: "あなたのバージョン：{versionSelf}\nロビーのバージョン：{version}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324495
+  - m_Id: 53350507566661632
+    m_Localized: 本当に{lobbyName}に参加しますか？
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324495
+  - m_Id: 5801515992834048
+    m_Localized: '{players:list:{}|、   |、   と}'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324495
+  - m_Id: 33437954593423360
+    m_Localized: 同時に保持できるセーブデータは{limit}個までです。新しいセーブデータを作成するには、既存のセーブデータをいくつか削除してください。
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324495
+  - m_Id: 23207164712574976
+    m_Localized: '{ping}ミリ秒'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324495
+  - m_Id: 23197572767145984
+    m_Localized: '{ping}ミリ秒'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324495
+  - m_Id: 30862829524254720
+    m_Localized: レベル{number}
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324495
+  - m_Id: 62270994624512
+    m_Localized: プライベートゲーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790336
+    m_Localized: パブリックゲーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790337
+    m_Localized: フレンドのロビーに参加
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790338
+    m_Localized: シングルプレイヤー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790339
+    m_Localized: チュートリアル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21739271462313984
+    m_Localized: カスタマイズ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790340
+    m_Localized: 設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790341
+    m_Localized: ゲームを終了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728038916096
+    m_Localized: ゲームをホスト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887616
+    m_Localized: "一番性能のいいPCを持っているフレンドがホストになることをおすすめします。\n\nあなたが一番性能のいいPCを持っていますか？"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887617
+    m_Localized: ハハ、はい！:)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887618
+    m_Localized: いや、持ってません…:'(
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887619
+    m_Localized: 警告
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887620
+    m_Localized: ランダムなプレイヤーと遊ぶ場合、チーターやとても意地悪な人に遭遇する可能性があります…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887621
+    m_Localized: わかった
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887622
+    m_Localized: やめておく:(
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170002669568
+    m_Localized: ゲームを終了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029696
+    m_Localized: アプリケーションを完全に終了しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029697
+    m_Localized: はい
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029698
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735488
+    m_Localized: メインメニュー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735489
+    m_Localized: メインメニューに戻りますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735490
+    m_Localized: はい
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735491
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029699
+    m_Localized: 自爆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029700
+    m_Localized: 本当に自爆しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029701
+    m_Localized: 終わりだ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029702
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689910808576
+    m_Localized: キックされた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168704
+    m_Localized: ホストにキックされました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168705
+    m_Localized: ああ、くそ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168706
+    m_Localized: 切断されました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390400
+    m_Localized: 原因：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168708
+    m_Localized: ロード中に停止
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168709
+    m_Localized: ホストが切断されました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390401
+    m_Localized: このロビーからBANされています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168710
+    m_Localized: ああ、くそ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168711
+    m_Localized: ゲームバージョンが違います
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168713
+    m_Localized: ああ、くそ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168714
+    m_Localized: ロビーが閉じた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168715
+    m_Localized: ロビーが閉じられました。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168716
+    m_Localized: ああ、くそ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507528912896
+    m_Localized: サーバーに参加
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661633
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661634
+    m_Localized: いいえ！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235048194048
+    m_Localized: メニュー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554176
+    m_Localized: 続ける
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554177
+    m_Localized: カスタマイズ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554178
+    m_Localized: 設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554179
+    m_Localized: 自爆
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554180
+    m_Localized: 有効な月
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554181
+    m_Localized: メインメニュー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554182
+    m_Localized: ゲームを終了
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118074785792
+    m_Localized: 有効な月
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757312
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757313
+    m_Localized: 三日月
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757314
+    m_Localized: トラックのヒーラーが体力を35回復するようになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757315
+    m_Localized: モンスターがお宝でノックダウンされにくくなります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757316
+    m_Localized: 半月
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757317
+    m_Localized: モンスターがグラバーをオーバーチャージするようになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757318
+    m_Localized: モンスターがピットから大ダメージを受けますが、生き残れるようになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757319
+    m_Localized: トラックのヒーラーが体力を25回復するようになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757320
+    m_Localized: 満月
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757321
+    m_Localized: モンスターがグラバーを合計25%多くオーバーチャージするようになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757322
+    m_Localized: モンスターがピットから受けるダメージが減少します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757323
+    m_Localized: スーパームーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757324
+    m_Localized: 敵のオーブが破壊時に爆発するようになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757325
+    m_Localized: モンスターがグラバーを合計50%多くオーバーチャージするようになります。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757326
+    m_Localized: モンスターがピットから受けるダメージがさらに減少します。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029706
+    m_Localized: '<戻る'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029707
+    m_Localized: 新しいゲーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029708
+    m_Localized: シングルプレイヤーモード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029709
+    m_Localized: マルチプレイヤーモード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029710
+    m_Localized: セーブデータ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029711
+    m_Localized: セーブデータ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029712
+    m_Localized: これまでの冒険を振り返り、前回の続きから再開できます。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029713
+    m_Localized: セーブデータを削除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029714
+    m_Localized: セーブデータを読み込む
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029715
+    m_Localized: バックアップを使用
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10257803930230784
+    m_Localized: （クリックして名前を変更）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7715786482245632
+    m_Localized: 破損したセーブデータ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029717
+    m_Localized: 現在の月：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549056
+    m_Localized: 獲得総額：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549057
+    m_Localized: すみません！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549058
+    m_Localized: "「セーブデータを削除」を押すと、\nセーブフォルダ全体が削除されます。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33065608682569728
+    m_Localized: すべて一人でやり遂げました！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730571982659584
+    m_Localized: おっと！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730572012019712
+    m_Localized: 破損したセーブデータ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179729825792
+    m_Localized: セーブデータの名前を変更
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991616
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991617
+    m_Localized: 確定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296960
+    m_Localized: 新しいゲーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296961
+    m_Localized: ゲームを開始しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296962
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296963
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954568257536
+    m_Localized: セーブデータ数の上限に達しました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954593423361
+    m_Localized: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853696
+    m_Localized: セーブデータを読み込む
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853697
+    m_Localized: このセーブデータを読み込みますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853698
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853699
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853700
+    m_Localized: セーブデータを削除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853701
+    m_Localized: 本当にこのセーブデータを永久に削除しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853702
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853703
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853704
+    m_Localized: バックアップから復元
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853705
+    m_Localized: "このセーブデータを最新のバックアップで上書きしますか？\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853706
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853707
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853708
+    m_Localized: 地域
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853709
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853710
+    m_Localized: 最適な地域を選択
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853711
+    m_Localized: アジア
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853712
+    m_Localized: オーストラリア
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853713
+    m_Localized: カナダ東部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853714
+    m_Localized: 中国本土
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853715
+    m_Localized: ヨーロッパ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853716
+    m_Localized: 香港
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853717
+    m_Localized: インド
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853718
+    m_Localized: 日本
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853719
+    m_Localized: 南アフリカ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853720
+    m_Localized: 南アメリカ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853721
+    m_Localized: 韓国
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853722
+    m_Localized: トルコ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853723
+    m_Localized: アラブ首長国連邦
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853724
+    m_Localized: アメリカ東部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853725
+    m_Localized: アメリカ西部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853726
+    m_Localized: アメリカ中南部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074834644992
+    m_Localized: パブリックゲーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810816
+    m_Localized: ランダムマッチメイキング
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810817
+    m_Localized: サーバーリスト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810818
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810819
+    m_Localized: サーバーリスト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810820
+    m_Localized: 検索
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810821
+    m_Localized: 新規作成
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810822
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810823
+    m_Localized: 検索
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810824
+    m_Localized: 確定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810825
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810826
+    m_Localized: 新しいサーバーを作成
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810827
+    m_Localized: 確定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810828
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343564980224
+    m_Localized: 設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534656
+    m_Localized: ゲームプレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534657
+    m_Localized: グラフィック
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534658
+    m_Localized: オーディオ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534659
+    m_Localized: 操作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534660
+    m_Localized: 言語
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534661
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534662
+    m_Localized: オン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534663
+    m_Localized: オフ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534664
+    m_Localized: 切り替え
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534665
+    m_Localized: 長押し
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938048
+    m_Localized: オフ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938049
+    m_Localized: 最低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938050
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938051
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938052
+    m_Localized: デフォルト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938053
+    m_Localized: オフ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938054
+    m_Localized: 最小
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938055
+    m_Localized: 最大
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938056
+    m_Localized: ウィンドウ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938057
+    m_Localized: フルスクリーン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938058
+    m_Localized: 無制限
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938059
+    m_Localized: 最低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938060
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938061
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938062
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938063
+    m_Localized: 最高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938064
+    m_Localized: 最低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938065
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938066
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938067
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938068
+    m_Localized: 最高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938069
+    m_Localized: 最低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938070
+    m_Localized: 低
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938071
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938072
+    m_Localized: 高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938073
+    m_Localized: 最高
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938074
+    m_Localized: 小
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938075
+    m_Localized: 中
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938076
+    m_Localized: デフォルト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938077
+    m_Localized: なし
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534674
+    m_Localized: ゲームプレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534675
+    m_Localized: デフォルト設定に戻す
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605050462208
+    m_Localized: ゲームプレイ設定をリセット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822336
+    m_Localized: ゲームプレイ設定をデフォルトに戻しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822337
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822338
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534676
+    m_Localized: ヒント
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534677
+    m_Localized: プレイヤー名
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534678
+    m_Localized: 光過敏症
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534679
+    m_Localized: クモ恐怖症
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534680
+    m_Localized: エイム感度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534681
+    m_Localized: カメラスムージング
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534682
+    m_Localized: カメラ揺れ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534683
+    m_Localized: カメラノイズ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534684
+    m_Localized: カメラアニメーション
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36617102426701824
+    m_Localized: 垂直エイム反転
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534686
+    m_Localized: アイテムの装備解除時、自動で持つ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534687
+    m_Localized: リッチプレゼンス
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534688
+    m_Localized: コスメティック
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822339
+    m_Localized: グラフィック
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534689
+    m_Localized: デフォルト設定に戻す
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822340
+    m_Localized: グラフィック設定をリセット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822341
+    m_Localized: グラフィック設定をデフォルトに戻しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822342
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822343
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534690
+    m_Localized: ウィンドウモード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534691
+    m_Localized: 垂直同期
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534692
+    m_Localized: ガンマ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534693
+    m_Localized: 最大FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534694
+    m_Localized: 光源距離
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534695
+    m_Localized: 影の品質
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534696
+    m_Localized: 影の描画距離
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534697
+    m_Localized: モーションブラー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534698
+    m_Localized: レンズ歪み
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534699
+    m_Localized: ブルーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534700
+    m_Localized: 色収差
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534701
+    m_Localized: フィルムグレイン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534702
+    m_Localized: グリッチループ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534703
+    m_Localized: ピクセル化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54361496021958656
+    m_Localized: 鏡像品質
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534704
+    m_Localized: オーディオ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534705
+    m_Localized: デフォルト設定に戻す
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723968
+    m_Localized: オーディオ設定をリセット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723969
+    m_Localized: オーディオ設定をデフォルトに戻しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723970
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723971
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534706
+    m_Localized: マスターボリューム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534707
+    m_Localized: 音楽の音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444544
+    m_Localized: 効果音の音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534709
+    m_Localized: 近接ボイスの音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444545
+    m_Localized: 音声読み上げの音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534711
+    m_Localized: マイク
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534712
+    m_Localized: マイク音量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534713
+    m_Localized: プッシュ・トゥ・トーク
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534714
+    m_Localized: 操作
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534715
+    m_Localized: デフォルト設定に戻す
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723972
+    m_Localized: 操作設定をリセット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723973
+    m_Localized: 操作設定をデフォルトに戻しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723974
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723975
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53646107088584704
+    m_Localized: 新しいキーを押してください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534716
+    m_Localized: 移動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534717
+    m_Localized: 前進
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534718
+    m_Localized: 左に移動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534719
+    m_Localized: 後退
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534720
+    m_Localized: 右に移動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534721
+    m_Localized: ジャンプ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534722
+    m_Localized: しゃがむ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534723
+    m_Localized: ダッシュ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534724
+    m_Localized: タンブル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534725
+    m_Localized: 掴む
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534726
+    m_Localized: 掴む
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534727
+    m_Localized: 回転
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534728
+    m_Localized: 押す
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534729
+    m_Localized: 引く
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534730
+    m_Localized: その他
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534731
+    m_Localized: マップ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534732
+    m_Localized: インタラクト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534733
+    m_Localized: インベントリ1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534734
+    m_Localized: インベントリ2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534735
+    m_Localized: インベントリ3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534736
+    m_Localized: チャット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534737
+    m_Localized: 確定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534738
+    m_Localized: 戻る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534739
+    m_Localized: メニュー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534740
+    m_Localized: 次のプレイヤーに切り替える
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534741
+    m_Localized: 前のプレイヤーに切り替える
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534742
+    m_Localized: プッシュ・トゥ・トーク
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534743
+    m_Localized: ミュート切り替え
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534744
+    m_Localized: プレイヤーの表情
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145570844672
+    m_Localized: 怒り
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593408
+    m_Localized: 悲しみ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593409
+    m_Localized: 疑い
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593410
+    m_Localized: 目を閉じる
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593411
+    m_Localized: 恐怖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593412
+    m_Localized: 喜び
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534751
+    m_Localized: 言語
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534752
+    m_Localized: プリセット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534753
+    m_Localized: 頭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534754
+    m_Localized: 腕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534755
+    m_Localized: 体
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534756
+    m_Localized: 脚
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534757
+    m_Localized: 確定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534758
+    m_Localized: 色を選択
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534759
+    m_Localized: 確定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534760
+    m_Localized: 削除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534761
+    m_Localized: 帽子
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534762
+    m_Localized: 右腕装備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534763
+    m_Localized: 左腕装備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534764
+    m_Localized: 右脚装備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534765
+    m_Localized: 左脚装備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534766
+    m_Localized: 頭上部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534767
+    m_Localized: 頭下部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534768
+    m_Localized: 体上部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534769
+    m_Localized: 体下部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534770
+    m_Localized: 右腕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534771
+    m_Localized: 左腕
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534772
+    m_Localized: 右脚
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534773
+    m_Localized: 左脚
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534774
+    m_Localized: グラバー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534775
+    m_Localized: 右まぶた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728960
+    m_Localized: 左まぶた
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840070594560
+    m_Localized: 顔上部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840091566080
+    m_Localized: 顔中央
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728962
+    m_Localized: 耳
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728963
+    m_Localized: アイウェア
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403103870976
+    m_Localized: 右足装備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728965
+    m_Localized: 上半身装備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728966
+    m_Localized: 下半身装備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403133231104
+    m_Localized: 左足装備
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728969
+    m_Localized: 頭上部オーバーレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728970
+    m_Localized: 頭下部オーバーレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728961
+    m_Localized: 体上部オーバーレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728968
+    m_Localized: 体下部オーバーレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008624496640
+    m_Localized: 右腕オーバーレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468160
+    m_Localized: 左腕オーバーレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468161
+    m_Localized: 右脚オーバーレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468162
+    m_Localized: 左脚オーバーレイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16702161813680128
+    m_Localized: 顔下部
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728971
+    m_Localized: プリセットを削除
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728972
+    m_Localized: 本当にこのプリセットを永久に削除しますか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728973
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728974
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241957765120
+    m_Localized: クリアする
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930944
+    m_Localized: "すべての体パーツとコスメティックを外しますか？\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930945
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930946
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930947
+    m_Localized: 外す
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930948
+    m_Localized: "すべての体パーツを外しますか？\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930949
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930950
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930951
+    m_Localized: 外す
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930952
+    m_Localized: "すべてのコスメティックを外しますか？\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930953
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930954
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930955
+    m_Localized: ランダム設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930956
+    m_Localized: "すべての体パーツとコスメティックをランダムに設定しますか？\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930957
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930958
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930959
+    m_Localized: ランダム設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930960
+    m_Localized: "すべての体パーツをランダムに設定しますか？\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930961
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930962
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930963
+    m_Localized: ランダム設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930964
+    m_Localized: "すべてのコスメティックをランダムに設定しますか？\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930965
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835840
+    m_Localized: 色を変える
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835841
+    m_Localized: "すべての体パーツとコスメティックの色が置き換えられます。\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835842
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835843
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930967
+    m_Localized: 色を変える
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930968
+    m_Localized: "すべての体パーツの色が置き換えられます。\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930969
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930970
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930971
+    m_Localized: 色を変える
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930972
+    m_Localized: "すべてのコスメティックの色が置き換えられます。\n\nこの操作は取り消せません！"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930973
+    m_Localized: はい！:')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930974
+    m_Localized: いいえ…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857783631872
+    m_Localized: パスワード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857808797696
+    m_Localized: スキップ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15673645669015552
+    m_Localized: 確定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116045647872
+    m_Localized: ロビー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008000
+    m_Localized: チャットするには[chat]を押してください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008001
+    m_Localized: ゲームを開始
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16030297698066432
+    m_Localized: プレイヤー参加中…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008002
+    m_Localized: 招待
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008003
+    m_Localized: 設定
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008004
+    m_Localized: カスタマイズ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008005
+    m_Localized: 離脱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008006
+    m_Localized: ゲームを開始
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008007
+    m_Localized: "全員準備はいいですか？\n\nゲームを開始すると新しいプレイヤーは参加できません。"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008008
+    m_Localized: はい！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008009
+    m_Localized: ちょっと待って！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008010
+    m_Localized: ロビーを退出
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008011
+    m_Localized: 本当によろしいですか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008012
+    m_Localized: はい
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008013
+    m_Localized: いいえ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650059841536
+    m_Localized: 光過敏症に関する警告
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007360
+    m_Localized: このゲームには点滅する光が含まれています。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007361
+    m_Localized: 光のパターンや点滅する光にさらされることで、てんかん発作を起こす場合があります。プレイ中に不快感を覚えた場合は直ちにプレイを中止し、医師に相談してください。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972608
+    m_Localized: 読み込み中…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972609
+    m_Localized: 読み込みが止まりましたか？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972610
+    m_Localized: メインメニューに戻るには[back]を押してください
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829494894592
+    m_Localized: ショップ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829524254721
+    m_Localized: ゲームオーバー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599407521792
+    m_Localized: サービスステーション
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687616
+    m_Localized: 処分アリーナ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687617
+    m_Localized: マクヤネック・ステーション
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687618
+    m_Localized: ヘッドマン邸
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687619
+    m_Localized: 人類美術館
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687620
+    m_Localized: スウィフトブルーム・アカデミー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474048
+    m_Localized: サンストーン・バレー・リゾート
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474049
+    m_Localized: '{hours:conditional:{hours}時間 |}{minutes:conditional:{minutes}分 |}{seconds:conditional:{seconds}秒|}'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324495
+  - m_Id: 74362528585474050
+    m_Localized: 読み上げ言語
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81298091666300928
+    m_Localized: 言語を合わせる
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856340672512
+    m_Localized: 押す/引く
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615552
+    m_Localized: UI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615553
+    m_Localized: 次のタブ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615554
+    m_Localized: 前のタブ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615555
+    m_Localized: クリック
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87379731429711872
+    m_Localized: エイム加速
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062029873152
+    m_Localized: 乗り物
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010496
+    m_Localized: 加速
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010497
+    m_Localized: ブレーキ/バック
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010498
+    m_Localized: 左ドリフト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010499
+    m_Localized: 右ドリフト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010500
+    m_Localized: 乗り物に乗る
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010501
+    m_Localized: 表情ホイール
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269605806080
+    m_Localized: グラブリード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166208
+    m_Localized: グラブリード速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166209
+    m_Localized: 近接武器グラブリード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166210
+    m_Localized: 近接武器グラブリード速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166211
+    m_Localized: 振動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94776138692288512
+    m_Localized: 振動
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484512382976
+    m_Localized: 共通
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484554326016
+    m_Localized: 個別
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338642206720
+    m_Localized: 表情モード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338684149760
+    m_Localized: 押す/引くモード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442817417216
+    m_Localized: 右
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442855165952
+    m_Localized: 左
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93863369772097536
+    m_Localized: 表情ホイールスティック
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324495
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 33712689940168712
+        - id: 53350507566661632
+        - id: 5801515992834048
+        - id: 33437954593423360
+        - id: 23207164712574976
+        - id: 23197572767145984
+        - id: 30862829524254720
+        - id: 74362528585474049

@@ -1,0 +1,839 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_th-TH
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: th-TH
+  m_SharedData: {fileID: 11400000, guid: b55153d28cbd6634d8f68dac7b4590aa, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324471
+  m_TableData:
+  - m_Id: 26547416404832256
+    m_Localized: กดค้างเพื่อสุ่มใหม่ ({cost})
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324471
+  - m_Id: 22956499448881152
+    m_Localized: '[back] เพื่อข้าม'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229311066112
+    m_Localized: เปิดใช้งานจุดส่งของแล้ว
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: จุดส่งของเสร็จสิ้นแล้ว
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: เป้าหมายหลัก
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: นำของมีค่าวางที่จุดส่งของ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: หลีกเลี่ยงลูกระเบิด!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: หาจุดส่งของถัดไป
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: กลับไปที่รถบรรทุก!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: ซื้อของในร้านค้า
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: สนุกกับการเดินทาง ชาร์จของให้พร้อม แล้วเตรียมอุปกรณ์!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: เยี่ยมมาก!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: ใช้ [move] เพื่อเคลื่อนที่
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: เคลื่อนที่เพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: ใช้ [move] บนอุปกรณ์ของคุณจนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: กด [jump] เพื่อกระโดด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: กระโดดเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: กด [jump] เพื่อกระโดดจนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: กด [crouch] เพื่อย่อง มอนสเตอร์จะมองเห็นคุณได้ยากขึ้น
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: ย่องเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: กด [crouch] ค้างแล้วใช้ [move] จนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: ใช้ [crouch] เพื่อย่องไปใต้สิ่งของแล้วซ่อนตัว
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: ซ่อนตัวเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: กด [crouch] ค้างแล้วเดินเข้าไปใต้พร็อพ อยู่ตรงนั้นไปจนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: กด [sprint] ค้างเพื่อวิ่งเร็ว การทำเช่นนี้จะใช้พลังงานของคุณ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: วิ่งเร็วเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: กด [sprint] ค้างแล้วใช้ [move] เพื่อวิ่งเร็วจนกว่าแถบความคืบหน้าจะเต็ม! ถ้าพลังงานหมด ให้รอจนกว่าพลังงานจะฟื้นกลับมา!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: วิ่งแล้วกด [tumble] เพื่อล้มอย่างมีสไตล์ กระโดดก็ช่วยได้นะ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: วิ่ง กระโดดแล้วล้มเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: วิ่งด้วย [sprint], กระโดดด้วย [jump] และกด [tumble] เพื่อทิ้งตัวเองลง ให้ทำไปจนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: ดูดจับวัตถุโดยใช้ [grab]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: หิ้วของสิ่งนั้นเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: กด [grab] ค้างบนวัตถุจนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: ใช้ [pushAndPull] เพื่อปรับระยะของวัตถุที่ดูดจับอยู่
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: ปรับระยะของไอเทมที่ดูดจับอยู่!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: กด [grab] ค้างบนวัตถุและใช้ [pushAndPull] เพื่อปรับระยะของไอเทมที่คุณดูดจับ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: หมุนวัตถุที่ดูดจับอยู่โดยใช้ [grab2]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: หมุนสิ่งของเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: ขณะถือวัตถุด้วย [grab] ให้กด [grab2] ค้างและขยับการเล็งของคุณเพื่อหมุนวัตถุ หมุนจนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: ดูดจับและกด [interact] เพื่อกดสลับสถานะไอเทม
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: สลับสถานะเปิดปิดของสิ่งนั้น!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: ดูดจับลูกบอลด้วย [grab] และกดสลับเปิดปิดด้วยการใช้ [interact] จนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: ดูดจับไอเทมและใช้ [inventory1]/[inventory2]/[inventory3] เพื่อวางในช่องเก็บของของคุณ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: เก็บให้ครบทุกช่องเก็บของ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: ขณะถือไอเทมด้วย [grab] ให้กด [inventory1]/[inventory2]/[inventory3] เติมทุกช่องในช่องเก็บของของคุณเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: ใช้ [inventory1]/[inventory2]/[inventory3] เพื่อหยิบไอเทมออกจากช่องเก็บของของคุณ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: ทำให้ช่องเก็บของทั้งหมดว่างเปล่า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: ใช้ [inventory1]/[inventory2]/[inventory3] และทำให้ทุกช่องว่างเปล่าเพื่อเติมเต็มแถบความคืบหน้า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: ใช้ [map] เพื่อดูแผนที่ แผนที่นั้น<b><u>สำคัญ</u></b>สำหรับการนำทาง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: ตรวจสอบแผนที่!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: กด [map] ค้างแล้วดูแผนที่จนกว่าความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: นี่คือ C.A.R.T. ให้ใช้ปืนดูดที่จับ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: เดินไปมากับ C.A.R.T. สักหน่อย!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: ใช้ปืนดูดที่จับ C.A.R.T. ด้วย [grab] และเดินไปมากับมันจนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: นำของมีค่ามาวางใน C.A.R.T. โดย C.A.R.T. นั้น<b><u>สำคัญ</u></b>สำหรับการขนของให้ได้มากขึ้น
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: วางของมีค่าใน C.A.R.T. ให้ครบ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: วางไอเทมสามอย่างลงไปใน C.A.R.T.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: เปิดใช้งานและวางของมีค่าที่<b><u>จุดส่งของ</u></b>ให้ครบ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: ส่งของมีค่า!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: สวัสดี! วางของมีค่าที่<b><u>จุดส่งของ</u></b>ให้ครบ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: เข้า<b><u>รถบรรทุก</u></b>และส่งข้อความถึงเจ้านายของคุณเพื่อออกจากด่าน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: เข้าไปในรถบรรทุกแล้วส่งข้อความ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: เดินเข้าไปในรถบรรทุก กดดูดจับค้างตรงพื้นที่ข้อความบนหน้าจอรถบรรทุกด้วย [grab] เพื่อส่งข้อความ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: แชร์พลังชีวิตของคุณกับผู้เล่นคนอื่นๆ ด้วยการดูดจับคอของพวกเขา!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: คืนชีพผู้เล่นคนอื่นๆ ด้วยการถอดหัวของพวกเขา!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: ซื้อ<b><u>คริสตัลพลังงาน</u></b>สำหรับ<b><u>สถานีชาร์จ</u></b>เพื่อชาร์จพลังงานและซ่อมอุปกรณ์ของคุณ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: มี<b><u>จุดส่งของ</u></b>เพียงแห่งเดียวที่ใช้งานได้ในเวลาเดียวกัน ให้ค้นหาด้วยการใช้แผนที่ของคุณ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: กด [chat] เพื่อเปิดแชต! สนุกนะ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: ได้เวลาออกไปแล้ว รถบรรทุกจะรักษาคุณและคืนชีพให้ผู้เล่นที่หัวถูกหิ้วมา
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: ด่านนี้มี<b><u>จุดส่งของ</u></b>หลายแห่ง คุณต้องเคลียร์ทั้งหมดเพื่อออกไปจากที่นี่!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: นี่คือ<b><u>ร้านค้า</u></b> ให้ส่งไอเทมเพื่อซื้อ ที่นี่ปลอดภัยหายห่วง!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: ใช้ [expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6] เพื่อแสดงออก คุณเอามาผสมได้ด้วยนะ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: ในตอนนี้การดูดจับมอนสเตอร์จะทำให้เกิดโอเวอร์ชาร์จ เมื่อเต็มคุณจะถูกระเบิด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: การช่วยกันหลายคนจะช่วยลดผลกระทบจากโอเวอร์ชาร์จ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: ในขณะที่ตาย หัวของคุณจะชาร์จพลังงาน ใช้การชาร์จนั้นเพื่อเข้าสิงหัวของคุณชั่วคราว
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: ขณะที่กำลังสิงหัวของคุณ ให้กด [jump] เพื่อกระโดด กดค้างเพื่อกระโดดสูงขึ้นโดยมีค่าใช้จ่ายมากขึ้น
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: ลูบเจ้าหมาน้อย!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: วางของมีค่าที่<b><u>จุดส่งของ</u></b>ให้ครบ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: นี่คือ<b><u>กล่องของตกแต่ง</u></b> นำไปส่งเพื่อรับรางวัล
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: ถ้าโดนความเสียหาย คุณสามารถ<b><u>รักษา</u></b>มันได้ด้วยการใช้พลังชีวิตของตัวเอง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: ใส่<b><u>โทเคนภาษี</u></b>เข้าไปในตู้ร้านค้าเพื่อรับรางวัลของคุณ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: กด [interact] เพื่อใส่โทเคนภาษี
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: ปืนใหญ่ C.A.R.T.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: เลเซอร์ C.A.R.T.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: 'โหมด: แข็งแรง'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: 'โหมด: อ่อนแอ'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: C.A.R.T.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: C.A.R.T. พกพา
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: โดรนรีชาร์จ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: โดรนขนนก
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: โดรนคงกระพัน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: โดรนกลิ้ง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: โดรนไร้แรงโน้มถ่วง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: ถังเป็ด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: เครื่องแกะรอยจุดส่งของ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: ลูกระเบิดเทปกาว
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: ลูกระเบิด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: ลูกระเบิดมนุษย์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: ลูกระเบิดคลื่นกระแทก
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: ลูกระเบิดสตัน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: ปืน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: ปืนยิงโฟตอน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: ปืนพัลส์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: ลูกซอง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: หน้าไม้ช็อตไฟฟ้า
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: ปืนยาสลบ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: แพ็กพลังชีวิตใหญ่ (100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: แพ็กพลังชีวิตกลาง (50)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: แพ็กพลังชีวิตเล็ก (25)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: เครื่องเป่าใบไม้
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: ไม้เบสบอล
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: กระทะทอด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: ค้อนเป่าลม
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: ค้อนปอนด์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: ไม้ช็อตไฟฟ้า
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: ดาบ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: ทุ่นระเบิด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: ทุ่นคลื่นกระแทก
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: กับดักช็อตไฟฟ้า
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: ลูกแก้วไร้แรงโน้มถ่วง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: สะพานเฟส
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: คริสตัลพลังงาน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: หุ่นปั๊มหัวใจ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: เป็ดยาง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: ไม้เท้ากลิ้ง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: ไม้เท้าสุญตา
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: ไม้เท้าไร้แรงโน้มถ่วง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: การอัปเกรดแบตเตอรี่หัวขณะตาย
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: การอัปเกรดจำนวนผู้เล่นบนแผนที่
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: การอัปเกรดการย่อตัวพัก
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: การอัปเกรดสตามิน่า
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: การอัปเกรดกระโดดพิเศษ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: การอัปเกรดระยะ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: การอัปเกรดความแข็งแกร่ง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: การอัปเกรดพลังชีวิต
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: การอัปเกรดความเร็ววิ่งเร็ว
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: การอัปเกรดทิ้งตัวปีน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: การอัปเกรดทิ้งตัวดีด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: การอัปเกรดทิ้งตัวร่อน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: เครื่องแกะรอยของมีค่า
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: รถขนของ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: รถสอดแนม
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: วิทยุสื่อสารเซมิบอท
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: วิทยุสื่อสารเซมิบอท
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: ด่าน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: การอัปเกรด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: ย่อตัวพัก
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: แบตเตอรี่หัวขณะตาย
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: กระโดดพิเศษ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: พลังชีวิต
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: ทิ้งตัวดีด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: จำนวนผู้เล่นบนแผนที่
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: ระยะ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: ความเร็ววิ่งเร็ว
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: สตามิน่า
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: ความแข็งแกร่ง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: ทิ้งตัวปีน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: ทิ้งตัวร่อน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: สัตว์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: แบงเกอร์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: คลาวน์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: เบิร์ธเดย์บอย
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: ทีมทำความสะอาด
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: โบว์หูกระต่าย
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: พีปเปอร์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: นักล่ายอดห่วงโซ่
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: เอลซา
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: เมนทัลลิสต์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: โนม
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: เฮดแมน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: เฮดแกร็บ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: ฮาร์ทฮักเกอร์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: ฮิดเดน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: ฮันท์แมน
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: อูกลี
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: โร้บ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: รีพเปอร์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: ลูม
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: สเปวเออร์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: ทรัดจ์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: แกมบิต
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: ชาโดว์ไชลด์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: ทิค
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: เบลลา
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: เชฟ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: อัปสครีม
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: รูแกรต
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: โพนี
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567563980800
+    m_Localized: ราชาแห่งพวกขี้แพ้!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: ทุกคนมันขี้แพ้!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: ขี้แพ้ผู้ยืนหยัดคนสุดท้าย
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: เกมโอเวอร์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 'คนที่พังแล้ว:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: 'แชต:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: กด [interact]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: สัญญาณออฟไลน์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: รายการชอปปิง
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: ว่างเปล่า
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: ใช้ [pushPull] และเล็ง [aim] เพื่อปรับระยะของวัตถุที่ดูดจับอยู่
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: ในระหว่างดูดจับวัตถุด้วย [grab] ให้กด [pushPull] ค้างเพื่อปรับระยะด้วย [aim] จนกว่าแถบความคืบหน้าจะเต็ม!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: ปืนมนุษย์
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: ลูกแก้วชาร์จพลัง
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324471
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

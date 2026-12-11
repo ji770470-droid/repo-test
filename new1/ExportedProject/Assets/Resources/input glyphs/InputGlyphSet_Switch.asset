@@ -1,0 +1,242 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bad2d40ff2d3ab5c3de228486f3b028b, type: 3}
+  m_Name: InputGlyphSet_Switch
+  m_EditorClassIdentifier:
+  deviceType: 3
+  spriteAsset: {fileID: 11400000, guid: 6e0e8e9d3167c904d859503bd83cdaba, type: 2}
+  spriteAssetName: InputGlyphs_Switch
+  entries:
+  - glyphName: controller_switch
+    sprite: {fileID: 21300000, guid: 726bea77048a2b0459c5b95dfdae1e8c, type: 2}
+  - glyphName: controller_switch_joycon_down
+    sprite: {fileID: 21300000, guid: f13701526a5493f4a822eb91dd277554, type: 2}
+  - glyphName: controller_switch_joycon_up
+    sprite: {fileID: 21300000, guid: 6e16276697f53a545a2ab686a6d4acb3, type: 2}
+  - glyphName: controller_switch_pro
+    sprite: {fileID: 21300000, guid: 2ec06692dad8cb04dba9631161e8bfad, type: 2}
+  - glyphName: switch_button_a
+    sprite: {fileID: 21300000, guid: 178ca143e626fd64c84c3b28e1df5606, type: 2}
+  - glyphName: switch_button_a_outline
+    sprite: {fileID: 21300000, guid: 815d538f68f894740ab5364c998d0563, type: 2}
+  - glyphName: switch_button_b
+    sprite: {fileID: 21300000, guid: 5b42b4d5dab9d79438617def5e217db9, type: 2}
+  - glyphName: switch_button_b_outline
+    sprite: {fileID: 21300000, guid: 346d2340fc8c71e47b8a1eac712f4dab, type: 2}
+  - glyphName: switch_button_home
+    sprite: {fileID: 21300000, guid: d7f0047624edced43af1de8f4bd6e148, type: 2}
+  - glyphName: switch_button_home_outline
+    sprite: {fileID: 21300000, guid: 644c7de12e790eb48939fd14713924e6, type: 2}
+  - glyphName: switch_button_l
+    sprite: {fileID: 21300000, guid: a4301691bf7b937458134b824a7ded68, type: 2}
+  - glyphName: switch_button_l_outline
+    sprite: {fileID: 21300000, guid: d604b4adfbc998d41baf8adafe9e2cd3, type: 2}
+  - glyphName: switch_button_minus
+    sprite: {fileID: 21300000, guid: 7b99fa2adc8ad64488a9ab079e1e1562, type: 2}
+  - glyphName: switch_button_minus_outline
+    sprite: {fileID: 21300000, guid: 37924b0a6c972ff4ca83ea040297d8e3, type: 2}
+  - glyphName: switch_button_plus
+    sprite: {fileID: 21300000, guid: bca2bee1bb498734892dece9785bf6de, type: 2}
+  - glyphName: switch_button_plus_outline
+    sprite: {fileID: 21300000, guid: 36775b09613b6214cbcc7b08898b117c, type: 2}
+  - glyphName: switch_button_r
+    sprite: {fileID: 21300000, guid: bb2cf3d789656fb47a55dbc7b292441b, type: 2}
+  - glyphName: switch_button_r_outline
+    sprite: {fileID: 21300000, guid: 3b51e2d7760f974438d4cd20032f9119, type: 2}
+  - glyphName: switch_button_sl
+    sprite: {fileID: 21300000, guid: 032e454a7d71fea449118c693fdbe568, type: 2}
+  - glyphName: switch_button_sl_outline
+    sprite: {fileID: 21300000, guid: 940e4e74ad588694f979d4fc409a32fb, type: 2}
+  - glyphName: switch_button_sr
+    sprite: {fileID: 21300000, guid: 9bb07d17c8a6ada4da3766ce7cbe5252, type: 2}
+  - glyphName: switch_button_sr_outline
+    sprite: {fileID: 21300000, guid: 330a348427ad53c41aa4019c6c1a96d3, type: 2}
+  - glyphName: switch_button_sync
+    sprite: {fileID: 21300000, guid: 48c7b48b93a9a7548aade4cf170f809e, type: 2}
+  - glyphName: switch_button_sync_outline
+    sprite: {fileID: 21300000, guid: 26a85d925a060f54f871799b759af233, type: 2}
+  - glyphName: switch_button_x
+    sprite: {fileID: 21300000, guid: 12d95d9710d37a3498bed58a3b0b7791, type: 2}
+  - glyphName: switch_button_x_outline
+    sprite: {fileID: 21300000, guid: e604a7da5860a184683efeab14e666e7, type: 2}
+  - glyphName: switch_button_y
+    sprite: {fileID: 21300000, guid: 0d94d9627736c1e4abfbe4db2880cb5d, type: 2}
+  - glyphName: switch_button_y_outline
+    sprite: {fileID: 21300000, guid: cb133a878b8c12541b319110b7388d16, type: 2}
+  - glyphName: switch_button_zl
+    sprite: {fileID: 21300000, guid: 647a0fd9e130b424cb7182cda0281593, type: 2}
+  - glyphName: switch_button_zl_outline
+    sprite: {fileID: 21300000, guid: d157fafaf2ba1a54e82e48472d56edbe, type: 2}
+  - glyphName: switch_button_zr
+    sprite: {fileID: 21300000, guid: 94a3438e99030ec4dbdc4a116c59b1ff, type: 2}
+  - glyphName: switch_button_zr_outline
+    sprite: {fileID: 21300000, guid: 535f43f61fcd72e46b6ba75f18917d51, type: 2}
+  - glyphName: switch_buttons
+    sprite: {fileID: 21300000, guid: ef4a616b080853348a5e65db2251a2cc, type: 2}
+  - glyphName: switch_buttons_all
+    sprite: {fileID: 21300000, guid: f599094023400c14e8cf20e5c0b5262c, type: 2}
+  - glyphName: switch_buttons_down
+    sprite: {fileID: 21300000, guid: 4a1ed30e74a6bd24898856705bb53044, type: 2}
+  - glyphName: switch_buttons_down_outline
+    sprite: {fileID: 21300000, guid: cdd9a1944e7963b4a9c05461dce00bcf, type: 2}
+  - glyphName: switch_buttons_horizontal
+    sprite: {fileID: 21300000, guid: f38cda531ab07cb409c409a3917e158a, type: 2}
+  - glyphName: switch_buttons_horizontal_outline
+    sprite: {fileID: 21300000, guid: fb44a23242168994280ab26fbb77ea18, type: 2}
+  - glyphName: switch_buttons_left
+    sprite: {fileID: 21300000, guid: 3c640ab05f76f124391aed1d851d0d1f, type: 2}
+  - glyphName: switch_buttons_left_outline
+    sprite: {fileID: 21300000, guid: da697026d738b744caaeb4d7cf3990e0, type: 2}
+  - glyphName: switch_buttons_none
+    sprite: {fileID: 21300000, guid: 1ad98c325b083e34db8f8846bc44d24d, type: 2}
+  - glyphName: switch_buttons_right
+    sprite: {fileID: 21300000, guid: 45ab99d8a37b73b4fb73b349fd823c53, type: 2}
+  - glyphName: switch_buttons_right_outline
+    sprite: {fileID: 21300000, guid: 66c9b759d85a5a145a0962515f47d85c, type: 2}
+  - glyphName: switch_buttons_up
+    sprite: {fileID: 21300000, guid: bd568c4beed7d6d47a1de81c7b1655b4, type: 2}
+  - glyphName: switch_buttons_up_outline
+    sprite: {fileID: 21300000, guid: 124d795b1e592284483b15b0d734a298, type: 2}
+  - glyphName: switch_buttons_vertical
+    sprite: {fileID: 21300000, guid: 81437d8454df4c643bfc5aaae630ad94, type: 2}
+  - glyphName: switch_buttons_vertical_outline
+    sprite: {fileID: 21300000, guid: 14497f55ec1cd52449b360d2435fa7ef, type: 2}
+  - glyphName: switch_down
+    sprite: {fileID: 21300000, guid: e155673ea7509cd45acf588f5a58a78e, type: 2}
+  - glyphName: switch_down_outline
+    sprite: {fileID: 21300000, guid: d8a71bdedc2b30145a6434fce3362eb5, type: 2}
+  - glyphName: switch_dpad
+    sprite: {fileID: 21300000, guid: 5365d949997d7624081518e1e69d6138, type: 2}
+  - glyphName: switch_dpad_all
+    sprite: {fileID: 21300000, guid: 6dd3f988d83ef164188cefac84467340, type: 2}
+  - glyphName: switch_dpad_down
+    sprite: {fileID: 21300000, guid: 1728953c41b5d134fb5651014c75d7ad, type: 2}
+  - glyphName: switch_dpad_down_outline
+    sprite: {fileID: 21300000, guid: 78f73d36680f7564689345bce18c15d5, type: 2}
+  - glyphName: switch_dpad_horizontal
+    sprite: {fileID: 21300000, guid: 1f7d05fe1fd794948bdb2e92d37cee76, type: 2}
+  - glyphName: switch_dpad_horizontal_outline
+    sprite: {fileID: 21300000, guid: 7c57d977bea45e04e8cdaa4b9c3a805c, type: 2}
+  - glyphName: switch_dpad_left
+    sprite: {fileID: 21300000, guid: 0919db1508808934c828bd41e4ddfd85, type: 2}
+  - glyphName: switch_dpad_left_outline
+    sprite: {fileID: 21300000, guid: b7d0683eaead9fd4c8dce194235f6d39, type: 2}
+  - glyphName: switch_dpad_none
+    sprite: {fileID: 21300000, guid: c326cefefa86117449a50251c46ee572, type: 2}
+  - glyphName: switch_dpad_right
+    sprite: {fileID: 21300000, guid: 842920d7f3516ae46a785ae9fba135d6, type: 2}
+  - glyphName: switch_dpad_right_outline
+    sprite: {fileID: 21300000, guid: e793b48dc39f6b54dae3ffcf5effcccc, type: 2}
+  - glyphName: switch_dpad_up
+    sprite: {fileID: 21300000, guid: 5b19ced7a49c157488a799eae77ae634, type: 2}
+  - glyphName: switch_dpad_up_outline
+    sprite: {fileID: 21300000, guid: 4146cbc4054ac4d428302238e2df2317, type: 2}
+  - glyphName: switch_dpad_vertical
+    sprite: {fileID: 21300000, guid: d24fe6410a0bed34eb8121f3de63f746, type: 2}
+  - glyphName: switch_dpad_vertical_outline
+    sprite: {fileID: 21300000, guid: 584c5644d03d3a942a939519536f9c4b, type: 2}
+  - glyphName: switch_joycon
+    sprite: {fileID: 21300000, guid: 6c253481b528b8b47a59beb3e080eab6, type: 2}
+  - glyphName: switch_joycon_left
+    sprite: {fileID: 21300000, guid: 8c437217a69c34d4586e5afc1496ada3, type: 2}
+  - glyphName: switch_joycon_left_diagonal
+    sprite: {fileID: 21300000, guid: a217ce9359910e94dbb5c1193fd81cf5, type: 2}
+  - glyphName: switch_joycon_left_diagonal_outline
+    sprite: {fileID: 21300000, guid: 41bcae2721774674eb6e665fafa49454, type: 2}
+  - glyphName: switch_joycon_left_horizontal
+    sprite: {fileID: 21300000, guid: cbc15f175bc849646b1051567508efba, type: 2}
+  - glyphName: switch_joycon_left_horizontal_outline
+    sprite: {fileID: 21300000, guid: af141c35b6e8da348a5e6518240a7e4b, type: 2}
+  - glyphName: switch_joycon_left_outline
+    sprite: {fileID: 21300000, guid: 96426989b5fcdaa4fb36300b8a6353cb, type: 2}
+  - glyphName: switch_joycon_left_rotate
+    sprite: {fileID: 21300000, guid: d24d9f3e7ece8ca4bb8b7367ba404bf8, type: 2}
+  - glyphName: switch_joycon_left_rotate_outline
+    sprite: {fileID: 21300000, guid: ba81ef31a1c1cba4b83c80fd43394914, type: 2}
+  - glyphName: switch_joycon_left_vertical
+    sprite: {fileID: 21300000, guid: b9619c79584289648966b67eefef0ad7, type: 2}
+  - glyphName: switch_joycon_left_vertical_outline
+    sprite: {fileID: 21300000, guid: a95a0fdb1da12e6488a5da5050a67a07, type: 2}
+  - glyphName: switch_joycon_outline
+    sprite: {fileID: 21300000, guid: 833c13286a9359840a5d30a1812923cc, type: 2}
+  - glyphName: switch_joycon_right
+    sprite: {fileID: 21300000, guid: 3a9068cc06b6cb944a71d7e8c7506413, type: 2}
+  - glyphName: switch_joycon_right_diagonal
+    sprite: {fileID: 21300000, guid: cf2134c998fc27e4b8d1fe2a41a675c4, type: 2}
+  - glyphName: switch_joycon_right_diagonal_outline
+    sprite: {fileID: 21300000, guid: 9f5f5d6ea7e5d6c479fedc21b0279a04, type: 2}
+  - glyphName: switch_joycon_right_horizontal
+    sprite: {fileID: 21300000, guid: a9c1e01ab4fdf3f4880604c90f64970c, type: 2}
+  - glyphName: switch_joycon_right_horizontal_outline
+    sprite: {fileID: 21300000, guid: 3cda70c11390be14eb10fd6328ad5624, type: 2}
+  - glyphName: switch_joycon_right_outline
+    sprite: {fileID: 21300000, guid: 4a3073c7310e31f41af26ba3a679a8ee, type: 2}
+  - glyphName: switch_joycon_right_rotate
+    sprite: {fileID: 21300000, guid: e117d607a68e1ff4582f29d2ead3af2e, type: 2}
+  - glyphName: switch_joycon_right_rotate_outline
+    sprite: {fileID: 21300000, guid: 74226c58c997c70448c851076461bde4, type: 2}
+  - glyphName: switch_joycon_right_vertical
+    sprite: {fileID: 21300000, guid: f4f79dc926248d24d9996eb6faa9fe6d, type: 2}
+  - glyphName: switch_joycon_right_vertical_outline
+    sprite: {fileID: 21300000, guid: 950ce77d55499bf459b63912f504637d, type: 2}
+  - glyphName: switch_left
+    sprite: {fileID: 21300000, guid: 2fb916cc92e88d14192a453d3f745bba, type: 2}
+  - glyphName: switch_left_outline
+    sprite: {fileID: 21300000, guid: e40375d4694a5e64d85db289f874f37d, type: 2}
+  - glyphName: switch_right
+    sprite: {fileID: 21300000, guid: ef509b1cd2b2b334ca1a09141d066e37, type: 2}
+  - glyphName: switch_right_outline
+    sprite: {fileID: 21300000, guid: e5c36170d34276c40972cb08c170bfd7, type: 2}
+  - glyphName: switch_stick_l
+    sprite: {fileID: 21300000, guid: f42f4e576fcb3a54f93d79f1eed0f840, type: 2}
+  - glyphName: switch_stick_l_down
+    sprite: {fileID: 21300000, guid: 95acfb43994b48d42bf240949b6a5894, type: 2}
+  - glyphName: switch_stick_l_horizontal
+    sprite: {fileID: 21300000, guid: e82e4543e1e2bf64d81befea0cbb93a3, type: 2}
+  - glyphName: switch_stick_l_left
+    sprite: {fileID: 21300000, guid: aae40451776a9714596ca652b87c303b, type: 2}
+  - glyphName: switch_stick_l_press
+    sprite: {fileID: 21300000, guid: ad1faf8b500e9744c93c9e99b2155bf6, type: 2}
+  - glyphName: switch_stick_l_right
+    sprite: {fileID: 21300000, guid: e1de2c1f6631bb24982f93c73b7dc8fd, type: 2}
+  - glyphName: switch_stick_l_up
+    sprite: {fileID: 21300000, guid: 970ce540e4639f64d916e75236a51b91, type: 2}
+  - glyphName: switch_stick_l_vertical
+    sprite: {fileID: 21300000, guid: c4cb01e893f16be4d92ce3f9e53d89f2, type: 2}
+  - glyphName: switch_stick_r
+    sprite: {fileID: 21300000, guid: db097db6ce7533b4e89aeeaefce5a111, type: 2}
+  - glyphName: switch_stick_r_down
+    sprite: {fileID: 21300000, guid: c1d208006ad2e8949a2b0906a82ed455, type: 2}
+  - glyphName: switch_stick_r_horizontal
+    sprite: {fileID: 21300000, guid: 21d4955673bbb844c84d059803872e06, type: 2}
+  - glyphName: switch_stick_r_left
+    sprite: {fileID: 21300000, guid: f3aa697fe87dad140b00e0e1194f21d0, type: 2}
+  - glyphName: switch_stick_r_press
+    sprite: {fileID: 21300000, guid: a1b7e055fbcaec54fb4cf62c664e1c9a, type: 2}
+  - glyphName: switch_stick_r_right
+    sprite: {fileID: 21300000, guid: 32e60eef9b15ee54b8f8fbdd37568277, type: 2}
+  - glyphName: switch_stick_r_up
+    sprite: {fileID: 21300000, guid: 4c2ebbc388476a4498808429fc807915, type: 2}
+  - glyphName: switch_stick_r_vertical
+    sprite: {fileID: 21300000, guid: 9d3346f8d0d77864097ceacaf7ec3ff4, type: 2}
+  - glyphName: switch_stick_side_l
+    sprite: {fileID: 21300000, guid: 199526f87cbc4ec40ac93d201ba26c4c, type: 2}
+  - glyphName: switch_stick_side_r
+    sprite: {fileID: 21300000, guid: 114511259faaf154fbfff2a03e6d21d9, type: 2}
+  - glyphName: switch_stick_top_l
+    sprite: {fileID: 21300000, guid: 5e9df78385e660e429538f5444bb4d45, type: 2}
+  - glyphName: switch_stick_top_r
+    sprite: {fileID: 21300000, guid: f9bbea65ec74c62489aafee762fe49ca, type: 2}
+  - glyphName: switch_up
+    sprite: {fileID: 21300000, guid: f4c5c93b34f156541b11eebf35333d8a, type: 2}
+  - glyphName: switch_up_outline
+    sprite: {fileID: 21300000, guid: 6ea8e84fc308ab24688bcdb4e3f3c5a4, type: 2}

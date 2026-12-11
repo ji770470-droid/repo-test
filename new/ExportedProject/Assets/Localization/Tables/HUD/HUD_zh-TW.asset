@@ -1,0 +1,839 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_zh-TW
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-TW
+  m_SharedData: {fileID: 11400000, guid: b55153d28cbd6634d8f68dac7b4590aa, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324467
+  m_TableData:
+  - m_Id: 26547416404832256
+    m_Localized: 長按可重抽（{cost}）
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324467
+  - m_Id: 22956499448881152
+    m_Localized: 按下[back]來跳過
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229311066112
+    m_Localized: 存放點已啟用
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: 存放點已完成
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: 當前任務：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: 用貴重品把存放點填滿
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: 小心手榴彈！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: 找出下一處存放點
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: 回到卡車上！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: 到商店裡買個東西
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: 一路順風，記得把東西充好電，也記得準備好裝備！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: 讚啦！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: 使用[move]來移動。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: 持續移動，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: 在裝置上使用[move]，直到填滿進度條為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: 使用[jump]來跳躍。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: 持續跳躍，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: 連續按壓[jump]，直到填滿進度條為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: 按下[crouch]來潛行。蹲下之後，比較不容易被怪物看到。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: 持續潛行，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: 按住[crouch]和使用[move]，直到填滿進度條為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: 使用[crouch]從物體下方潛行而過和藏身。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: 持續躲藏，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: 按住[crouch]並走到道具下方，停留在原地，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: 按住[sprint]來衝刺。衝刺會消耗體力。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: 持續衝刺，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: 按住[sprint]並使用[move]來衝刺，直到填滿進度條為止！消耗完體力時，請等待體力恢復！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: 奔跑並按下[tumble]，就能夠來個優雅的狗吃屎。跳躍也是有幫助的喔！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: 持續奔跑、跳躍和摔跤，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: 用[sprint]來奔跑、[jump]來跳躍，並按下[tumble]，就能夠把自己拋出去。重複操作到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: 用[grab]來抓取物品。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: 持續攜帶著該物品，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: 對物品按住[grab]，直到填滿進度條為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: 使用[pushAndPull]來改變已抓取物品的距離。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: 改變已抓取物品的距離！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: 對物品按住[grab]並使用[pushAndPull]，就可以改變已抓取物品的距離！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: 使用[grab2]來旋轉已抓取的物品。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: 持續旋轉物品，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: 使用[grab]拿住物品的同時，按住[grab2]來移動視角，即可轉動該物品。持續旋轉物品，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: 抓取物品並按下[interact]，即可切換物品。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: 試試看切換各種不同物品！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: 反覆使用[grab]來把那顆球拿起來，並且使用[interact]切換，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: 抓取一件物品後，使用[inventory1]/[inventory2]/[inventory3]來將物品放入道具欄位當中。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: 把道具欄位填滿！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: 使用[grab]拿住物品的同時，按下[inventory1]/[inventory2]/[inventory3]。持續將物品放入道具欄位當中，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: 使用[inventory1]/[inventory2]/[inventory3]，即可將物品取出道具欄位。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: 把道具欄位清空！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: 使用[inventory1]/[inventory2]/[inventory3]來清空道具欄位，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: 使用[map]來檢視地圖。地圖是<b><u>重要的</u></b>導航工具。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: 查看地圖！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: 長按[map]以檢視，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: 這是一台推車，把手部分可供抓握。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: 試著到處推推看！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: 使用[grab]來抓著推車把手後隨便到處走走，一直到進度條填滿為止！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: 用貴重物品來填滿推車。推車是載物時<b><u>必備的</u></b>好幫手。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: 試試看用貴重物品來填滿推車！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: 在推車中放入三件物品。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: 啟動<b><u>存放點</u></b>後，用貴重物品將存放點填滿。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: 取出所有貴重物品！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: 哈囉！記得用貴重物品把<b><u>存放點</u></b>填滿喔！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: 進入<b><u>卡車</u></b>並向老闆發送訊息後，即可離開當前關卡。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: 去卡車裡發送訊息！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: 進到卡車裡後，使用[grab]來抓取並按著卡車螢幕當中的訊息區域，就能夠發送訊息了！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: 抓著其他玩家的頸部，就能夠把生命值分享給該玩家！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: 想要幫助其他玩家復活的話，把那位玩家的頭存放好就 OK 了！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: 購買<b><u>能量水晶</u></b>，就可以在<b><u>充電站</u></b>幫裝備充電和維修！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: 同一時間內能夠運作的<b><u>存放點</u></b>只有一處，使用地圖來找到目前正在運作的存放點！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: 按下[chat]打開聊天視窗！很好玩喔，記得試試看！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: 是時候該撤了。卡車除了可以幫你回血，還可以讓死掉玩家的頭復活！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: 這一關有複數個<b><u>存放點</u></b>，需要全部都達到存放標準才能離開！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: 這裡是<b><u>商店</u></b>，必須要存放物品才能開始購物。玩家在商店裡面承受的傷害不會列入計算！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: 使用[expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6]來製作表情。表情還可以混合搭配喔！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: 現在開始，抓取怪物會對你自身造成過載，一旦滿載就會爆炸。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: 玩家人數越多，過載積累速度越慢。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: 進入死亡狀態後，頭部會開始充電，可以利用這段充電期間來短暫附身並控制頭部。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: 附身並控制頭部期間，可按下[jump]來跳躍。長按後可以跳更高，但是電池耗能會更大。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: 趕快去給那隻狗狗摸摸！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: 用貴重物品把<b><u>存放點</u></b>填滿！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: 是<b><u>配件寶箱</u></b>，取出後可獲得獎勵。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: 如果受損，可以使用自己的生命值來<b><u>修復</u></b>。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: 將<b><u>納稅代幣</u></b>投入商店機來領取獎勵。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: 按下[interact]來投入納稅代幣。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: 推車加農炮
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: 推車雷射
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: 模式：強
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: 模式：弱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: 推車
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: 小型推車
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: 充電用無人機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: 大力士無人機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: 金鐘罩無人機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: 滾滾無人機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: 零重力無人機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: 鴨力桶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: 存放點探測器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: 纏繞成捆的手榴彈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: 強力手榴彈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: 一般手榴彈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: 衝擊波手榴彈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: 眩暈手榴彈
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: 槍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: 光子爆裂槍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: 脈衝手槍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: 霰彈槍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: 十字弓
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: 鎮定槍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: 大型急救包（100）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: 中型急救包（50）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: 小型急救包（25）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: 吹葉機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: 球棒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: 平底鍋
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: 充氣錘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: 大鐵鎚
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: 電擊棒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: 劍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: 地雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: 衝擊波地雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: 通電型捕獸夾
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: 零重力球
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: 多功能路面替代裝置
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: 能量水晶
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: 去顫小可愛
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: 黃色鴨鴨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: 滾滾法杖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: 虛空法杖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: 零重力法杖
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: 死頭電池升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: 尚存玩家顯示升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: 蹲姿休息升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: 體力升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: 多段跳躍升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: 抓取範圍升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: 力量升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: 生命值升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: 衝刺速度升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: 翻滾攀登升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: 翻滾發射升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: 翻滾之翼升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: 貴重物品探測器
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: 小型搬運車
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: 甩尾之神
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: 半機器人對講機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: 半機器人對講機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: 關卡
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: 升級
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: 蹲姿休息
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: 死頭電池
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: 多段跳躍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: 生命值
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: 翻滾發射
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: 尚存玩家顯示
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: 抓取範圍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: 衝刺速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: 體力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: 力量
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: 翻滾攀登
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: 翻滾之翼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: 動物
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: 炸彈骷髏
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: 噩夢小丑
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: 忌日快樂
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: 多合一清理小隊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: 瘋捲殘雲
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: 靈魂之窗
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: 醜小鴨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: 人畜無害的汪
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: 念力大師
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: 面目猙獰的侏儒
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: 大頭大頭下雨不愁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: 真・獵頭
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: 抱緊處理
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: 無以名狀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: 真・瞎開槍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: 綠蜘蛛
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: 類・無臉男
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: 剪刀手愛德華的師妹
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: 一定會追到你！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: 誰的假牙掉在地上爬？！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: 不死武士
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: 類・皮質小人
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: 害羞鬼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: 蜱在癢
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: 鬼影三輪車
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: 地獄廚神
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: 蜘蛛？人？
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: 媽媽我要吃糖糖！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: 馬形食蟻獸
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567563980800
+    m_Localized: 魯蛇之王！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: 魯蛇、魯蛇，都是魯蛇！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: 倖存的魯蛇
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: 遊戲結束
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 壯烈犧牲的勇士們：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: 聊天：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: 按下[interact]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: 訊號中斷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: 購物清單
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: 商店空空如也
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: 使用[pushPull]並以[aim]瞄準，調整已抓取物品的距離。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: 使用[grab]抓住物品後，按住[pushPull]並以[aim]調整距離，直到進度條填滿！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: 一般手槍
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: 充電球
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324467
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

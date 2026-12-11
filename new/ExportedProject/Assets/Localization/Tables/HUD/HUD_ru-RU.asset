@@ -1,0 +1,839 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_ru-RU
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ru-RU
+  m_SharedData: {fileID: 11400000, guid: b55153d28cbd6634d8f68dac7b4590aa, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324469
+  m_TableData:
+  - m_Id: 26547416404832256
+    m_Localized: Удерживайте для переброса ({cost})
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324469
+  - m_Id: 22956499448881152
+    m_Localized: '[back] для пропуска'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229311066112
+    m_Localized: Точка сбора активирована
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: Точка сбора завершена
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: ВНИМАНИЕ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: Заполните точку сбора ценными вещами
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: Берегитесь гранат!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: Найдите следующую точку сбора
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: Вернитесь в фургон!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: Вы можете покупать товары в магазине
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: Наслаждайтесь поездкой, пополняйте запасы и ГОТОВЬТЕСЬ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: Отличная работа!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: Используйте [move] для передвижения.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: Двигайтесь, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: Используйте [move] на устройстве, пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: Нажмите [jump], чтобы прыгнуть.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: Прыгайте, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: Нажимайте [jump], чтобы прыгать, пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: Нажмите [crouch], чтобы пригнуться. Так монстры с меньшей вероятностью вас заметят.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: Крадитесь, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: Удерживайте [crouch] и используйте [move], пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: Используйте [crouch], чтобы залезть под что-то и спрятаться.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: Прячьтесь, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: Удерживайте [crouch] и залезьте под что-то. Оставайтесь там, пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: Удерживайте [sprint], чтобы бежать. Это расходует энергию.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: Бегите, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: Удерживайте [sprint] и используйте [move], чтобы бежать, пока шкала прогресса не заполнится! Если энергия закончится, подождите, пока она не восстановится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: Разбегитесь и нажмите [tumble], чтобы упасть со стилем. Попробуйте сделать это и в прыжке!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: Бегайте, прыгайте и падайте, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: Разбегитесь с помощью [sprint], прыгните с помощью [jump] и нажмите [tumble], чтобы выполнить рывок. Делайте это, пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: Берите предметы с помощью [grab].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: Держите этот предмет, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: Зажмите [grab] рядом с предметом, пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: Используйте [pushAndPull], чтобы изменить расстояние до взятого предмета.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: Измените расстояние до взятого предмета!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: Зажмите [grab] рядом с предметом и используйте [pushAndPull], чтобы изменить расстояние до взятого предмета!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: Вращайте взятые объекты с помощью [grab2].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: Вращайте предметы, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: Удерживая предмет с помощью [grab], зажмите [grab2] и двигайте камеру, чтобы вращать его. Вращайте его, пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: Возьмите предмет и нажмите [interact], чтобы взаимодействовать с ним.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: Включайте и выключайте эту штуку!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: Возьмите шар с помощью [grab] и включайте/выключайте его с помощью [interact], пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: Возьмите предмет и используйте [inventory1]/[inventory2]/[inventory3], чтобы поместить его в инвентарь.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: Заполните весь инвентарь!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: Удерживая предмет с помощью [grab], нажмите [inventory1]/[inventory2]/[inventory3]. Займите все ячейки в инвентаре, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: Используйте [inventory1]/[inventory2]/[inventory3], чтобы достать предметы из инвентаря.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: Очистите весь инвентарь!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: Используйте [inventory1]/[inventory2]/[inventory3] и освободите все ячейки, чтобы заполнить шкалу прогресса!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: Используйте [map] для просмотра карты. Карта <b><u>НУЖНА</u></b> для ориентации в пространстве.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: Проверьте карту!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: Удерживайте [map] и смотрите на неё, пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: Это Т.Л.Ж.К. Возьмитесь за её ручку.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: Немного походите с Т.Л.Ж.К.!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: Возьмитесь за ручку Т.Л.Ж.К. с помощью [grab] и походите с ней, пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: Заполняйте Т.Л.Ж.К. ценными вещами. Т.Л.Ж.К. <b><u>НУЖНЫ</u></b>, чтобы переносить больше вещей.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: Наполните Т.Л.Ж.К. ценными вещами!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: Положите три предмета в Т.Л.Ж.К.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: Активируйте <b><u>ТОЧКИ СБОРА</u></b> и заполняйте их ценными вещами.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: Сдайте ценные вещи!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: ПРИВЕТ! СДАЙТЕ ЦЕННЫЕ ВЕЩИ НА <b><u>ТОЧКУ СБОРА</u></b>!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: Зайдите в <b><u>ФУРГОН</u></b> и отправьте сообщение начальнику, чтобы покинуть уровень.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: Зайдите в фургон и отправьте сообщение!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: Зайдите в фургон и зажмите [grab] на экране, чтобы отправить сообщение!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: Делитесь здоровьем с другими игроками, хватая их за шею!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: Чтобы оживить другого игрока, сдайте его голову!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: Покупайте <b><u>КРИСТАЛЛЫ ЭНЕРГИИ</u></b> для <b><u>ЗАРЯДНОЙ СТАНЦИИ</u></b>, чтобы заряжать и ремонтировать снаряжение!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: Одновременно может быть активна только одна <b><u>ТОЧКА СБОРА</u></b>. Найдите её с помощью карты!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: Нажмите [chat], чтобы открыть чат! Это весело!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: Пора уходить. Фургон исцеляет вас и оживляет игроков, головы которых вы принесли!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: На этом уровне несколько <b><u>ТОЧЕК СБОРА</u></b>. Вы должны заполнить их все, чтобы уйти!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: Это <b><u>МАГАЗИН</u></b>, где можно купить разные товары. Здесь вам ничего не грозит!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: Используйте [expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6], чтобы выражать эмоции. Их можно даже смешивать!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: Монстры теперь перегружают ваш захват. При заполнении шкалы перегрузки происходит взрыв.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: Наличие нескольких игроков смягчает эффект перегрузки.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: Пока вы мертвы, ваша голова заряжается. Используйте этот заряд, чтобы ненадолго вернуться в неё.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: Вернувшись в свою голову, зажмите [jump] для прыжка. Чем дольше вы удерживаете, тем выше вы прыгнете (но это отнимет больше сил).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: ПОГЛАДЬТЕ СОБАКУ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: Заполняйте <b><u>ТОЧКИ СБОРА</u></b> ценными вещами.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: Это <b><u>ЯЩИК ВНЕШНЕГО ВИДА</u></b>. Сдайте его и получите награду.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: Если он получит повреждения, вы можете <b><u>ВОССТАНОВИТЬ ЕГО ПРОЧНОСТЬ</u></b> за счёт вашего собственного здоровья.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: Вставьте <b><u>НАЛОГОВЫЕ ЖЕТОНЫ</u></b> в автомат магазина, чтобы забрать награды.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: Нажмите [interact], чтобы вставить налоговый жетон
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: Пушка Т.Л.Ж.К.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: Лазер Т.Л.Ж.К.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: 'Режим: сильный'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: 'Режим: слабый'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: Т.Л.Ж.К.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: КАРМАННАЯ Т.Л.Ж.К.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: Дрон подзарядки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: Дрон лёгкости
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: Дрон нерушимости
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: Дрон переката
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: Дрон невесомости
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: Ведро от уток
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: Трекер точки сбора
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: Связка гранат
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: Граната
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: Граната людей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: Ударная граната
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: Шоковая граната
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: Пистолет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: Фотонный бластер
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: Импульсный пистолет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: Дробовик
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: Электроарбалет
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: Транквилизатор
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: Большая аптечка (100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: Средняя аптечка (50)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: Малая аптечка (25)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: Воздуходувка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: Бита
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: Сковородка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: Надувной молоток
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: Кувалда
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: Шокер
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: Меч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: Взрывная мина
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: Ударная мина
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: Шок-ловушка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: Шар невесомости
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: Фазовый мост
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: Кристалл энергии
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: Дефибриллятор
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: Резиновая уточка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: Посох переката
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: Посох пустоты
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: Посох невесомости
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: Батарея мёртвой головы (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: Счётчик игроков на карте (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: Отдых в приседе (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: Выносливость (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: Ещё один прыжок (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: Дальность (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: Сила (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: Здоровье (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: Скорость бега (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: Карабкание при кувырке (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: Рывок при кувырке (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: Крылья при кувырке (улучшение)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: Искатель ценных вещей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: Тягач
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: Разведчик
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: Рация полубота
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: Рации полуботов
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: Уровень
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: Улучшения
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: Отдых в приседе
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: Батарея мёртвой головы
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: Дополнительный прыжок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: Здоровье
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: Рывок в кувырке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: Счётчик игроков на карте
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: Дальность
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: Скорость бега
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: Выносливость
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: Сила
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: КарабканЬе в кувырке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: Парение в кувырке
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: Животное
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: Взрывник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: Шут
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: Именинник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: Уборочная бригада
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: Бабочкин
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: Смотритель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: Высший хищник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: Эльза
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: Телепат
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: Гном
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: Главарь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: Главохват
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: Сердцежим
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: Неизвестный
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: Охотник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: Чердачник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: Мантия
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: Пугалка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: Иллюзия
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: Блевотник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: Шагатель
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: Рулетка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: Дитя Тени
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: Клещ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: Динь
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: Повар
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: Крикун
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: Спиногрыз
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: Пони
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567563980800
+    m_Localized: Царь неудачников!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: Все — неудачники!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: Последний неудачник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: Игра окончена
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 'Сломанные:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: 'Чат:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: Нажмите [interact]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: Нет сигнала
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: Список покупок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: Пусто
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: Используйте [pushPull] и цельтесь [aim], чтобы изменить расстояние до захваченных объектов.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: Захватив объект с помощью [grab], удерживайте [pushPull], чтобы изменить расстояние с помощью [aim], пока шкала прогресса не заполнится!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: Пистолет людей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: Зарядный шар
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324469
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

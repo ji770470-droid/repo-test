@@ -1,0 +1,231 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b35bc88e252b0db3321b6a042e656c7, type: 3}
+  m_Name: Explosion Foam
+  m_EditorClassIdentifier:
+  explosionForceMultiplier: 1
+  explosionColors:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 0.6901961}
+    key2: {r: 1, g: 1, b: 1, a: 0}
+    key3: {r: 1, g: 1, b: 1, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 44525
+    ctime3: 57632
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 47031
+    atime2: 65535
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 3
+  smokeColors:
+    serializedVersion: 2
+    key0: {r: 1, g: 1, b: 1, a: 1}
+    key1: {r: 1, g: 1, b: 1, a: 0.6901961}
+    key2: {r: 0.41509432, g: 0.2964584, b: 0.24083303, a: 0}
+    key3: {r: 0, g: 0, b: 0, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 27178
+    ctime3: 0
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 47031
+    atime2: 65535
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 3
+  lightColor:
+    serializedVersion: 2
+    key0: {r: 0, g: 0, b: 0, a: 0}
+    key1: {r: 0, g: 0, b: 0, a: 0}
+    key2: {r: 0.3773585, g: 0, b: 0.040076274, a: 0}
+    key3: {r: 0.3773585, g: 0, b: 0.040076274, a: 0}
+    key4: {r: 0.3773585, g: 0, b: 0.040076274, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 65535
+    ctime2: 65535
+    ctime3: 65535
+    ctime4: 65535
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: 0
+    m_NumColorKeys: 2
+    m_NumAlphaKeys: 2
+  explosionSoundSmall:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 281f050582e2edd4a8f71d87f2bcc0f0, type: 3}
+    - {fileID: 8300000, guid: 812a9f4053bf0724fa14cdc1625ca59e, type: 3}
+    - {fileID: 8300000, guid: bff26f1f715820246bdc04508502a2ef, type: 3}
+    Type: 8
+    Volume: 0.8
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  explosionSoundSmallGlobal:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: e23a9bb6ca833c34f943d7135914b474, type: 3}
+    - {fileID: 8300000, guid: 7b8790fd4b70a0043837ff1a990682eb, type: 3}
+    - {fileID: 8300000, guid: a03cb33615f2b9f4299a53a67159824e, type: 3}
+    Type: 7
+    Volume: 0.5
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  explosionSoundMedium:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 8b5e2cb629d253346b6ad254402a4229, type: 3}
+    - {fileID: 8300000, guid: e9076272eaf68894eb1792129bf9aa76, type: 3}
+    - {fileID: 8300000, guid: 309e809ab7506e9469ff1b5d6ee5a7b4, type: 3}
+    Type: 8
+    Volume: 0.8
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  explosionSoundMediumGlobal:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: bcb1aba4f5bc9b7478a01c86ac4f57eb, type: 3}
+    - {fileID: 8300000, guid: 0ca7a2d30d507104cb1b57cdaca1ae62, type: 3}
+    - {fileID: 8300000, guid: c99cb7202cb7b434d924f830ba045b7e, type: 3}
+    Type: 7
+    Volume: 0.5
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  explosionSoundBig:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: b6d7d9ab911b8ed489805dc50ffab1ce, type: 3}
+    - {fileID: 8300000, guid: edc336b437f713e418f30ad8d1ca87b3, type: 3}
+    - {fileID: 8300000, guid: 797365bfda88c5c40b6f825b0d7226b8, type: 3}
+    Type: 8
+    Volume: 0.8
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  explosionSoundBigGlobal:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 3def493c0643d9c4497af99c522c13dc, type: 3}
+    - {fileID: 8300000, guid: afa325b4730ebae44ba9c8b6da4a41d0, type: 3}
+    - {fileID: 8300000, guid: fe354c854f550694a8c313044a71d770, type: 3}
+    Type: 7
+    Volume: 0.5
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []

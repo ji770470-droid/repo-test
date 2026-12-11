@@ -1,0 +1,839 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_ja-JP
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ja-JP
+  m_SharedData: {fileID: 11400000, guid: b55153d28cbd6634d8f68dac7b4590aa, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324464
+  m_TableData:
+  - m_Id: 26547416404832256
+    m_Localized: 長押しでリロール（{cost}）
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324464
+  - m_Id: 22956499448881152
+    m_Localized: '[back]でスキップ'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229311066112
+    m_Localized: 回収地点が起動されました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: 回収地点を完了しました
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: 注目
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: 回収地点をお宝で満たそう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: グレネードを避けよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: 次の回収地点を探そう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: トラックに戻ろう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: ショップでアイテムを買おう
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: 移動を楽しみ、アイテムを充電して装備を整えよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: やったね！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: '[move]で移動します。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: 移動してプログレスバーを満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: プログレスバーが満タンになるまで[move]で操作しよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: '[jump]でジャンプするよ。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: ジャンプしてプログレスバーを満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: プログレスバーが満タンになるまで[jump]でジャンプしよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: '[crouch]でしゃがみます。モンスターに見つかりにくくなるよ。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: しゃがんでプログレスバーを満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: '[crouch]を押しながら[move]で操作して、プログレスバーを満たそう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: '[crouch]でオブジェクトの下に潜り込んで隠れよう。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: 隠れてプログレスバーを満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: '[crouch]を押しながらオブジェクトの下に入り、プログレスバーが満タンになるまでじっとしていよう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: '[sprint]を長押しするとダッシュする。ダッシュするとエネルギーを消費するよ。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: ダッシュしてプログレスバーを満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: '[sprint]を押しながら[move]でダッシュし、プログレスバーを満たそう！エネルギーが切れたら、回復するまで待とう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: 走って[tumble]を押し、華麗に転がろう。ジャンプも役立つよ！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: 走ってジャンプして転がって、プログレスバーを満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: '[sprint]で走り、[jump]でジャンプして、[tumble]で飛び込もう。プログレスバーが満タンになるまで繰り返そう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: '[grab]でオブジェクトを掴めるよ。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: オブジェクトを運んでプログレスバーを満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: プログレスバーが満タンになるまで、オブジェクトに向かって[grab]を長押ししよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: '[pushAndPull]で掴んだオブジェクトとの距離を調整できるよ。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: 掴んだアイテムとの距離を調整しよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: オブジェクトに向かって[grab]を長押しし、[pushAndPull]で掴んだオブジェクトとの距離を調整しよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: '[grab2]で掴んだオブジェクトを回転できます。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: オブジェクトを回転させてプログレスバーを満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: '[grab]でオブジェクトを掴んだまま[grab2]を長押しし、狙いを動かして回転させよう。プログレスバーが満タンになるまで回転させよう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: オブジェクトを掴んで[interact]を押すと、オン・オフを切り替えられるよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: オン・オフの切り替えをしてみよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: '[grab]でボールを掴み、[interact]でオン・オフを切り替えてプログレスバーを満たそう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: アイテムを掴み、[inventory1]/[inventory2]/[inventory3]でインベントリに入れよう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: インベントリをすべて埋めよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: '[grab]でアイテムを掴んだまま[inventory1]/[inventory2]/[inventory3]を押そう。インベントリをすべて埋めてプログレスバーを満たそう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: '[inventory1]/[inventory2]/[inventory3]でインベントリからアイテムを取り出せるよ。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: インベントリをすべて空にしよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: '[inventory1]/[inventory2]/[inventory3]を使ってすべてのスロットを空にし、プログレスバーを満たそう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: '[map]でマップを表示できるよ。マップは移動するうえで<b><u>重要</u></b>だ。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: マップを確認しよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: '[map]を長押ししてマップを表示し、プログレスバーを満たそう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: これはカートだ。ハンドルを掴もう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: カートを持って少し歩いてみよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: '[grab]でカートのハンドルを掴み、プログレスバーが満タンになるまで持って歩こう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: カートにお宝を詰めよう。カートはより多くのオブジェクトを運ぶのに<b><u>重要</u></b>だ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: カートにお宝を詰めよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: カートに3つのアイテムを入れよう。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: '<b><u>回収地点</u></b>を起動し、お宝で満たそう。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: お宝を回収しよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: もしもーし！<b><u>回収地点</u></b>をお宝で満たそう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: '<b><u>トラック</u></b>に乗り込み、ボスにメッセージを送ってレベルを離脱しよう。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: トラックに乗り込んでメッセージを送ろう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: トラックに乗り込み、[grab]でトラック内にある画面のメッセージ欄を掴んで長押しし、メッセージを送ろう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: 他のプレイヤーの首を掴んで体力を分け与えよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: 他のプレイヤーの頭を回収して蘇生しよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: '<b><u>充電ステーション</u></b>用の<b><u>エネルギークリスタル</u></b>を購入して、装備を充電・修理しよう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: 一度に起動できる<b><u>回収地点</u></b>は1つだけ。マップで現在の回収地点を探そう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: '[chat]を押してチャットを開こう！楽しいよ！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: 帰る時間だ。トラックに乗ると回復し、運んでいるプレイヤーの頭を蘇生できるよ！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: このレベルには複数の<b><u>回収地点</u></b>があるよ。すべてクリアしないと離脱できない！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: ここは<b><u>ショップ</u></b>。アイテムを回収して購入しよう。ここではダメージを受けないよ！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: '[expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6]で表情を作ろう。組み合わせることもできるよ！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: モンスターを掴むとオーバーチャージが発生し、満タンになると吹き飛ばされるよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: 複数人で掴むとオーバーチャージの効果が弱まるよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: 死んでいる間、頭にチャージが溜まる。そのチャージを使って、一時的に頭を操作できるよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: 頭を操作している間、[jump]を長押しするとジャンプする。長く押すほど高くジャンプできるけれど、より多くのチャージを消費するよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: 犬を撫でよう！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: '<b><u>回収地点</u></b>をお宝で満たそう。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: これは<b><u>コスメティックボックス</u></b>。回収すると報酬がもらえるよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: ダメージを受けた場合、自分の体力を使って<b><u>回復</u></b>できるよ。
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: '<b><u>タックストークン</u></b>をショップの機械に入れて報酬を受け取ろう。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: '[interact]を押してタックストークンを入れる'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: カートキャノン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: カートレーザー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: モード：強
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: モード：弱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: カート
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: ポケットカート
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: 充電ドローン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: フェザードローン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: 無敵ドローン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: ロールドローン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: 無重力ドローン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: アヒルのバケツ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: 回収地点トラッカー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: ダクトテープグレネード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: グレネード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: 人間グレネード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: 衝撃波グレネード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: スタングレネード
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: 銃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: フォトンブラスター
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: パルスピストル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: ショットガン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: ボルトザップ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: 麻酔銃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: 回復パック：大（100）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: 回復パック：中（50）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: 回復パック：小（25）
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: リーフブロワー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: 野球バット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: フライパン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: ピコピコハンマー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: 大型ハンマー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: スタンガン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: 剣
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: 爆発地雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: 衝撃波地雷
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: トラップザップ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: 無重力オーブ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: フェーズブリッジ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: エネルギークリスタル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: デフィブロ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: アヒルのおもちゃ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: ロールスタッフ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: ヴォイドスタッフ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: 無重力スタッフ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: デスヘッド・バッテリー強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: マッププレイヤー数強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: しゃがみ休息強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: スタミナ強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: 追加ジャンプ強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: 射程強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: 筋力強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: 体力強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: ダッシュ速度強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: タンブルクライミング強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: タンブル発射強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: タンブルウィング強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: お宝トラッカー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: ハウラー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: スカウト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: セミボット無線機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: セミボット無線機
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: レベル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: 強化
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: しゃがみ休息
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: デスヘッド・バッテリー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: 追加ジャンプ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: 体力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: タンブル発射
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: マッププレイヤー数
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: 射程
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: ダッシュ速度
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: スタミナ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: 筋力
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: タンブルクライミング
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: タンブルウィング
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: アニマル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: ドクロ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: ピエロ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: バースデーボーイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: 清掃員
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: 蝶ネクタイ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: のぞき魔
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: アヒル
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: エルサ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: 宇宙人
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: ノーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: ヘッドマン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: ヘッドグラブ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: ハートハガー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: 透明人間
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: 狩人
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: ウーグリー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: ローブ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: カカシ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: ルーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: ゲロ吐き
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: トラッジ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: ギャンビット
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: シャドウチャイルド
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: ダニ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: ベラ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: カエルシェフ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: アップスクリーム
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: 赤ん坊
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: ポニー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567563980800
+    m_Localized: 負け犬の王！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: みんな負け犬！
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: 最後の負け犬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: ゲームオーバー
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 壊れし者たち：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: チャット：
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: '[interact]を押してください'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: 信号オフライン
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: 買い物リスト
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: 空
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: '[pushPull]と[aim]で、掴んだオブジェクトとの距離を調整できるよ。'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: '[grab]でオブジェクトを掴み、[pushPull]を長押ししながら[aim]で距離を調整して、プログレスバーを満たそう！'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: 人間の銃
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: チャージオーブ
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324464
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

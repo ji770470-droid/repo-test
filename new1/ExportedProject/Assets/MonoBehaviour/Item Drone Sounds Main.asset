@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e1b73e8fb9dafe95eec93b28f98c582, type: 3}
+  m_Name: Item Drone Sounds Main
+  m_EditorClassIdentifier:
+  DroneStart:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 862292e3f9db423408157877b37d2c20, type: 3}
+    Type: 0
+    Volume: 0.1
+    VolumeRandom: 0.025
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  DroneEnd:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 503a4e37a7b465249b138231c08bf216, type: 3}
+    Type: 0
+    Volume: 0.1
+    VolumeRandom: 0.025
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  DroneDeploy:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 40b4a232207870b499ebdff657c5a34d, type: 3}
+    Type: 0
+    Volume: 0.1
+    VolumeRandom: 0.025
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  DroneRetract:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 5ca6e57095baaaf4d84248169d3d109d, type: 3}
+    Type: 0
+    Volume: 0.1
+    VolumeRandom: 0.025
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  DroneLoop:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 1c9d21086d4d1634d9feacb43100a2d5, type: 3}
+    Type: 0
+    Volume: 0.1
+    VolumeRandom: 0
+    Pitch: 1
+    PitchRandom: 0
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  DroneBeamLoop:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 140c1592d4ee8924baae5d2b40fa6e6d, type: 3}
+    Type: 0
+    Volume: 0.1
+    VolumeRandom: 0
+    Pitch: 1
+    PitchRandom: 0
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []

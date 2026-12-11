@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c30496d6ae6d6f907456e10a94e01ec6, type: 3}
+  m_Name: Item Cart Small
+  m_EditorClassIdentifier:
+  status: 1
+  disabled: 0
+  itemName: POCKET C.A.R.T.
+  itemNameLocalized: {fileID: 11400000, guid: 04153cea478fc5e4988361e171c3160d, type: 2}
+  description:
+  itemType: 12
+  emojiIcon: 7
+  itemVolume: 8
+  itemSecretShopType: 0
+  colorPreset: {fileID: 11400000, guid: 295c9deb28589bf42904cd2d475dc650, type: 2}
+  prefab:
+    prefabName: Item Cart Small
+    resourcePath: Items/Item Cart Small
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  value: {fileID: 11400000, guid: 7ed06d4ae8744514588d64542ced1a28, type: 2}
+  maxAmount: 2
+  maxAmountInShop: 2
+  minPlayerCount: 1
+  maxPurchase: 0
+  maxPurchaseAmount: 3
+  spawnRotationOffset: {x: 0, y: 0, z: 0, w: 0}
+  physicalItem: 1

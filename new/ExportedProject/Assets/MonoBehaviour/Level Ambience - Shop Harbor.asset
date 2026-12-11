@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83d3dfa33e5cb3a6119d9ea1e7d4d714, type: 3}
+  m_Name: Level Ambience - Shop Harbor
+  m_EditorClassIdentifier:
+  loopClip: {fileID: 8300000, guid: 3d45532c423171742ad90b0fca1bc327, type: 3}
+  loopVolume: 0.468
+  breakers:
+  - name: AMBIENCE BREAKER SHOP HARBOR01
+    sound: {fileID: 8300000, guid: b6224a71f0bd1af4cac3e7af1851a62f, type: 3}
+    volume: 0.76
+  - name: AMBIENCE BREAKER SHOP HARBOR02
+    sound: {fileID: 8300000, guid: 4f8f7f1ba030074448364aba2a557b84, type: 3}
+    volume: 0.764
+  - name: AMBIENCE BREAKER SHOP HARBOR03
+    sound: {fileID: 8300000, guid: 824f6227526397f49a68eebc5367b935, type: 3}
+    volume: 0.79

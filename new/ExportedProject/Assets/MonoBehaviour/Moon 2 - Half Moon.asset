@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1219a2328d96adcfc2ac97a4ceb6e439, type: 3}
+  m_Name: Moon 2 - Half Moon
+  m_EditorClassIdentifier:
+  moonName: Half Moon
+  localizedMoonName: {fileID: 11400000, guid: a64fcba61f06b0d4d9af47c645fbe15f, type: 2}
+  moonIcon: {fileID: 2800000, guid: bb7604418ec16ba4a879a4cbf2f3a4c6, type: 3}
+  moonAttributes:
+  - text: Monsters now overcharge your grabber.
+    LocalizedText: {fileID: 11400000, guid: 946c2747c8b991147a4b6a773f9ad7aa, type: 2}
+  - text: Monsters take heavy damage from pits, but can survive.
+    LocalizedText: {fileID: 11400000, guid: 8472b861886ab714d90ae5d893e3c1fc, type: 2}
+  - text: The truck healer now restores 25 health.
+    LocalizedText: {fileID: 11400000, guid: 45d251b5eeb89bd4fa76131d268e7e7c, type: 2}

@@ -1,0 +1,218 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bad2d40ff2d3ab5c3de228486f3b028b, type: 3}
+  m_Name: InputGlyphSet_SteamController
+  m_EditorClassIdentifier:
+  deviceType: 4
+  spriteAsset: {fileID: 11400000, guid: d8f60afe20d8141479267460a3147d78, type: 2}
+  spriteAssetName: InputGlyphs_SteamController
+  entries:
+  - glyphName: controller_button_l1
+    sprite: {fileID: 21300000, guid: 7aee94761816c64438a65728cac0a8b8, type: 2}
+  - glyphName: controller_button_l1_outline
+    sprite: {fileID: 21300000, guid: aed1c7857ac6a1a40b2877cc8a6aaec9, type: 2}
+  - glyphName: controller_button_l2
+    sprite: {fileID: 21300000, guid: 913a55da4874dd440a1168e8cc4f7467, type: 2}
+  - glyphName: controller_button_l2_outline
+    sprite: {fileID: 21300000, guid: 6fb4d3ab9c0644f4a97dc8115183064e, type: 2}
+  - glyphName: controller_button_l4
+    sprite: {fileID: 21300000, guid: c12eb05cb506b834f9facb49c3e8a8db, type: 2}
+  - glyphName: controller_button_l4_outline
+    sprite: {fileID: 21300000, guid: 83d9cc2941e7bf54dbbecc604775ccca, type: 2}
+  - glyphName: controller_button_l5
+    sprite: {fileID: 21300000, guid: c9ddb16585d287649909ff207ee1e49c, type: 2}
+  - glyphName: controller_button_l5_outline
+    sprite: {fileID: 21300000, guid: afe045558d4ca1441b37e9961440c07a, type: 2}
+  - glyphName: controller_button_options
+    sprite: {fileID: 21300000, guid: bc9d1690badc7e34d88d2338f3045a6d, type: 2}
+  - glyphName: controller_button_options_outline
+    sprite: {fileID: 21300000, guid: f4cf127600b115841a2145d8a4871af5, type: 2}
+  - glyphName: controller_button_quickaccess
+    sprite: {fileID: 21300000, guid: 917fa85753c27d3408c05e5042ec3803, type: 2}
+  - glyphName: controller_button_quickaccess_outline
+    sprite: {fileID: 21300000, guid: 0a551851f99ae824592199473c9162f4, type: 2}
+  - glyphName: controller_button_r1
+    sprite: {fileID: 21300000, guid: 30df47becb120c14686ab25fc17475c5, type: 2}
+  - glyphName: controller_button_r1_outline
+    sprite: {fileID: 21300000, guid: d6a55198d6534fe4db8b4f353b6b8718, type: 2}
+  - glyphName: controller_button_r2
+    sprite: {fileID: 21300000, guid: be2000f24ad5eb541ae051b782e75a16, type: 2}
+  - glyphName: controller_button_r2_outline
+    sprite: {fileID: 21300000, guid: dfe8333092609e44cbebfb7d2727b338, type: 2}
+  - glyphName: controller_button_r4
+    sprite: {fileID: 21300000, guid: 14b5b12b8e586164fb72c81a18b166b6, type: 2}
+  - glyphName: controller_button_r4_outline
+    sprite: {fileID: 21300000, guid: 7ed035e2c46822d44bce114be0bfb6f6, type: 2}
+  - glyphName: controller_button_r5
+    sprite: {fileID: 21300000, guid: 0a3865d4ddce70545b99edf11dfb45e0, type: 2}
+  - glyphName: controller_button_r5_outline
+    sprite: {fileID: 21300000, guid: 6a0359ac79c6063498519942da3d0c30, type: 2}
+  - glyphName: controller_button_view
+    sprite: {fileID: 21300000, guid: 2457d5df855383a46b673e03e8a6226b, type: 2}
+  - glyphName: controller_button_view_outline
+    sprite: {fileID: 21300000, guid: 768296c6565120440ad2027f9f10ddff, type: 2}
+  - glyphName: controller_icon
+    sprite: {fileID: 21300000, guid: 03e20095d933d8d42a2dc2a90ff0ce7a, type: 2}
+  - glyphName: controller_icon_outline
+    sprite: {fileID: 21300000, guid: 8e066f3af85e60c4e9ae11a37a4bf223, type: 2}
+  - glyphName: controller_lg
+    sprite: {fileID: 21300000, guid: 5f99794dbb228204e853089778bd169e, type: 2}
+  - glyphName: controller_lg_gradient
+    sprite: {fileID: 21300000, guid: ee7315c7284501643be3c7d483f5ec0a, type: 2}
+  - glyphName: controller_lg_gradient_outline
+    sprite: {fileID: 21300000, guid: 54e5d837627b43843aafe56f440e05e8, type: 2}
+  - glyphName: controller_lg_outline
+    sprite: {fileID: 21300000, guid: 06025fd628638064497cb90991e784f9, type: 2}
+  - glyphName: controller_rg
+    sprite: {fileID: 21300000, guid: ed5a108ce02c3ba4ba1c2a15e50ba629, type: 2}
+  - glyphName: controller_rg_gradient
+    sprite: {fileID: 21300000, guid: 5129be5cc40374049a706eb9ffbf58b0, type: 2}
+  - glyphName: controller_rg_gradient_outline
+    sprite: {fileID: 21300000, guid: 2c30c0cc28e0b644da860cc4fbf79968, type: 2}
+  - glyphName: controller_rg_outline
+    sprite: {fileID: 21300000, guid: 0daf483521dc38c4383f4d6708827366, type: 2}
+  - glyphName: controller_steam
+    sprite: {fileID: 21300000, guid: 245dc936489ea7c41b61fa7460eae7fb, type: 2}
+  - glyphName: controller_steam_new
+    sprite: {fileID: 21300000, guid: 6cec336e86d888f449df4bb7c457c8d8, type: 2}
+  - glyphName: steam_button_a
+    sprite: {fileID: 21300000, guid: 482c857a2bef0ca4797f0d73bb2af663, type: 2}
+  - glyphName: steam_button_a_outline
+    sprite: {fileID: 21300000, guid: 6b994c7e90287a94f9f812e7831b4a28, type: 2}
+  - glyphName: steam_button_b
+    sprite: {fileID: 21300000, guid: eccbdb293e1121a44ac80ff4c44162f4, type: 2}
+  - glyphName: steam_button_b_outline
+    sprite: {fileID: 21300000, guid: 11eb6653c3728ff4f91e206bf660517f, type: 2}
+  - glyphName: steam_button_back_icon
+    sprite: {fileID: 21300000, guid: f2121f3a83a766247890e5f4ef1bed79, type: 2}
+  - glyphName: steam_button_back_icon_outline
+    sprite: {fileID: 21300000, guid: 19be6334337dff54e841029f034f2c2e, type: 2}
+  - glyphName: steam_button_color_a
+    sprite: {fileID: 21300000, guid: 5f220e552bfad2b489cf75104944bd35, type: 2}
+  - glyphName: steam_button_color_a_outline
+    sprite: {fileID: 21300000, guid: c4ea97dd58dbf7040b1d3e6518f556c0, type: 2}
+  - glyphName: steam_button_color_b
+    sprite: {fileID: 21300000, guid: c5cb052b446bd88479cca0e89ca98340, type: 2}
+  - glyphName: steam_button_color_b_outline
+    sprite: {fileID: 21300000, guid: fb3b6e82d2c87af46ae40253054af38d, type: 2}
+  - glyphName: steam_button_color_x
+    sprite: {fileID: 21300000, guid: 58298b8a6c8f8484aa1b57d2c1f0e00a, type: 2}
+  - glyphName: steam_button_color_x_outline
+    sprite: {fileID: 21300000, guid: 5a707abbc02141148b016ee57ff4fb9e, type: 2}
+  - glyphName: steam_button_color_y
+    sprite: {fileID: 21300000, guid: cc8a3907252190b458d5d3dadcc58075, type: 2}
+  - glyphName: steam_button_color_y_outline
+    sprite: {fileID: 21300000, guid: 266ec86645b5b854fa180a17ed2eb444, type: 2}
+  - glyphName: steam_button_lp
+    sprite: {fileID: 21300000, guid: 1f94b1806e6f8be4fa973e6c117e966a, type: 2}
+  - glyphName: steam_button_lp_outline
+    sprite: {fileID: 21300000, guid: adce4e19f6b2d464184876529f1bf572, type: 2}
+  - glyphName: steam_button_rp
+    sprite: {fileID: 21300000, guid: 5403e8c0c17bd264aa1656bdbbdc0d17, type: 2}
+  - glyphName: steam_button_rp_outline
+    sprite: {fileID: 21300000, guid: aee2efacdef424b4292ad9bc62866b2d, type: 2}
+  - glyphName: steam_button_start_icon
+    sprite: {fileID: 21300000, guid: 16bd0e95848829b44b50ec55481cfaf3, type: 2}
+  - glyphName: steam_button_start_icon_outline
+    sprite: {fileID: 21300000, guid: 89a1e4e7a58778541a5335f36bb785a6, type: 2}
+  - glyphName: steam_button_x
+    sprite: {fileID: 21300000, guid: 6f392bbba750f8a44a65356c32acdc07, type: 2}
+  - glyphName: steam_button_x_outline
+    sprite: {fileID: 21300000, guid: cf561b5480ccc49458894d6aa57a0666, type: 2}
+  - glyphName: steam_button_y
+    sprite: {fileID: 21300000, guid: 4723feab4dccbd146b0fcfc6a9df5114, type: 2}
+  - glyphName: steam_button_y_outline
+    sprite: {fileID: 21300000, guid: dca01e0b46a308342ab5d0a1aa932aad, type: 2}
+  - glyphName: steam_dpad
+    sprite: {fileID: 21300000, guid: 412a5ae64f0b00c49adfc9e546c576b2, type: 2}
+  - glyphName: steam_dpad_all
+    sprite: {fileID: 21300000, guid: dd601291f75e1a34ea895922397c848a, type: 2}
+  - glyphName: steam_dpad_down
+    sprite: {fileID: 21300000, guid: 271656688abeebf4899d4727029dd00a, type: 2}
+  - glyphName: steam_dpad_down_outline
+    sprite: {fileID: 21300000, guid: 324c1e1fe962077418b1502c660a640c, type: 2}
+  - glyphName: steam_dpad_horizontal
+    sprite: {fileID: 21300000, guid: 4b8e82638c00bce479f097a021133607, type: 2}
+  - glyphName: steam_dpad_horizontal_outline
+    sprite: {fileID: 21300000, guid: 5b05a6921f2c0b248a7314fadd65cb3c, type: 2}
+  - glyphName: steam_dpad_left
+    sprite: {fileID: 21300000, guid: 20298afa97f48fe4f82a415673caccac, type: 2}
+  - glyphName: steam_dpad_left_outline
+    sprite: {fileID: 21300000, guid: faf9beb8164505247a78cf34628dfa16, type: 2}
+  - glyphName: steam_dpad_none
+    sprite: {fileID: 21300000, guid: 3e80b2250001b714e80a7df8ac7c1133, type: 2}
+  - glyphName: steam_dpad_right
+    sprite: {fileID: 21300000, guid: 1a2412163a3fe054d80201d2e15b6300, type: 2}
+  - glyphName: steam_dpad_right_outline
+    sprite: {fileID: 21300000, guid: 63d3e7213e04d62469dcb9d294f0332c, type: 2}
+  - glyphName: steam_dpad_up
+    sprite: {fileID: 21300000, guid: 15c8272603a358d468323566c8550b83, type: 2}
+  - glyphName: steam_dpad_up_outline
+    sprite: {fileID: 21300000, guid: d8d208bfb81615543a37851f66cc2a5c, type: 2}
+  - glyphName: steam_dpad_vertical
+    sprite: {fileID: 21300000, guid: 8a9a456f8e86ad444be97d96c9e980f7, type: 2}
+  - glyphName: steam_dpad_vertical_outline
+    sprite: {fileID: 21300000, guid: 0b3b1514d6f8773419bfce0e24d2b77a, type: 2}
+  - glyphName: steam_lb
+    sprite: {fileID: 21300000, guid: a64555a223c4e7b4da035e8dbbcf82d3, type: 2}
+  - glyphName: steam_lb_outline
+    sprite: {fileID: 21300000, guid: 0f9da9354c2853e499c9f7ecfcc22238, type: 2}
+  - glyphName: steam_lg
+    sprite: {fileID: 21300000, guid: 1c913d4a28e4660478fc06cf5037e963, type: 2}
+  - glyphName: steam_lg_outline
+    sprite: {fileID: 21300000, guid: fac9d247ce649a846886358bc2c81362, type: 2}
+  - glyphName: steam_lt
+    sprite: {fileID: 21300000, guid: eb8e26e12404c7b46b4f85b29dd8ca34, type: 2}
+  - glyphName: steam_lt_outline
+    sprite: {fileID: 21300000, guid: 740af099c04ddc2409b6ebb655a063e1, type: 2}
+  - glyphName: steam_pad
+    sprite: {fileID: 21300000, guid: 853db4134f552f840a30fe6961674ffc, type: 2}
+  - glyphName: steam_pad_center
+    sprite: {fileID: 21300000, guid: 2f0e33bb5413f6c4d87c7372e8a226d2, type: 2}
+  - glyphName: steam_pad_down
+    sprite: {fileID: 21300000, guid: 131901b38de408c42944ee7515b00686, type: 2}
+  - glyphName: steam_pad_left
+    sprite: {fileID: 21300000, guid: e49f02fffbf3b4744b5927422f028e6d, type: 2}
+  - glyphName: steam_pad_right
+    sprite: {fileID: 21300000, guid: 051ed6b2d7914b54f97699f319b714ac, type: 2}
+  - glyphName: steam_pad_up
+    sprite: {fileID: 21300000, guid: 73e2d99702185c94abe313593e8ac008, type: 2}
+  - glyphName: steam_rb
+    sprite: {fileID: 21300000, guid: 148585a99b085d0439a3c440fecdb5b6, type: 2}
+  - glyphName: steam_rb_outline
+    sprite: {fileID: 21300000, guid: 2f75eb5063bbbe249a5bafacc51a2c8b, type: 2}
+  - glyphName: steam_rg
+    sprite: {fileID: 21300000, guid: c3ab40e376d09454da27dca285153fb6, type: 2}
+  - glyphName: steam_rg_outline
+    sprite: {fileID: 21300000, guid: 6ebe1e80aa0998b4fa61e66726b3b60d, type: 2}
+  - glyphName: steam_rt
+    sprite: {fileID: 21300000, guid: edef830cf41a2ac47aa4e7b572600fde, type: 2}
+  - glyphName: steam_rt_outline
+    sprite: {fileID: 21300000, guid: e5b513c572376ad428af13e94d979888, type: 2}
+  - glyphName: steam_stick
+    sprite: {fileID: 21300000, guid: e0f4a8424e17fe041bb0026abb373fef, type: 2}
+  - glyphName: steam_stick_down
+    sprite: {fileID: 21300000, guid: 8c878073c72b2684c835a986099050aa, type: 2}
+  - glyphName: steam_stick_horizontal
+    sprite: {fileID: 21300000, guid: 51c78991de877d549b0d6707210f663f, type: 2}
+  - glyphName: steam_stick_l_press
+    sprite: {fileID: 21300000, guid: 0eb87e5e8bc2cc3478b61dceec75a6a2, type: 2}
+  - glyphName: steam_stick_left
+    sprite: {fileID: 21300000, guid: ab043b978f754e645b6a35168db07fec, type: 2}
+  - glyphName: steam_stick_right
+    sprite: {fileID: 21300000, guid: 8fd7e3fc4e934a64a9aa7175f05f2629, type: 2}
+  - glyphName: steam_stick_side_l
+    sprite: {fileID: 21300000, guid: e6d60c3bff55a0f4eb23c9b81de89f42, type: 2}
+  - glyphName: steam_stick_up
+    sprite: {fileID: 21300000, guid: 6fc073af7272b9b48a0582c7d9834d97, type: 2}
+  - glyphName: steam_stick_vertical
+    sprite: {fileID: 21300000, guid: 6ff3db40608f1104fa25a200e32f9eaf, type: 2}

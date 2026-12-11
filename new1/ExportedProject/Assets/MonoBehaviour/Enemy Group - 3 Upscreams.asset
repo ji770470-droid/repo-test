@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0b8295ffc33a65a04746595fde08c5e, type: 3}
+  m_Name: Enemy Group - 3 Upscreams
+  m_EditorClassIdentifier:
+  status: 1
+  spawnObjects:
+  - prefabName: Enemy - Upscream
+    resourcePath: Enemies/Enemy - Upscream
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Enemy - Upscream
+    resourcePath: Enemies/Enemy - Upscream
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Enemy - Upscream
+    resourcePath: Enemies/Enemy - Upscream
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  levelsCompletedCondition: 1
+  levelsCompletedMin: 0
+  levelsCompletedMax: 2
+  rarityPreset: {fileID: 11400000, guid: 496f1346da3a3104981a754e3f7de1ea, type: 2}
+  runsPlayed: 5

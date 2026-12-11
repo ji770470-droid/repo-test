@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83d3dfa33e5cb3a6119d9ea1e7d4d714, type: 3}
+  m_Name: Level Ambience - Wizard
+  m_EditorClassIdentifier:
+  loopClip: {fileID: 8300000, guid: eb4b1d2ed41f2ea469e143659c886107, type: 3}
+  loopVolume: 0.289
+  breakers:
+  - name: AMBIENCE BREAKER WIZARD01
+    sound: {fileID: 8300000, guid: 9c05c2bd219af0849b2d6d8a98e7dfb3, type: 3}
+    volume: 0.4
+  - name: AMBIENCE BREAKER WIZARD02
+    sound: {fileID: 8300000, guid: 19aba9d49e6f20547a8c6d2204f12bf1, type: 3}
+    volume: 0.4
+  - name: AMBIENCE BREAKER WIZARD03
+    sound: {fileID: 8300000, guid: 83853c923296f2042876ecc3c2272f14, type: 3}
+    volume: 0.4
+  - name: AMBIENCE BREAKER WIZARD04
+    sound: {fileID: 8300000, guid: c43834f0869606740a4c6758b53fe8c2, type: 3}
+    volume: 0.4
+  - name: AMBIENCE BREAKER WIZARD05
+    sound: {fileID: 8300000, guid: cb90e09289c1eec4699f701dac1a0287, type: 3}
+    volume: 0.4
+  - name: AMBIENCE BREAKER WIZARD06
+    sound: {fileID: 8300000, guid: 224877e956b776c489b216c1cf2cf438, type: 3}
+    volume: 0.4

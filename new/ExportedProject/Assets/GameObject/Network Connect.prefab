@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: Network Connect
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f66aefe913c171d592ee4d12c6ec0f4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  punVoiceClient: {fileID: 1709254077376921, guid: 804a68cc1a203b9439bae4e9afc025db, type: 2}
+  disconnectedHeaderLocalized: {fileID: 11400000, guid: 5fcbb852f8a5e1a449a72b49eb53f258, type: 2}
+  disconnectedCausePrefixLocalized: {fileID: 11400000, guid: 47e230936c999bf4d83f35d2956a6b6d, type: 2}
+  disconnectedCauseBannedLocalized: {fileID: 11400000, guid: d01f2ffde564b3242937818d81ee88ca, type: 2}
+  disconnectedButtonLocalized: {fileID: 11400000, guid: b6813bcfcb875ba49b39e59d14174c91, type: 2}
+  disconnectedHeaderClosedLocalized: {fileID: 11400000, guid: a45360bb6bb788443a13e7cfe6d415c6, type: 2}
+  disconnectedCauseClosedLocalized: {fileID: 11400000, guid: 4174ed446f47f73468ce889ba405bc1e, type: 2}
+  disconnectedButtonClosedLocalized: {fileID: 11400000, guid: 122a32efa1be89e4991a045c058f4333, type: 2}
+  disconnectedHeaderVersionLocalized: {fileID: 11400000, guid: 7b3b15db628c34b42841f510497e2bdb, type: 2}
+  disconnectedCauseVersionLocalized: {fileID: 11400000, guid: 8c71da79f9843944ea5a403bae90c284, type: 2}
+  disconnectedButtonVersionLocalized: {fileID: 11400000, guid: 0ca1c8fb4ef69ac4295f2a212e0f12db, type: 2}

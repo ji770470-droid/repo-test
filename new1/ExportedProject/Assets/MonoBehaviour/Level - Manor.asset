@@ -1,0 +1,376 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409054382c13ee7d4e9126c1b58d3c2b, type: 3}
+  m_Name: Level - Manor
+  m_EditorClassIdentifier:
+  status: 1
+  NarrativeName: Headman Manor
+  NarrativeNameLocalized: {fileID: 11400000, guid: f6a725c43470f9649bd6c15ae0f82dd8, type: 2}
+  ModuleAmount: 8
+  PassageMaxAmount: 2
+  HasEnemies: 1
+  LoadingGraphic01:
+    prefabName: level manor 01
+    resourcePath: Level/Manor/Loading Graphics/level manor 01
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic02:
+    prefabName: level manor 02
+    resourcePath: Level/Manor/Loading Graphics/level manor 02
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic03:
+    prefabName: level manor 03
+    resourcePath: Level/Manor/Loading Graphics/level manor 03
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ConnectObject:
+    prefabName: Manor Door
+    resourcePath: Level/Manor/Other/Manor Door
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  BlockObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  StartRooms:
+  - prefabName: Start Room - Manor - Loungey
+    resourcePath: Level/Manor/Start Room/Start Room - Manor - Loungey
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Manor - Bathroom
+    resourcePath: Level/Manor/Start Room/Start Room - Manor - Bathroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Manor - Kitchen Dining Room
+    resourcePath: Level/Manor/Start Room/Start Room - Manor - Kitchen Dining Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Manor - Fireplace
+    resourcePath: Level/Manor/Start Room/Start Room - Manor - Fireplace
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Manor - Corridor
+    resourcePath: Level/Manor/Start Room/Start Room - Manor - Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Manor - Small Room
+    resourcePath: Level/Manor/Start Room/Start Room - Manor - Small Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Manor - Manor entrance
+    resourcePath: Level/Manor/Start Room/Start Room - Manor - Manor entrance
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesNormal1:
+  - prefabName: Module - Manor - N - 1 - Big kitchen
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Big kitchen
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Central Mine
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Central Mine
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Congregation Room
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Congregation Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Cross Corridors
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Cross Corridors
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Diagonal Hallway
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Diagonal Hallway
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Hallway Siderooms
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Hallway Siderooms
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Master Bedroom
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Master Bedroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Octagon Library
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Octagon Library
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Rooms1
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Rooms1
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Sauna shower
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Sauna shower
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Wardrobes
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Wardrobes
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 1 - Octagon Tree
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 1 - Octagon Tree
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage1:
+  - prefabName: Module - Manor - P - 1 - Dirt Hall
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 1 - Dirt Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 1 - Ground Floor Attic
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 1 - Ground Floor Attic
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 1 - Nook
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 1 - Nook
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 1 - Tight Corridor
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 1 - Tight Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 1 - Two Ways
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 1 - Two Ways
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd1:
+  - prefabName: Module - Manor - DE - 1 - Boilers
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 1 - Boilers
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 1 - Sauna
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 1 - Sauna
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 1 - Small Bedroom
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 1 - Small Bedroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 1 - Small Kitchen
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 1 - Small Kitchen
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 1 - Wardrobe
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 1 - Wardrobe
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction1:
+  - prefabName: Module - Manor - E - 1 - Big Sauna
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 1 - Big Sauna
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 1 - Hallway
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 1 - Hallway
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 1 - Library Hall
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 1 - Library Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 1 - Writer's Room
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 1 - Writer's Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega1: []
+  ModulesNormal2:
+  - prefabName: Module - Manor - N - 2 - Book Basement
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 2 - Book Basement
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 2 - Dining Hall
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 2 - Dining Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 2 - Outside Crosspaths
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 2 - Outside Crosspaths
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 2 - Outside Graves
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 2 - Outside Graves
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 2 - Relaxation Room
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 2 - Relaxation Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 2 - The Loft
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 2 - The Loft
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 2 - Gallery Hall
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 2 - Gallery Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesPassage2:
+  - prefabName: Module - Manor - P - 2 - Librarians Gulch
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 2 - Librarians Gulch
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 2 - Outside Alley
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 2 - Outside Alley
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 2 - Outside Alley 2
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 2 - Outside Alley 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 2 - Stair Passage
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 2 - Stair Passage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd2:
+  - prefabName: Module - Manor - DE - 2 - Attic
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 2 - Attic
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 2 - Basement
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 2 - Basement
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 2 - Boiler Room
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 2 - Boiler Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 2 - Hidden Safe Bedroom
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 2 - Hidden Safe Bedroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 2 - Outside Dead End
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 2 - Outside Dead End
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 2 - Outside Garden
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 2 - Outside Garden
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 2 - Outside Gazebo
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 2 - Outside Gazebo
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction2:
+  - prefabName: Module - Manor - E - 2 - Attic
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 2 - Attic
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 2 - Basement Extract
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 2 - Basement Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 2 - Outside Courtyard
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 2 - Outside Courtyard
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 2 - Stairway
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 2 - Stairway
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega2:
+  - prefabName: Module - Manor - M - 2 - Whale World
+    resourcePath: Level/Manor/Modules/Module - Manor - M - 2 - Whale World
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesNormal3:
+  - prefabName: Module - Manor - N - 3 - Bunk Beds
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 3 - Bunk Beds
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 3 - Long Stairs
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 3 - Long Stairs
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 3 - The Pit
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 3 - The Pit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 3 - Treasure Trove
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 3 - Treasure Trove
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - N - 3 - House within a house
+    resourcePath: Level/Manor/Modules/Module - Manor - N - 3 - House within a house
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage3:
+  - prefabName: Module - Manor - P - 3 - Nook Pits
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 3 - Nook Pits
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 3 - Pit Passage
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 3 - Pit Passage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 3 - Split Mine
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 3 - Split Mine
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - P - 3 - Tower
+    resourcePath: Level/Manor/Modules/Module - Manor - P - 3 - Tower
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd3:
+  - prefabName: Module - Manor - DE - 3 - Basement Deep
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 3 - Basement Deep
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 3 - Bottomless basement
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 3 - Bottomless basement
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 3 - Outside Deathpit
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 3 - Outside Deathpit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - DE - 3 - Outside Earth Basement
+    resourcePath: Level/Manor/Modules/Module - Manor - DE - 3 - Outside Earth Basement
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction3:
+  - prefabName: Module - Manor - E - 3 - Bathwater Gulch
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 3 - Bathwater Gulch
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 3 - Boiler Extract
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 3 - Boiler Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 3 - Side Planks
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 3 - Side Planks
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Manor - E - 3 - The Pit
+    resourcePath: Level/Manor/Modules/Module - Manor - E - 3 - The Pit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega3: []
+  ModulesSpecialAmount: 0
+  ModulesSpecial: []
+  ValuablePresets:
+  - {fileID: 11400000, guid: 93769b81baf3fee4eb5e6ab223cc1b51, type: 2}
+  MusicPreset: {fileID: 11400000, guid: 75de0d5b856b00c4d9eccc5dbccbb274, type: 2}
+  ConstantMusicPreset: {fileID: 0}
+  AmbiencePresets:
+  - {fileID: 11400000, guid: 43ade4c76004f7445a1f1a9f786d475b, type: 2}
+  - {fileID: 11400000, guid: b31ef68aae4959b43ab82129960fd109, type: 2}
+  FogColor: {r: 0.0754717, g: 0.022010757, b: 0, a: 1}
+  FogStartDistance: 0
+  FogEndDistance: 15
+  AmbientColor: {r: 0.048282307, g: 0.081447795, b: 0.3301887, a: 0}
+  AmbientColorAdaptation: {r: 0.09011215, g: 0.13191417, b: 0.4245283, a: 0}
+  ColorTemperature: 20
+  ColorFilter: {r: 1, g: 0.92306304, b: 0.8820755, a: 1}
+  BloomIntensity: 10
+  BloomThreshold: 0.9
+  LensDistortionIntensity: 30
+  VignetteColor: {r: 0.047169805, g: 0.010227774, b: 0, a: 0}
+  VignetteIntensity: 0.5
+  VignetteSmoothness: 0.6
+  DiscordIcon: level_manor

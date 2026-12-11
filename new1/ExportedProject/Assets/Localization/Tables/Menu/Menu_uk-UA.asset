@@ -1,0 +1,1773 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_uk-UA
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: uk-UA
+  m_SharedData: {fileID: 11400000, guid: 50cb28d3a51fe414989a9b72a420bf4b, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324501
+  m_TableData:
+  - m_Id: 33712689940168712
+    m_Localized: "Ваша версія: {versionSelf}\nВерсія лобі: {version}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324501
+  - m_Id: 53350507566661632
+    m_Localized: "Точно хочете долучитися?\n{lobbyName}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324501
+  - m_Id: 5801515992834048
+    m_Localized: '{players:list:{}|,   |   і   }'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324501
+  - m_Id: 33437954593423360
+    m_Localized: Водночас можна мати до {limit} файлів збережень. Зітріть кілька старих, щоби звільнити місце для нових.
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324501
+  - m_Id: 23207164712574976
+    m_Localized: '{ping} мс'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324501
+  - m_Id: 23197572767145984
+    m_Localized: '{ping} мс'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324501
+  - m_Id: 30862829524254720
+    m_Localized: Рівень {number}
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324501
+  - m_Id: 62270994624512
+    m_Localized: Приватна гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790336
+    m_Localized: Публічна гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790337
+    m_Localized: Долучитися до друга
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790338
+    m_Localized: Одноосібна гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790339
+    m_Localized: Навчання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21739271462313984
+    m_Localized: Персоналізувати
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790340
+    m_Localized: Налаштування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790341
+    m_Localized: Вийти з гри
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728038916096
+    m_Localized: Створити гру
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887616
+    m_Localized: "Створювати гру має той,\nу кого найкращий ПК.\n\nЦе ви?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887617
+    m_Localized: Ха-ха, так! :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887618
+    m_Localized: Ні… :’(
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887619
+    m_Localized: Увага
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887620
+    m_Localized: Під час гри з випадковими людьми можуть зустрітися читери або грубіяни…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887621
+    m_Localized: Я це розумію
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887622
+    m_Localized: Тоді не треба :(
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170002669568
+    m_Localized: Вийти з гри
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029696
+    m_Localized: Закрити цілу програму?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029697
+    m_Localized: Так
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029698
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735488
+    m_Localized: Головне меню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735489
+    m_Localized: Вийти в головне меню?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735490
+    m_Localized: Так
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735491
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029699
+    m_Localized: Самознищення
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029700
+    m_Localized: Невже це насправді?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029701
+    m_Localized: Мені кінець
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029702
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689910808576
+    m_Localized: Вигнали
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168704
+    m_Localized: Вас вигнав власник гри.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168705
+    m_Localized: ОК, чорт.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168706
+    m_Localized: Зв’язок розірвано
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390400
+    m_Localized: 'Причина:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168708
+    m_Localized: Зависання під час завантаження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168709
+    m_Localized: Власник гри від’єднався
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390401
+    m_Localized: Вам заблоковано доступ до цього лобі.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168710
+    m_Localized: ОК, чорт.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168711
+    m_Localized: Не та версія гри
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168713
+    m_Localized: ОК, чорт.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168714
+    m_Localized: Лобі закрито
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168715
+    m_Localized: Лобі було закрито.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168716
+    m_Localized: ОК, чорт.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507528912896
+    m_Localized: Долучитися до сервера
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661633
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661634
+    m_Localized: Ні!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235048194048
+    m_Localized: Меню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554176
+    m_Localized: Продовжити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554177
+    m_Localized: Персоналізувати
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554178
+    m_Localized: Налаштування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554179
+    m_Localized: Самознищення
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554180
+    m_Localized: Активні місяці
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554181
+    m_Localized: Головне меню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554182
+    m_Localized: Вийти з гри
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118074785792
+    m_Localized: Активні місяці
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757312
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757313
+    m_Localized: Серпастий місяць
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757314
+    m_Localized: Зцілювальник вантажівки відновлює 35 здоров’я.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757315
+    m_Localized: Монстрів важче збити цінними речами.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757316
+    m_Localized: Півмісяць
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757317
+    m_Localized: Монстри перевантажують ваш хапальник.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757318
+    m_Localized: Монстри зазнають тяжких ушкоджень від ям, але можуть вижити.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757319
+    m_Localized: Зцілювальник вантажівки відновлює 25 здоров’я.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757320
+    m_Localized: Повний місяць
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757321
+    m_Localized: Монстри перевантажують ваш хапальник сумарно на 25%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757322
+    m_Localized: Монстри зазнають менше ушкоджень від ям.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757323
+    m_Localized: Супермісяць
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757324
+    m_Localized: Ворожі сфери вибухають після знищення.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757325
+    m_Localized: Монстри перевантажують ваш хапальник сумарно на 50%.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757326
+    m_Localized: Монстри зазнають іще менше ушкоджень від ям.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029706
+    m_Localized: '< Назад'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029707
+    m_Localized: Нова гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029708
+    m_Localized: Одноосібний режим
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029709
+    m_Localized: Багатоосібний режим
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029710
+    m_Localized: Збережені ігри
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029711
+    m_Localized: Збережені ігри
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029712
+    m_Localized: Тут затрималися всі ваші веселі миті, що дає можливість продовжити там, де ви зупинилися.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029713
+    m_Localized: Стерти збереження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029714
+    m_Localized: Завантажити збереження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029715
+    m_Localized: Використати резервну копію
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10257803930230784
+    m_Localized: (клацніть, щоб перейменувати)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7715786482245632
+    m_Localized: Пошкоджений файл збереження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029717
+    m_Localized: 'Чинний місяць:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549056
+    m_Localized: 'Усього зібрано:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549057
+    m_Localized: Вибачте!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549058
+    m_Localized: "Виберіть «Стерти збереження», щоби стерти\nвсю папку збережень."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33065608682569728
+    m_Localized: Ви зробили все самі!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730571982659584
+    m_Localized: От лихо!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730572012019712
+    m_Localized: Пошкоджений файл збереження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179729825792
+    m_Localized: Перейменувати збереження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991616
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991617
+    m_Localized: Підтвердити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296960
+    m_Localized: Нова гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296961
+    m_Localized: Хочете почати гру?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296962
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296963
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954568257536
+    m_Localized: Досягнуто ліміту файлів збережень
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954593423361
+    m_Localized: ОК
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853696
+    m_Localized: Завантажити збереження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853697
+    m_Localized: Завантажити цей файл збереження?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853698
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853699
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853700
+    m_Localized: Стерти збереження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853701
+    m_Localized: Ви ТОЧНО хочете стерти цей файл збереження НАЗАВЖДИ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853702
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853703
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853704
+    m_Localized: Відновити з резервної копії
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853705
+    m_Localized: "Перезаписати файл збереження останньою резервною копією?\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853706
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853707
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853708
+    m_Localized: Регіони
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853709
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853710
+    m_Localized: Виберіть регіон із найкращою затримкою
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853711
+    m_Localized: Азія
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853712
+    m_Localized: Австралія
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853713
+    m_Localized: Канада (схід)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853714
+    m_Localized: Континентальний Китай
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853715
+    m_Localized: Європа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853716
+    m_Localized: Гонконг
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853717
+    m_Localized: Індія
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853718
+    m_Localized: Японія
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853719
+    m_Localized: Південна Африка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853720
+    m_Localized: Південна Америка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853721
+    m_Localized: Південна Корея
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853722
+    m_Localized: Туреччина
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853723
+    m_Localized: Об’єднані Арабські Емірати
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853724
+    m_Localized: США (схід)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853725
+    m_Localized: США (захід)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853726
+    m_Localized: США (південний центр)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074834644992
+    m_Localized: Публічна гра
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810816
+    m_Localized: Випадковий підбір гравців
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810817
+    m_Localized: Список серверів
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810818
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810819
+    m_Localized: Список серверів
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810820
+    m_Localized: Пошук
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810821
+    m_Localized: Створити новий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810822
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810823
+    m_Localized: Пошук
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810824
+    m_Localized: Підтвердити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810825
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810826
+    m_Localized: Створити новий сервер
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810827
+    m_Localized: Підтвердити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810828
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343564980224
+    m_Localized: Налаштування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534656
+    m_Localized: Ігролад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534657
+    m_Localized: Графіка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534658
+    m_Localized: Звук
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534659
+    m_Localized: Керування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534660
+    m_Localized: Мова
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534661
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534662
+    m_Localized: Увімк.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534663
+    m_Localized: Вимк.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534664
+    m_Localized: Перемкнути
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534665
+    m_Localized: Утримувати
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938048
+    m_Localized: Вимк.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938049
+    m_Localized: Дуже низько
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938050
+    m_Localized: Низько
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938051
+    m_Localized: Середньо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938052
+    m_Localized: Типово
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938053
+    m_Localized: Вимк.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938054
+    m_Localized: Мінімально
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938055
+    m_Localized: Повністю
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938056
+    m_Localized: Віконний
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938057
+    m_Localized: Повноекранний
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938058
+    m_Localized: Необмежено
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938059
+    m_Localized: Дуже низько
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938060
+    m_Localized: Низько
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938061
+    m_Localized: Середньо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938062
+    m_Localized: Високо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938063
+    m_Localized: Дуже високо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938064
+    m_Localized: Дуже низько
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938065
+    m_Localized: Низько
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938066
+    m_Localized: Середньо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938067
+    m_Localized: Високо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938068
+    m_Localized: Дуже високо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938069
+    m_Localized: Дуже низько
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938070
+    m_Localized: Низько
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938071
+    m_Localized: Середньо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938072
+    m_Localized: Високо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938073
+    m_Localized: Дуже високо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938074
+    m_Localized: Дрібно
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938075
+    m_Localized: Середньо
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938076
+    m_Localized: Типово
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938077
+    m_Localized: Нічого
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534674
+    m_Localized: Ігролад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534675
+    m_Localized: Відновити типові налаштування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605050462208
+    m_Localized: Скинути налаштування ігроладу
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822336
+    m_Localized: Відновити типові налаштування ігроладу?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822337
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822338
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534676
+    m_Localized: Підказки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534677
+    m_Localized: Імена гравців
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534678
+    m_Localized: Світлочутливість
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534679
+    m_Localized: Арахнофобія
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534680
+    m_Localized: Чутливість прицілювання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534681
+    m_Localized: Згладжування камери
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534682
+    m_Localized: Хитання камери
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534683
+    m_Localized: Шум камери
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534684
+    m_Localized: Анімація камери
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36617102426701824
+    m_Localized: Інверсія по вертикалі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534686
+    m_Localized: Автоматичне тримання знятого предмета
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534687
+    m_Localized: Розширена присутність
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534688
+    m_Localized: Косметичні елементи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822339
+    m_Localized: Графіка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534689
+    m_Localized: Відновити типові налаштування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822340
+    m_Localized: Скинути налаштування графіки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822341
+    m_Localized: Відновити типові налаштування графіки?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822342
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822343
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534690
+    m_Localized: Режим вікна
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534691
+    m_Localized: Верт. синхронізація
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534692
+    m_Localized: Гамма
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534693
+    m_Localized: Макс. кадрів/с
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534694
+    m_Localized: Дальність освітлення
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534695
+    m_Localized: Якість тіней
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534696
+    m_Localized: Дальність тіней
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534697
+    m_Localized: Розмиття в русі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534698
+    m_Localized: Викривлення лінзи
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534699
+    m_Localized: Ефект розтікання світла
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534700
+    m_Localized: Хроматична аберація
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534701
+    m_Localized: Зернистість
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534702
+    m_Localized: Циклічний глюк
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534703
+    m_Localized: Пікселізація
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54361496021958656
+    m_Localized: Якість дзеркал
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534704
+    m_Localized: Звук
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534705
+    m_Localized: Відновити типові налаштування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723968
+    m_Localized: Скинути налаштування звуку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723969
+    m_Localized: Відновити типові налаштування звуку?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723970
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723971
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534706
+    m_Localized: Загальна гучність
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534707
+    m_Localized: Гучність музики
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444544
+    m_Localized: Гучність ефектів
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534709
+    m_Localized: Гучність просторового зв’язку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444545
+    m_Localized: Гучність зачитування тексту
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534711
+    m_Localized: Мікрофон
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534712
+    m_Localized: Гучність мікрофона
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534713
+    m_Localized: Активація мікрофона кнопкою
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534714
+    m_Localized: Керування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534715
+    m_Localized: Відновити типові налаштування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723972
+    m_Localized: Скинути налаштування керування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723973
+    m_Localized: Відновити типові налаштування керування?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723974
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723975
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53646107088584704
+    m_Localized: Натисніть нову кнопку
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534716
+    m_Localized: Рух
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534717
+    m_Localized: Рух уперед
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534718
+    m_Localized: Рух ліворуч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534719
+    m_Localized: Рух назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534720
+    m_Localized: Рух праворуч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534721
+    m_Localized: Стрибок
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534722
+    m_Localized: Присісти
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534723
+    m_Localized: Швидкий біг
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534724
+    m_Localized: Складання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534725
+    m_Localized: Хапання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534726
+    m_Localized: Хапання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534727
+    m_Localized: Повернути
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534728
+    m_Localized: Штовхати
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534729
+    m_Localized: Тягнути
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534730
+    m_Localized: Інше
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534731
+    m_Localized: Мапа
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534732
+    m_Localized: Взаємодія
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534733
+    m_Localized: Інвентар 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534734
+    m_Localized: Інвентар 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534735
+    m_Localized: Інвентар 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534736
+    m_Localized: Чат
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534737
+    m_Localized: Підтвердити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534738
+    m_Localized: Назад
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534739
+    m_Localized: Меню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534740
+    m_Localized: Спостерігати наступного
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534741
+    m_Localized: Спостерігати попереднього
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534742
+    m_Localized: Активація мікрофона кнопкою
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534743
+    m_Localized: Перемкнути заглушення
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534744
+    m_Localized: Вирази гравців
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145570844672
+    m_Localized: Сердитий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593408
+    m_Localized: Сумний
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593409
+    m_Localized: Підозріливий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593410
+    m_Localized: Заплющені очі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593411
+    m_Localized: Наляканий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593412
+    m_Localized: Щасливий
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534751
+    m_Localized: Мова
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534752
+    m_Localized: Шаблони
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534753
+    m_Localized: Голова
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534754
+    m_Localized: Руки
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534755
+    m_Localized: Тулуб
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534756
+    m_Localized: Ноги
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534757
+    m_Localized: Підтвердити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534758
+    m_Localized: Вибір кольору
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534759
+    m_Localized: Підтвердити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534760
+    m_Localized: Стерти
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534761
+    m_Localized: Шапка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534762
+    m_Localized: Вбрання руки (праве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534763
+    m_Localized: Вбрання руки (ліве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534764
+    m_Localized: Вбрання ноги (праве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534765
+    m_Localized: Вбрання ноги (ліве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534766
+    m_Localized: Верх голови
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534767
+    m_Localized: Низ голови
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534768
+    m_Localized: Верх тулуба
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534769
+    m_Localized: Низ тулуба
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534770
+    m_Localized: Рука (права)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534771
+    m_Localized: Рука (ліва)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534772
+    m_Localized: Нога (права)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534773
+    m_Localized: Нога (ліва)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534774
+    m_Localized: Хапальник
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534775
+    m_Localized: Повіка (права)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728960
+    m_Localized: Повіка (ліва)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840070594560
+    m_Localized: Обличчя (верх)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840091566080
+    m_Localized: Обличчя (середина)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728962
+    m_Localized: Вуха
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728963
+    m_Localized: Аксесуар очей
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403103870976
+    m_Localized: Вбрання стопи (праве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728965
+    m_Localized: Вбрання тулуба (верх)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728966
+    m_Localized: Вбрання тулуба (низ)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403133231104
+    m_Localized: Вбрання стопи (ліве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728969
+    m_Localized: Покриття голови (верх)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728970
+    m_Localized: Покриття голови (низ)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728961
+    m_Localized: Покриття тулуба (верх)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728968
+    m_Localized: Покриття тулуба (низ)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008624496640
+    m_Localized: Покриття руки (праве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468160
+    m_Localized: Покриття руки (ліве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468161
+    m_Localized: Покриття ноги (праве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468162
+    m_Localized: Покриття ноги (ліве)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16702161813680128
+    m_Localized: Обличчя (низ)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728971
+    m_Localized: Стерти шаблон
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728972
+    m_Localized: Ви ТОЧНО хочете стерти цей шаблон НАЗАВЖДИ?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728973
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728974
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241957765120
+    m_Localized: Очистити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930944
+    m_Localized: "Точно хочете зняти всі частини тіла й косметичні елементи?\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930945
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930946
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930947
+    m_Localized: Очистити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930948
+    m_Localized: "Точно хочете зняти всі частини тіла?\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930949
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930950
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930951
+    m_Localized: Очистити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930952
+    m_Localized: "Точно хочете зняти всі косметичні елементи?\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930953
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930954
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930955
+    m_Localized: Випадковий вибір
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930956
+    m_Localized: "Точно хочете вибрати всі частини тіла й косметичні елементи випадково?\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930957
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930958
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930959
+    m_Localized: Випадковий вибір
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930960
+    m_Localized: "Точно хочете вибрати всі частини тіла випадково?\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930961
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930962
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930963
+    m_Localized: Випадковий вибір
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930964
+    m_Localized: "Точно хочете вибрати всі косметичні елементи випадково?\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930965
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930966
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835840
+    m_Localized: Змінити колір
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835841
+    m_Localized: "Замінить кольори всіх частин тіла і косметичних елементів.\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835842
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835843
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930967
+    m_Localized: Змінити колір
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930968
+    m_Localized: "Замінить кольори всіх частин тіла.\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930969
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930970
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930971
+    m_Localized: Змінити колір
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930972
+    m_Localized: "Замінить кольори всіх косметичних елементів.\n\nЦе незворотна дія!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930973
+    m_Localized: Так! :’)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930974
+    m_Localized: Ні…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857783631872
+    m_Localized: Пароль
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857808797696
+    m_Localized: Пропустити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15673645669015552
+    m_Localized: Підтвердити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116045647872
+    m_Localized: Лобі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008000
+    m_Localized: Натисніть [chat] для спілкування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008001
+    m_Localized: Почати гру
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16030297698066432
+    m_Localized: Приєднується гравець…
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008002
+    m_Localized: Запросити
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008003
+    m_Localized: Налаштування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008004
+    m_Localized: Персоналізувати
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008005
+    m_Localized: Вийти
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008006
+    m_Localized: Почати гру
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008007
+    m_Localized: "Усі готові?\n\nПісля початку гри\nнові гравці не зможуть долучитися."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008008
+    m_Localized: Так!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008009
+    m_Localized: Ні, чекайте!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008010
+    m_Localized: Вийти з лобі
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008011
+    m_Localized: Ви впевнені?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008012
+    m_Localized: Так
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008013
+    m_Localized: Ні
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650059841536
+    m_Localized: Застереження про світлочутливість
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007360
+    m_Localized: У цій грі є миготливе світло.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007361
+    m_Localized: У деяких людей може статись епілептичний напад під впливом певних світлових візерунків і мерехтливого світла. Якщо під час гри ви відчуєте будь-який дискомфорт, негайно припиніть гру та зверніться до лікаря.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972608
+    m_Localized: Завантаження
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972609
+    m_Localized: Зависли під час завантаження?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972610
+    m_Localized: Натисніть [back] для виходу в головне меню
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829494894592
+    m_Localized: Крамниця
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829524254721
+    m_Localized: Гру закінчено
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599407521792
+    m_Localized: Станція обслуговування
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687616
+    m_Localized: Арена утилізації
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687617
+    m_Localized: Станція «Макджаннек»
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687618
+    m_Localized: Маєток Голови
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687619
+    m_Localized: Музей людського мистецтва
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687620
+    m_Localized: Академія «Швидка мітла»
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474048
+    m_Localized: Курорт «Долина сонячного каменя»
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474049
+    m_Localized: '{hours:conditional:{hours} год. |}{minutes:conditional:{minutes} хв. |}{seconds:conditional:{seconds} сек.|}'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324501
+  - m_Id: 74362528585474050
+    m_Localized: Мова озвучення тексту
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81298091666300928
+    m_Localized: Синхронізувати мову
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856340672512
+    m_Localized: Штовхати / тягнути
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615552
+    m_Localized: Інтерфейс
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615553
+    m_Localized: Наступна вкладка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615554
+    m_Localized: Попередня вкладка
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615555
+    m_Localized: Клацання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87379731429711872
+    m_Localized: Прискорення прицілювання
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062029873152
+    m_Localized: Транспорт
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010496
+    m_Localized: Прискорення
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010497
+    m_Localized: Гальмування / задній хід
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010498
+    m_Localized: Дрифт ліворуч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010499
+    m_Localized: Дрифт праворуч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010500
+    m_Localized: Використання транспорту
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010501
+    m_Localized: Колесо виразів
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269605806080
+    m_Localized: Керування предметом
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166208
+    m_Localized: Швидкість керування предметом
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166209
+    m_Localized: Керування зброєю ближнього бою
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166210
+    m_Localized: Швидкість керування зброєю ближнього бою
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166211
+    m_Localized: Rumble
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94776138692288512
+    m_Localized: Вібрація
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484512382976
+    m_Localized: Поєднано
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484554326016
+    m_Localized: Розділено
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338642206720
+    m_Localized: Режим виразів
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338684149760
+    m_Localized: Режим штовхання/тягнення
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442817417216
+    m_Localized: Праворуч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442855165952
+    m_Localized: Ліворуч
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93863369772097536
+    m_Localized: Стик колеса виразів
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324501
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 33712689940168712
+        - id: 53350507566661632
+        - id: 5801515992834048
+        - id: 33437954593423360
+        - id: 23207164712574976
+        - id: 23197572767145984
+        - id: 30862829524254720
+        - id: 74362528585474049

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c30496d6ae6d6f907456e10a94e01ec6, type: 3}
+  m_Name: Item Health Pack Medium
+  m_EditorClassIdentifier:
+  status: 1
+  disabled: 0
+  itemName: Medium Health Pack (50)
+  itemNameLocalized: {fileID: 11400000, guid: 225e7cae6bf0b894e833484d52adaed6, type: 2}
+  description:
+  itemType: 8
+  emojiIcon: 21
+  itemVolume: 7
+  itemSecretShopType: 0
+  colorPreset: {fileID: 11400000, guid: 873479f12148cd9469396487d9649d24, type: 2}
+  prefab:
+    prefabName: Item Health Pack Medium
+    resourcePath: Items/Item Health Pack Medium
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  value: {fileID: 11400000, guid: 6df36451148c37447b41d1bba3d224ec, type: 2}
+  maxAmount: 3
+  maxAmountInShop: 3
+  minPlayerCount: 1
+  maxPurchase: 0
+  maxPurchaseAmount: 1
+  spawnRotationOffset: {x: 0, y: 0, z: 0, w: 0}
+  physicalItem: 1

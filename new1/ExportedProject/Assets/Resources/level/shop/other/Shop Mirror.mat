@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Shop Mirror
+  m_Shader: {fileID: 4800000, guid: 10f68b374d973bf47acdeb320fe980fd, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _BLEED_ON
+  - _CHROMATIC_ON
+  - _NOISE_ON
+  - _SCANLINES_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 6bebb439dc8260a41a4a7ed1fe4276b5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _GrimeTex:
+        m_Texture: {fileID: 2800000, guid: 03a747d9c2172f7409625544d4f39c2a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _ReflectionTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BleedOn: 1
+      _BleedStrength: 0.0147
+      _BumpScale: 1
+      _ChromaticOn: 1
+      _ChromaticStrength: 0.0316
+      _Cutoff: 0.5
+      _DesatOn: 0
+      _Desaturation: 0.3
+      _DetailNormalMapScale: 1
+      _DistortStrength: 0.008
+      _DropoutBright: 0.6
+      _DropoutJitter: 0.06
+      _DropoutOn: 0
+      _DropoutSize: 0.06
+      _DropoutSpeed: 0.3
+      _DstBlend: 0
+      _FresnelPower: 4.37
+      _FresnelStrength: 1
+      _GlossMapScale: 1
+      _Glossiness: 0.5
+      _GlossyReflections: 1
+      _GrimeDistort: 0
+      _GrimeStrength: 0.78
+      _Metallic: 0
+      _Mode: 0
+      _NoiseAmount: 0.138
+      _NoiseOn: 1
+      _NoiseScale: 3000
+      _NoiseSpeed: 23.7
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _Reflectivity: 1
+      _RollOn: 0
+      _RollSpeed: 0.1
+      _ScanlineCount: 216
+      _ScanlineIntensity: 0.031
+      _ScanlineSpeed: 9.3
+      _ScanlinesOn: 1
+      _SmoothnessTextureChannel: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _Tint: 0
+      _UVSec: 0
+      _VignetteOn: 0
+      _VignettePower: 2.5
+      _VignetteStrength: 0.8
+      _WobbleAmount: 0.01
+      _WobbleFreq: 50
+      _WobbleOn: 0
+      _WobbleSpeed: 5
+      _ZWrite: 1
+    m_Colors:
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _ColorShift: {r: 1, g: 0.95, b: 0.92, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _FresnelColor: {r: 0.4734309, g: 1, b: 0.26280314, a: 1}
+      _GrimeColor: {r: 0.15408985, g: 0.20215619, b: 0.15120845, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

@@ -1,0 +1,839 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_ko-KR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ko-KR
+  m_SharedData: {fileID: 11400000, guid: b55153d28cbd6634d8f68dac7b4590aa, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324465
+  m_TableData:
+  - m_Id: 26547416404832256
+    m_Localized: 길게 눌러 새로고침({cost})
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324465
+  - m_Id: 22956499448881152
+    m_Localized: '건너뛰기: [back]'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229311066112
+    m_Localized: 반출 지점 활성화됨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: 반출 절차 완료
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: 목표
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: 귀중품으로 반출 지점을 채워요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: 수류탄을 피하세요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: 다음 반출 지점을 찾으세요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: 트럭으로 돌아가세요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: 상점에서 물품을 구매하세요
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: 드라이브를 즐기고 물품을 충전하고 장비를 챙기세요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: 잘했어요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: '[move] 써서 움직여요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: 움직여 진행도 바를 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: 진행도 바가 찰 때까지 [move] 사용해요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: '[jump] 눌러 점프해요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: 점프해 진행도 바를 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: 진행도 바가 찰 때까지 [jump] 눌러 점프해요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: '[crouch] 눌러 웅크려요. 몬스터에게 들킬 확률이 낮아져요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: 웅크려서 진행도 바를 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: 진행도 바가 찰 때까지 [crouch] 누른 채 [move] 사용해요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: '[crouch] 써서 사물 아래 숨어들어요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: 숨어서 진행도 바를 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: '[crouch] 누른 채 사물 아래로 걸어 들어간 다음, 진행도 바가 찰 때까지 숨어 있어요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: '[sprint] 길게 누르기로 달려요. 스태미나가 소모돼요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: 달려서 진행도 바를 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: 진행도 바가 찰 때까지 [sprint] 누른 채 [move] 써서 달려요! 스태미나가 바닥나면 회복되길 기다려요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: 달리다가 [tumble] 눌러 멋지게 넘어져요. 점프도 도움이 돼요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: 달리기, 점프하기, 넘어지기로 진행도 바를 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: 달리기에는 [sprint], 점프에는 [jump], 몸 던지기에는 [tumble] 사용해요. 진행도 바가 찰 때까지 반복해요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: '[grab] 써서 물건을 붙잡아요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: 그 물건을 들고 다녀서 진행도 바를 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: 진행도 바가 찰 때까지 물건 위에 커서를 두고 [grab] 누르고 있어요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: 붙잡은 물건의 거리는 [pushAndPull] 써서 조절해요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: 붙잡은 물건의 거리를 조절해요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: 물건 위에 커서를 두고 [grab] 누른 채 [pushAndPull] 써서 물건과의 거리를 조절해요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: '[grab2] 써서 붙잡은 물건을 돌려요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: 물건을 돌려서 진행도 바를 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: '[grab] 써서 물건을 든 상태로 [grab2] 누른 채 조준점을 움직여 물건을 돌려요. 진행도 바가 찰 때까지 돌려요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: 붙잡은 다음 [interact] 눌러 아이템을 끄고 켜요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: 아이템을 끄고 켜요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: 진행도 바가 찰 때까지 [grab] 써서 공을 붙잡고 [interact] 써서 끄고 켜요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: 아이템을 붙잡고 [inventory1]/[inventory2]/[inventory3] 써서 인벤토리에 넣어요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: 인벤토리를 꽉 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: '[grab] 써서 아이템을 들고 있는 동안 [inventory1]/[inventory2]/[inventory3] 눌러요. 인벤토리의 모든 칸을 채우면 진행도 바가 채워져요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: '[inventory1]/[inventory2]/[inventory3] 써서 인벤토리에서 아이템을 꺼내요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: 인벤토리를 싹 비워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: '[inventory1]/[inventory2]/[inventory3] 사용해서 모든 칸을 비워서 진행도 바를 채워요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: '[map] 써서 지도를 봐요. 지도는 길을 찾는 데 <b><u>중요</u></b>해요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: 지도를 확인해요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: 진행도 바가 찰 때까지 [map] 길게 누르기로 지도를 봐요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: C.A.R.T.예요. 손잡이를 잡아요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: C.A.R.T.를 잠시 끌고 다녀요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: '[grab] 써서 C.A.R.T.의 손잡이를 잡고, 진행도 바가 찰 때까지 끌고 다녀요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: C.A.R.T.에 귀중품을 채워요. C.A.R.T.는 많은 물건을 운반하는 데 <b><u>중요</u></b>해요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: C.A.R.T.에 귀중품을 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: C.A.R.T.에 아이템 세 개를 넣어요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: '<b><u>반출 지점</u></b>을 활성화하고 귀중품을 채워 넣으세요'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: 귀중품을 반출해요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: 저기요! <b><u>반출 지점</u></b>을 귀중품으로 채워요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: '<b><u>트럭</u></b>에 들어가 보스에게 메시지를 보내 레벨에서 나가요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: 트럭에 들어가 메시지를 보내요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: 트럭에 걸어 들어가 트럭 화면의 메시지 구역을 [grab](으)로 붙잡아 메시지를 보내요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: 다른 플레이어의 목을 붙잡아 체력을 나눠줘요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: 다른 플레이어의 머리통을 반출해 부활시켜요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: '<b><u>충전소</u></b>가 장비를 충전하고 수복할 수 있도록 <b><u>에너지 수정</u></b>을 사요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: 한 번에 <b><u>반출 지점</u></b>이 하나만 활성 상태일 수 있어요. 현재 어느 지점이 활성화되어 있는지 지도에서 찾으세요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: '[chat] 눌러 채팅을 열어요! 채팅은 재밌어요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: 떠날 시간이에요. 트럭에 플레이어 머리통을 실으면 트럭이 머리통을 부활시켜요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: 이 레벨은 <b><u>반출 지점</u></b>이 여러 곳이에요. 전부 완료해야 나갈 수 있어요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: '<b><u>상점</u></b>이에요. 아이템을 반출해 구매해요. 여기서 받은 피해는 회복돼요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: '[expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6] 써서 감정표현을 해요. 조합할 수도 있어요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: 이제 몬스터를 붙잡으면 과부하가 걸려요. 게이지가 꽉 차면 폭발해요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: 여럿이서 붙잡으면 과부하 효과가 누그러져요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: 죽어있는 동안 머리통이 충전돼요. 충전된 에너지를 써서 잠시 머리통을 조종해요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: 머리통을 조종하는 동안 [jump] 길게 누르기로 점프해요. 더 길게 누르면 에너지를 더 써서 더 높이 점프해요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: 개를 쓰다듬어요!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: '<b><u>반출 지점</u></b>을 귀중품으로 채워요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: '<b><u>치장품 상자</u></b>예요. 반출해 보상을 받아요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: 상자가 손상되면 체력을 써서 <b><u>수리</u></b>할 수 있어요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: '<b><u>세금 토큰</u></b>을 상점 기계에 넣어 보상을 받아요.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: '[interact] 눌러 세금 토큰 넣기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: C.A.R.T. 캐논
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: C.A.R.T. 레이저
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: '모드: 강'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: '모드: 약'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: C.A.R.T.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: 휴대형 C.A.R.T.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: 충전 드론
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: 깃털 드론
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: 무적 드론
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: 회전 드론
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: 무중력 드론
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: 오리 바구니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: 반출 지점 추적기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: 묶음 수류탄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: 수류탄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: 인간 수류탄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: 충격파 수류탄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: 기절 수류탄
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: 총
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: 광자총
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: 펄스총
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: 산탄총
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: 기절 석궁
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: 마취총
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: 대형 구급상자(100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: 중형 구급상자(50)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: 소형 구급상자(25)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: 송풍기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: 야구 방망이
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: 프라이팬
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: 풍선 망치
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: 큰 망치
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: 충격봉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: 검
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: 폭발 지뢰
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: 충격파 지뢰
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: 기절 덫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: 무중력 구체
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: 위상 브리지
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: 에너지 수정
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: 제세동봇
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: 고무 오리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: 굴림봉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: 공허봉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: 무중력봉
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: 머리통 배터리 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: 지도 플레이어 수 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: 은신 휴식 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: 스태미나 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: 추가 점프 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: 사거리 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: 힘 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: 체력 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: 질주 속도 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: 데굴 등반 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: 데굴 돌진 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: 데굴 활공 증강
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: 귀중품 추적기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: 운송차
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: 정찰차
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: 세미봇 무전기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: 세미봇 무전기
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: 레벨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: 업그레이드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: 은신 휴식
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: 머리통 배터리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: 추가 점프
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: 체력
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: 데굴 돌진
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: 지도 플레이어 수
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: 그래버 사거리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: 질주 속도
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: 스태미나
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: 힘
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: 데굴 등반
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: 데굴 날개
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: 애니멀
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: 뱅어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: 클라운
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: 버스데이 보이
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: 클린업 크루
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: 보타이
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: 피퍼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: 에이펙스 프레데터
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: 엘사
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: 멘탈리스트
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: 노움
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: 헤드맨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: 헤드그랩
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: 하트 허거
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: 히든
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: 헌츠맨
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: 우글리
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: 로브
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: 리퍼
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: 룸
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: 스퓨어
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: 트러지
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: 갬빗
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: 섀도 차일드
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: 틱
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: 벨라
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: 셰프
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: 업스크림
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: 러그랫
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: 포니
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567563980800
+    m_Localized: 루저들의 왕!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: 전부 다 루저!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: 최후의 루저 1인
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: 게임 오버
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: '망가진 봇들:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: '채팅:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: '[interact] 누르기'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: 신호 없음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: 장바구니 목록
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: 비어 있음
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: 붙잡은 물건의 거리를 조절할 때는 [pushPull] 쓰고 [aim] 써서 조준해요.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: '[grab] 써서 물체를 붙잡은 채, 진행도 바가 찰 때까지 [pushPull] 꾹 누르고 [aim] 써서 거리를 조절해요!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: 인간 총
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: 충전 구체
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324465
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

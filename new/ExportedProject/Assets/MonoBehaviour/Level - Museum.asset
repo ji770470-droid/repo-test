@@ -1,0 +1,348 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409054382c13ee7d4e9126c1b58d3c2b, type: 3}
+  m_Name: Level - Museum
+  m_EditorClassIdentifier:
+  status: 1
+  NarrativeName: Museum of Human Art
+  NarrativeNameLocalized: {fileID: 11400000, guid: 1c5c478a7161cc64ca87a0acc44b486a, type: 2}
+  ModuleAmount: 8
+  PassageMaxAmount: 2
+  HasEnemies: 1
+  LoadingGraphic01:
+    prefabName: level museum 01
+    resourcePath: Level/Museum/Loading Graphics/level museum 01
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic02:
+    prefabName: level museum 02
+    resourcePath: Level/Museum/Loading Graphics/level museum 02
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic03:
+    prefabName: level museum 03
+    resourcePath: Level/Museum/Loading Graphics/level museum 03
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ConnectObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  BlockObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  StartRooms:
+  - prefabName: Start Room - Museum - Podiums
+    resourcePath: Level/Museum/Start Room/Start Room - Museum - Podiums
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Museum - Column
+    resourcePath: Level/Museum/Start Room/Start Room - Museum - Column
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Museum - Central Extract
+    resourcePath: Level/Museum/Start Room/Start Room - Museum - Central Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Museum - Emergency Exit
+    resourcePath: Level/Museum/Start Room/Start Room - Museum - Emergency Exit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Museum - Side Door
+    resourcePath: Level/Museum/Start Room/Start Room - Museum - Side Door
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Museum - Wooden section
+    resourcePath: Level/Museum/Start Room/Start Room - Museum - Wooden section
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Museum - Storage Room
+    resourcePath: Level/Museum/Start Room/Start Room - Museum - Storage Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Museum - Parking Garage
+    resourcePath: Level/Museum/Start Room/Start Room - Museum - Parking Garage
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesNormal1:
+  - prefabName: Module - Museum - N - 1 - Mysterious Wall Hole
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Mysterious Wall Hole
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Double Column
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Double Column
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Split Column Display
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Split Column Display
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Curved Walkways
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Curved Walkways
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Roundabout Tunnels
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Roundabout Tunnels
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Cafe
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Cafe
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Roundabout
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Roundabout
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Cylinder Chamber
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Cylinder Chamber
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Spacious campsite
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Spacious campsite
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 1 - Water Restaurant
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 1 - Water Restaurant
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage1:
+  - prefabName: Module - Museum - P - 1 - Split corridor
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 1 - Split corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 1 - Curved Corridor
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 1 - Curved Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 1 - Cleaning Closet
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 1 - Cleaning Closet
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 1 - Passage Outpost
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 1 - Passage Outpost
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd1:
+  - prefabName: Module - Museum - DE - 1 - Center Wall
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 1 - Center Wall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 1 - Small Gallery
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 1 - Small Gallery
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 1 - Bar and Storage
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 1 - Bar and Storage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 1 - Maintenance Room
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 1 - Maintenance Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 1 - Storage Camp
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 1 - Storage Camp
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction1:
+  - prefabName: Module - Museum - E - 1 - Windows
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 1 - Windows
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 1 - Rounded
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 1 - Rounded
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 1 - Right Turn
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 1 - Right Turn
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 1 - Small
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 1 - Small
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega1: []
+  ModulesNormal2:
+  - prefabName: Module - Museum - N - 2 - Balconies
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 2 - Balconies
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 2 - Vent to the drop
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 2 - Vent to the drop
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 2 - Central cutout column
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 2 - Central cutout column
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 2 - Outside
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 2 - Outside
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 2 - Indoor Forest
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 2 - Indoor Forest
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesPassage2:
+  - prefabName: Module - Museum - P - 2 - Passage with vent and upstairs
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 2 - Passage with vent and upstairs
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 2 - Basement Storage
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 2 - Basement Storage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 2 - Downhell
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 2 - Downhell
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 2 - Checkpoint
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 2 - Checkpoint
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd2:
+  - prefabName: Module - Museum - DE - 2 - Upper Level
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 2 - Upper Level
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 2 - Overgrown campsite
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 2 - Overgrown campsite
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 2 - Big Art Storage
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 2 - Big Art Storage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 2 - Shooting Range
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 2 - Shooting Range
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction2:
+  - prefabName: Module - Museum - E - 2 - Stair Extract
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 2 - Stair Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 2 - Stair Extract 2
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 2 - Stair Extract 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 2 - Stair Extract 3
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 2 - Stair Extract 3
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 2 - Down
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 2 - Down
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega2: []
+  ModulesNormal3:
+  - prefabName: Module - Museum - N - 3 - Pillars
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 3 - Pillars
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 3 - Corner Pits
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 3 - Corner Pits
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 3 - Tall Cafe
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 3 - Tall Cafe
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 3 - Pits on all sides
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 3 - Pits on all sides
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - N - 3 - High Climb
+    resourcePath: Level/Museum/Modules/Module - Museum - N - 3 - High Climb
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage3:
+  - prefabName: Module - Museum - P - 3 - Side Abyss
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 3 - Side Abyss
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 3 - Bridge
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 3 - Bridge
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 3 - Elevator To Sub Floor
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 3 - Elevator To Sub Floor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - P - 3 - Heli crash
+    resourcePath: Level/Museum/Modules/Module - Museum - P - 3 - Heli crash
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd3:
+  - prefabName: Module - Museum - DE - 3 - Death Pit
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 3 - Death Pit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 3 - The Maw
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 3 - The Maw
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 3 - Collapsed Garage
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 3 - Collapsed Garage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - DE - 3 - Car through the wall
+    resourcePath: Level/Museum/Modules/Module - Museum - DE - 3 - Car through the wall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction3:
+  - prefabName: Module - Museum - E - 3 - Death Pit
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 3 - Death Pit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 3 - Perilous Staircase
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 3 - Perilous Staircase
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 3 - Wide Hole
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 3 - Wide Hole
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Museum - E - 3 - Collapsed
+    resourcePath: Level/Museum/Modules/Module - Museum - E - 3 - Collapsed
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega3:
+  - prefabName: Module - Museum - M - 3 - Red Light Green Light
+    resourcePath: Level/Museum/Modules/Module - Museum - M - 3 - Red Light Green Light
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesSpecialAmount: 0
+  ModulesSpecial: []
+  ValuablePresets:
+  - {fileID: 11400000, guid: 0f9be80053391bd4fa3c331f28b75510, type: 2}
+  MusicPreset: {fileID: 11400000, guid: 35bd8dbe04dbe054ab5de61fbae565dc, type: 2}
+  ConstantMusicPreset: {fileID: 0}
+  AmbiencePresets:
+  - {fileID: 11400000, guid: cda99ab9c7695a642b5777ec6ef4be8f, type: 2}
+  - {fileID: 11400000, guid: fd1d916142076114b9a4c9776ceaa737, type: 2}
+  FogColor: {r: 0.0754717, g: 0.0754717, b: 0.0754717, a: 1}
+  FogStartDistance: 0
+  FogEndDistance: 15
+  AmbientColor: {r: 0.11320752, g: 0.11320752, b: 0.11320752, a: 0}
+  AmbientColorAdaptation: {r: 0.14901961, g: 0.14901961, b: 0.14901961, a: 0}
+  ColorTemperature: 0
+  ColorFilter: {r: 1, g: 1, b: 1, a: 1}
+  BloomIntensity: 8
+  BloomThreshold: 0.9
+  LensDistortionIntensity: 30
+  VignetteColor: {r: 0, g: 0, b: 0, a: 1}
+  VignetteIntensity: 0.25
+  VignetteSmoothness: 0.6
+  DiscordIcon: level_museum

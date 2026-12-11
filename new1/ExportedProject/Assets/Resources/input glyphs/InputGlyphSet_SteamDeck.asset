@@ -1,0 +1,250 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bad2d40ff2d3ab5c3de228486f3b028b, type: 3}
+  m_Name: InputGlyphSet_SteamDeck
+  m_EditorClassIdentifier:
+  deviceType: 5
+  spriteAsset: {fileID: 11400000, guid: 09bbdb235b6722b4fbcff0f5ef51ac56, type: 2}
+  spriteAssetName: InputGlyphs_SteamDeck
+  entries:
+  - glyphName: controller_steamdeck
+    sprite: {fileID: 21300000, guid: f00dd65d8edccee4b8750373f60c41cf, type: 2}
+  - glyphName: steamdeck_button_a
+    sprite: {fileID: 21300000, guid: c61887a206fe7b949a60618984287000, type: 2}
+  - glyphName: steamdeck_button_a_outline
+    sprite: {fileID: 21300000, guid: 3afdc06542b5ebe4db1533dffebebe74, type: 2}
+  - glyphName: steamdeck_button_b
+    sprite: {fileID: 21300000, guid: aa852bb70293eb44dac3805e3f34f86e, type: 2}
+  - glyphName: steamdeck_button_b_outline
+    sprite: {fileID: 21300000, guid: 0188379af6a2bf84f8cec31bc41e7d21, type: 2}
+  - glyphName: steamdeck_button_guide
+    sprite: {fileID: 21300000, guid: b1ace18df5b36de41a4c359e27cd04b7, type: 2}
+  - glyphName: steamdeck_button_guide_outline
+    sprite: {fileID: 21300000, guid: d73ee3b2b53fdd54ab24ddf0a69b024b, type: 2}
+  - glyphName: steamdeck_button_l1
+    sprite: {fileID: 21300000, guid: a1090da1522ee7347b904630b324f1d2, type: 2}
+  - glyphName: steamdeck_button_l1_outline
+    sprite: {fileID: 21300000, guid: a036b23040140e54c99408325c5856c5, type: 2}
+  - glyphName: steamdeck_button_l2
+    sprite: {fileID: 21300000, guid: bccd2e6ea51a54540a70234d3da0855d, type: 2}
+  - glyphName: steamdeck_button_l2_outline
+    sprite: {fileID: 21300000, guid: c2b6ff9beafd9aa448335aa523ecdc5a, type: 2}
+  - glyphName: steamdeck_button_l4
+    sprite: {fileID: 21300000, guid: 97890cf45aeadbb42aee7be7e0246d51, type: 2}
+  - glyphName: steamdeck_button_l4_outline
+    sprite: {fileID: 21300000, guid: 99c8faafeeea3354aba927f88532973e, type: 2}
+  - glyphName: steamdeck_button_l5
+    sprite: {fileID: 21300000, guid: cc967e731fae2a64bbe9c05957769d4d, type: 2}
+  - glyphName: steamdeck_button_l5_outline
+    sprite: {fileID: 21300000, guid: 37600af7af9913744b70fad1630a1a21, type: 2}
+  - glyphName: steamdeck_button_options
+    sprite: {fileID: 21300000, guid: c368a8638db4a8d4b95f81f11470513f, type: 2}
+  - glyphName: steamdeck_button_options_outline
+    sprite: {fileID: 21300000, guid: 0e6a32543e504a5468627804f220f88f, type: 2}
+  - glyphName: steamdeck_button_quickaccess
+    sprite: {fileID: 21300000, guid: 7c681154374530248b6ebc712a704a1a, type: 2}
+  - glyphName: steamdeck_button_quickaccess_outline
+    sprite: {fileID: 21300000, guid: f8e17feada4053643b31215f555983f7, type: 2}
+  - glyphName: steamdeck_button_r1
+    sprite: {fileID: 21300000, guid: 60b1639b55e6158458f846fda98da0b4, type: 2}
+  - glyphName: steamdeck_button_r1_outline
+    sprite: {fileID: 21300000, guid: 15295b386595fd9488aacc0d056e1fd9, type: 2}
+  - glyphName: steamdeck_button_r2
+    sprite: {fileID: 21300000, guid: e61d40fecec7c0b42b39b5a2cae85e35, type: 2}
+  - glyphName: steamdeck_button_r2_outline
+    sprite: {fileID: 21300000, guid: db63e18270d7e0e47a5b4be18d387977, type: 2}
+  - glyphName: steamdeck_button_r4
+    sprite: {fileID: 21300000, guid: 807092d09bb7a024287f9dbc2aa5433d, type: 2}
+  - glyphName: steamdeck_button_r4_outline
+    sprite: {fileID: 21300000, guid: 4a85fa76aa940e64daf87029a8766a07, type: 2}
+  - glyphName: steamdeck_button_r5
+    sprite: {fileID: 21300000, guid: 93b84eb6a25f6bd42b556169463370c6, type: 2}
+  - glyphName: steamdeck_button_r5_outline
+    sprite: {fileID: 21300000, guid: 1d9e7169bbbeb3040a38e4496aa9d17c, type: 2}
+  - glyphName: steamdeck_button_view
+    sprite: {fileID: 21300000, guid: 9064fffcaf5ab23459acc96808a89ec0, type: 2}
+  - glyphName: steamdeck_button_view_outline
+    sprite: {fileID: 21300000, guid: 6849d93ec732e9049a5611fe1edf418a, type: 2}
+  - glyphName: steamdeck_button_x
+    sprite: {fileID: 21300000, guid: 16c9a9075e30b8f4280910fb0a7dc9a9, type: 2}
+  - glyphName: steamdeck_button_x_outline
+    sprite: {fileID: 21300000, guid: ffe4107e016909e48bf46545be49b1a0, type: 2}
+  - glyphName: steamdeck_button_y
+    sprite: {fileID: 21300000, guid: 84adac4ddef26394bb46ecb6351fff20, type: 2}
+  - glyphName: steamdeck_button_y_outline
+    sprite: {fileID: 21300000, guid: e71d2aadc8b33764c923f10077f72545, type: 2}
+  - glyphName: steamdeck_dpad
+    sprite: {fileID: 21300000, guid: 2b5709c268ba7ea4699e6ea9d279baf1, type: 2}
+  - glyphName: steamdeck_dpad_all
+    sprite: {fileID: 21300000, guid: 6a617110041d7f2448a79622f0c3506a, type: 2}
+  - glyphName: steamdeck_dpad_down
+    sprite: {fileID: 21300000, guid: 3b66ed67d63223b4da557fdd8ab69947, type: 2}
+  - glyphName: steamdeck_dpad_down_outline
+    sprite: {fileID: 21300000, guid: 151f480d2a6746b45aa989351a6601bc, type: 2}
+  - glyphName: steamdeck_dpad_horizontal
+    sprite: {fileID: 21300000, guid: 29836971caa2bf64e9d74dda1e392900, type: 2}
+  - glyphName: steamdeck_dpad_horizontal_outline
+    sprite: {fileID: 21300000, guid: 05f74f72344fb6049aeff0c56a8442d7, type: 2}
+  - glyphName: steamdeck_dpad_left
+    sprite: {fileID: 21300000, guid: 65934383262b11742aaf804ee7b6c21c, type: 2}
+  - glyphName: steamdeck_dpad_left_outline
+    sprite: {fileID: 21300000, guid: 536b12422a47f80419f577cc8dccf9b3, type: 2}
+  - glyphName: steamdeck_dpad_none
+    sprite: {fileID: 21300000, guid: 5d229b43082572d47ab7704303671a9f, type: 2}
+  - glyphName: steamdeck_dpad_right
+    sprite: {fileID: 21300000, guid: a632565eb4f1dc34ea03b72f9ed9f1d0, type: 2}
+  - glyphName: steamdeck_dpad_right_outline
+    sprite: {fileID: 21300000, guid: 05f7315510312d74ba4f6e5826a67810, type: 2}
+  - glyphName: steamdeck_dpad_up
+    sprite: {fileID: 21300000, guid: 268d22c002bb37444ad93d06404c77cf, type: 2}
+  - glyphName: steamdeck_dpad_up_outline
+    sprite: {fileID: 21300000, guid: 5c3016a2107015043ac364069ba7d01d, type: 2}
+  - glyphName: steamdeck_dpad_vertical
+    sprite: {fileID: 21300000, guid: c077962d03444b5448ad305b8c5a3c23, type: 2}
+  - glyphName: steamdeck_dpad_vertical_outline
+    sprite: {fileID: 21300000, guid: 89b820d553fab6147b4cb43e9875c2e4, type: 2}
+  - glyphName: steamdeck_stick_l
+    sprite: {fileID: 21300000, guid: 511f0853f3500f04a829de6a201ada53, type: 2}
+  - glyphName: steamdeck_stick_l_down
+    sprite: {fileID: 21300000, guid: 52a56ffc4f3e4d342a6650147bd9960e, type: 2}
+  - glyphName: steamdeck_stick_l_horizontal
+    sprite: {fileID: 21300000, guid: f6a3760c377219d48a9489d12289f343, type: 2}
+  - glyphName: steamdeck_stick_l_left
+    sprite: {fileID: 21300000, guid: e8caf22aec679064f9b0572a3a121c84, type: 2}
+  - glyphName: steamdeck_stick_l_press
+    sprite: {fileID: 21300000, guid: e5f39b95d1699824eaf01fb9be6fc330, type: 2}
+  - glyphName: steamdeck_stick_l_right
+    sprite: {fileID: 21300000, guid: 08fd8c6af72576c40b2f5ac72c553b56, type: 2}
+  - glyphName: steamdeck_stick_l_up
+    sprite: {fileID: 21300000, guid: cd044cf6653afc74f92bc7c3b2a56d60, type: 2}
+  - glyphName: steamdeck_stick_l_vertical
+    sprite: {fileID: 21300000, guid: be16795f55dfe734a932deda8089f83e, type: 2}
+  - glyphName: steamdeck_stick_r
+    sprite: {fileID: 21300000, guid: 7d1ee42a4a81aad45b36850dbd770920, type: 2}
+  - glyphName: steamdeck_stick_r_down
+    sprite: {fileID: 21300000, guid: f61ac571efa7bf84f9477646988822ca, type: 2}
+  - glyphName: steamdeck_stick_r_horizontal
+    sprite: {fileID: 21300000, guid: 9282f37e7b833fe4abbb9d1f64f11259, type: 2}
+  - glyphName: steamdeck_stick_r_left
+    sprite: {fileID: 21300000, guid: a9cdcb942a9981a45a6ce51f697f04de, type: 2}
+  - glyphName: steamdeck_stick_r_press
+    sprite: {fileID: 21300000, guid: da746b99126bc414da9519c244761d4e, type: 2}
+  - glyphName: steamdeck_stick_r_right
+    sprite: {fileID: 21300000, guid: ed21983637625fe4384e5341be3db974, type: 2}
+  - glyphName: steamdeck_stick_r_up
+    sprite: {fileID: 21300000, guid: 055e640b267ecf64b95dc0e511c08d1b, type: 2}
+  - glyphName: steamdeck_stick_r_vertical
+    sprite: {fileID: 21300000, guid: 230834007a384c74ba94150f2538ee5a, type: 2}
+  - glyphName: steamdeck_stick_side_l
+    sprite: {fileID: 21300000, guid: b6dd3cd94420cee4fac2b8f68fcb2cc9, type: 2}
+  - glyphName: steamdeck_stick_side_r
+    sprite: {fileID: 21300000, guid: 3ea61d959c0b1c94085655b97cedc088, type: 2}
+  - glyphName: steamdeck_stick_top_l
+    sprite: {fileID: 21300000, guid: b1ab698b504a2f848b9ffbf26ee4e4b2, type: 2}
+  - glyphName: steamdeck_stick_top_r
+    sprite: {fileID: 21300000, guid: 9e1ba90247bc62e499d5bc77f23d8069, type: 2}
+  - glyphName: steamdeck_trackpad
+    sprite: {fileID: 21300000, guid: b0853af8656505147a0f2929c7dfffdd, type: 2}
+  - glyphName: steamdeck_trackpad_all
+    sprite: {fileID: 21300000, guid: ec67d0668360fc549a075e25f5f4b620, type: 2}
+  - glyphName: steamdeck_trackpad_all_outline
+    sprite: {fileID: 21300000, guid: a0dfa6835264082479edc742a2e08f33, type: 2}
+  - glyphName: steamdeck_trackpad_down
+    sprite: {fileID: 21300000, guid: e7742ab6669300445afc238a6f477917, type: 2}
+  - glyphName: steamdeck_trackpad_down_outline
+    sprite: {fileID: 21300000, guid: 125d3f8e5ddb0ce4fb723d12cd97e224, type: 2}
+  - glyphName: steamdeck_trackpad_horizontal
+    sprite: {fileID: 21300000, guid: b4c58d88890333b4aa43febcabbf5e2b, type: 2}
+  - glyphName: steamdeck_trackpad_horizontal_outline
+    sprite: {fileID: 21300000, guid: edd11204ae7e964419254282a4f534c6, type: 2}
+  - glyphName: steamdeck_trackpad_l
+    sprite: {fileID: 21300000, guid: e0c1f381ea3b79e4993c0bfa1e235f7f, type: 2}
+  - glyphName: steamdeck_trackpad_l_all
+    sprite: {fileID: 21300000, guid: 5b796c5166d53054e98e1561e2121b58, type: 2}
+  - glyphName: steamdeck_trackpad_l_all_outline
+    sprite: {fileID: 21300000, guid: 6def2715ddb2deb4bb17ee0a724bd31d, type: 2}
+  - glyphName: steamdeck_trackpad_l_down
+    sprite: {fileID: 21300000, guid: c241724152e45b54094fe73d63c1f01f, type: 2}
+  - glyphName: steamdeck_trackpad_l_down_outline
+    sprite: {fileID: 21300000, guid: 6d32528c7b6522d40921b87016a6f64d, type: 2}
+  - glyphName: steamdeck_trackpad_l_horizontal
+    sprite: {fileID: 21300000, guid: 9d241d02f17f9464393a2c63f724f3a5, type: 2}
+  - glyphName: steamdeck_trackpad_l_horizontal_outline
+    sprite: {fileID: 21300000, guid: 766102c0085672c41992000d14026c82, type: 2}
+  - glyphName: steamdeck_trackpad_l_left
+    sprite: {fileID: 21300000, guid: 3556765f2042d2543963bd49771b2fae, type: 2}
+  - glyphName: steamdeck_trackpad_l_left_outline
+    sprite: {fileID: 21300000, guid: 9f4b0df61680b5541a4320d85e425794, type: 2}
+  - glyphName: steamdeck_trackpad_l_outline
+    sprite: {fileID: 21300000, guid: 56d9953846b869d41bd2ff24634b53ee, type: 2}
+  - glyphName: steamdeck_trackpad_l_right
+    sprite: {fileID: 21300000, guid: 3b96281d5cf7f4f46ad6c09acf4f42ec, type: 2}
+  - glyphName: steamdeck_trackpad_l_right_outline
+    sprite: {fileID: 21300000, guid: 250be9159e730a94aa84df192599f9a3, type: 2}
+  - glyphName: steamdeck_trackpad_l_up
+    sprite: {fileID: 21300000, guid: 042d265452fec1c498ce68d1c8014cab, type: 2}
+  - glyphName: steamdeck_trackpad_l_up_outline
+    sprite: {fileID: 21300000, guid: 028129e8b5e526543a53cf23a4966519, type: 2}
+  - glyphName: steamdeck_trackpad_l_vertical
+    sprite: {fileID: 21300000, guid: 58cac6486b2f71644b15e5de82c7e599, type: 2}
+  - glyphName: steamdeck_trackpad_l_vertical_outline
+    sprite: {fileID: 21300000, guid: 0bc7673e2964e30459cc77a9f6fa0ba9, type: 2}
+  - glyphName: steamdeck_trackpad_left
+    sprite: {fileID: 21300000, guid: 592c4f7343be7174889921bc42734e24, type: 2}
+  - glyphName: steamdeck_trackpad_left_outline
+    sprite: {fileID: 21300000, guid: 3ed3a5ba4ca3a4544a870d4ca83c8b80, type: 2}
+  - glyphName: steamdeck_trackpad_outline
+    sprite: {fileID: 21300000, guid: cf09a7797fca5fa45999786596dd3912, type: 2}
+  - glyphName: steamdeck_trackpad_r
+    sprite: {fileID: 21300000, guid: 8c6323b27e38d994fae57d6dc9d6afd4, type: 2}
+  - glyphName: steamdeck_trackpad_r_all
+    sprite: {fileID: 21300000, guid: 45b7c8bfe13a20846ac11d6e7002e12e, type: 2}
+  - glyphName: steamdeck_trackpad_r_all_outline
+    sprite: {fileID: 21300000, guid: 51114080c5f741e4e91e6d7f24688fa1, type: 2}
+  - glyphName: steamdeck_trackpad_r_down
+    sprite: {fileID: 21300000, guid: 78105abd7dd2b724eb27827a2e0142b1, type: 2}
+  - glyphName: steamdeck_trackpad_r_down_outline
+    sprite: {fileID: 21300000, guid: 96f9cab183bcbee40b57279f402009d4, type: 2}
+  - glyphName: steamdeck_trackpad_r_horizontal
+    sprite: {fileID: 21300000, guid: 80d0c795e13657140a900d57d453724e, type: 2}
+  - glyphName: steamdeck_trackpad_r_horizontal_outline
+    sprite: {fileID: 21300000, guid: 46c36ba9044de9141979c601a0475647, type: 2}
+  - glyphName: steamdeck_trackpad_r_left
+    sprite: {fileID: 21300000, guid: 54efdf58fbb2c1c48b95ef2cce4e0324, type: 2}
+  - glyphName: steamdeck_trackpad_r_left_outline
+    sprite: {fileID: 21300000, guid: babb7527afcf4c64785e27b8dcde0add, type: 2}
+  - glyphName: steamdeck_trackpad_r_outline
+    sprite: {fileID: 21300000, guid: 97037ba2771ae72498ae5f1fde121973, type: 2}
+  - glyphName: steamdeck_trackpad_r_right
+    sprite: {fileID: 21300000, guid: 7b940a193f9476942878da5269f08bce, type: 2}
+  - glyphName: steamdeck_trackpad_r_right_outline
+    sprite: {fileID: 21300000, guid: 98987563927b6ee42b7ec42674b38578, type: 2}
+  - glyphName: steamdeck_trackpad_r_up
+    sprite: {fileID: 21300000, guid: 94178320222dac34c93f28d04bccb3bc, type: 2}
+  - glyphName: steamdeck_trackpad_r_up_outline
+    sprite: {fileID: 21300000, guid: 45f95e7191c557e47a4374d82423ad50, type: 2}
+  - glyphName: steamdeck_trackpad_r_vertical
+    sprite: {fileID: 21300000, guid: 3982431296f277648908cf583066db6a, type: 2}
+  - glyphName: steamdeck_trackpad_r_vertical_outline
+    sprite: {fileID: 21300000, guid: 7653045071c5db54ba7fa638cd1db2be, type: 2}
+  - glyphName: steamdeck_trackpad_right
+    sprite: {fileID: 21300000, guid: 176ac06453beda0438a201fd74c735b9, type: 2}
+  - glyphName: steamdeck_trackpad_right_outline
+    sprite: {fileID: 21300000, guid: a7e3eaf736d54ed48aedb68111fd4e7c, type: 2}
+  - glyphName: steamdeck_trackpad_up
+    sprite: {fileID: 21300000, guid: 35105a21c9a6f5d4593bf6efbe8d3ce9, type: 2}
+  - glyphName: steamdeck_trackpad_up_outline
+    sprite: {fileID: 21300000, guid: d9d9e59b64c8f6d419d7e44f2a0ba63c, type: 2}
+  - glyphName: steamdeck_trackpad_vertical
+    sprite: {fileID: 21300000, guid: 8df6888b18c3bc04e891517d595ff48e, type: 2}
+  - glyphName: steamdeck_trackpad_vertical_outline
+    sprite: {fileID: 21300000, guid: 37dc7b2270a586845b39b210b6038a9b, type: 2}

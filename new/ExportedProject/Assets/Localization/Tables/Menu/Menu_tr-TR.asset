@@ -1,0 +1,1773 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Menu_tr-TR
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: tr-TR
+  m_SharedData: {fileID: 11400000, guid: 34eb52076fbb290499e6ba6b36f372e8, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324500
+  m_TableData:
+  - m_Id: 33712689940168712
+    m_Localized: "Senin Sürümün: {versionSelf}\nLobi Sürümü: {version}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324500
+  - m_Id: 53350507566661632
+    m_Localized: "Katılmak istediğine emin misin?\n{lobbyName}"
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324500
+  - m_Id: 5801515992834048
+    m_Localized: '{players:list:{}|,   |   ve   }'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324500
+  - m_Id: 33437954593423360
+    m_Localized: Aynı anda sadece {limit} kayıt dosyası bulundurabilirsin. Yer açmak için lütfen birkaç kayıt dosyası sil.
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324500
+  - m_Id: 23207164712574976
+    m_Localized: '{ping} ms'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324500
+  - m_Id: 23197572767145984
+    m_Localized: '{ping} ms'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324500
+  - m_Id: 30862829524254720
+    m_Localized: '{number}. Bölüm'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324500
+  - m_Id: 62270994624512
+    m_Localized: Özel Oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790336
+    m_Localized: Herkese Açık Oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790337
+    m_Localized: Arkadaşa Katıl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790338
+    m_Localized: Tek Oyunculu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790339
+    m_Localized: Eğitici
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21739271462313984
+    m_Localized: Özelleştir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790340
+    m_Localized: Ayarlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 62271019790341
+    m_Localized: Oyundan Çık
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728038916096
+    m_Localized: Oyun Kur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887616
+    m_Localized: "Oyunu, en iyi sisteme sahip olan\narkadaş kurmalıdır.\n\nBu arkadaş sen misin?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887617
+    m_Localized: Haha evet! :)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887618
+    m_Localized: Ben değilim...  :'(
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887619
+    m_Localized: Dikkat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887620
+    m_Localized: Rastgele oyuncularla oynarken hilecilere veya kaba insanlara denk gelebilirsin...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887621
+    m_Localized: Anladım
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754728059887622
+    m_Localized: İstemem, kalsın :(
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170002669568
+    m_Localized: Oyundan Çık
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029696
+    m_Localized: Uygulamayı tamamen kapat?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029697
+    m_Localized: Evet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029698
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735488
+    m_Localized: Ana Menü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735489
+    m_Localized: Ana menüye dön?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735490
+    m_Localized: Evet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21828124860735491
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029699
+    m_Localized: Kendini İmha Etme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029700
+    m_Localized: Cidden mi?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029701
+    m_Localized: Benden bu kadar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029702
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689910808576
+    m_Localized: Atıldın
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168704
+    m_Localized: Oyun kurucu tarafından atıldın.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168705
+    m_Localized: Lanet Olsun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168706
+    m_Localized: Bağlantı kesildi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390400
+    m_Localized: 'Neden:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168708
+    m_Localized: Yüklenirken takıldı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168709
+    m_Localized: Oyun kurucuyla bağlantı kesildi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33714292684390401
+    m_Localized: Bu lobiden yasaklandın.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168710
+    m_Localized: Lanet Olsun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168711
+    m_Localized: Oyun Sürümü Yanlış
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168713
+    m_Localized: Lanet Olsun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168714
+    m_Localized: Lobi Kapalı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168715
+    m_Localized: Lobi kapatıldı.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33712689940168716
+    m_Localized: Lanet Olsun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507528912896
+    m_Localized: Sunucuya Katıl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661633
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53350507566661634
+    m_Localized: Hayır!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235048194048
+    m_Localized: Menü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554176
+    m_Localized: Devam Et
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554177
+    m_Localized: Özelleştir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554178
+    m_Localized: Ayarlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554179
+    m_Localized: Kendini İmha Et
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554180
+    m_Localized: Etkin Aylar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554181
+    m_Localized: Ana Menü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21825235077554182
+    m_Localized: Oyundan Çık
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118074785792
+    m_Localized: Etkin Aylar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757312
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757313
+    m_Localized: Hilal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757314
+    m_Localized: Kamyon, artık 35 sağlık yeniler.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757315
+    m_Localized: Değerli eşyaları kullanarak canavarları alt etmek artık daha zor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757316
+    m_Localized: Yarım Ay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757317
+    m_Localized: Canavarlar, kavrayıcını artık aşırı yükler.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757318
+    m_Localized: Canavarlar, çukura düştüğünde ağır hasar alır ama sağ kurtulabilir.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757319
+    m_Localized: Kamyon, artık 25 sağlık yeniler.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757320
+    m_Localized: Dolunay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757321
+    m_Localized: Canavarlar, kavrayıcını artık %25 daha fazla aşırı yükler.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757322
+    m_Localized: Canavarlar, çukura düştüğünde artık daha az hasar alır.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757323
+    m_Localized: Süper Ay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757324
+    m_Localized: Düşman Küreleri yok edildiğinde artık patlar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757325
+    m_Localized: Canavarlar, kavrayıcını artık %50 daha fazla aşırı yükler.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22911118095757326
+    m_Localized: Canavarlar, çukura düştüğünde artık daha da az hasar alır.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029706
+    m_Localized: '< Geri Dön'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029707
+    m_Localized: Yeni Oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029708
+    m_Localized: Tek Oyunculu Mod
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029709
+    m_Localized: Çok Oyunculu Mod
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029710
+    m_Localized: Kayıtlı Oyunlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029711
+    m_Localized: Kayıtlı Oyunlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029712
+    m_Localized: İşte yaşadığın tüm o eğlenceli anlara kaldığın yerden devam et.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029713
+    m_Localized: Kaydı Sil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029714
+    m_Localized: Kayıt Yükle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029715
+    m_Localized: Yedeklemeyi Kullan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10257803930230784
+    m_Localized: (Yeniden Adlandırmak İçin Tıkla)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7715786482245632
+    m_Localized: Kayıt Dosyası Bozuk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4093170032029717
+    m_Localized: 'Mevcut Ay:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549056
+    m_Localized: 'Toplam Ganimet:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549057
+    m_Localized: Affedersin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5450952597549058
+    m_Localized: "Tüm kayıt klasörünü silmek için \n\"Kaydı Sil\" düğmesine bas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33065608682569728
+    m_Localized: Her şeyi kendin başardın!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730571982659584
+    m_Localized: Eyvah!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7730572012019712
+    m_Localized: Kayıt Dosyası Bozuk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179729825792
+    m_Localized: Kaydı Yeniden Adlandır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991616
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8038179754991617
+    m_Localized: Onayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296960
+    m_Localized: Yeni Oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296961
+    m_Localized: Oyun başlatmak istiyor musun?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296962
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15667952224296963
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954568257536
+    m_Localized: Kayıt Dosyası Sınırına Ulaşıldı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33437954593423361
+    m_Localized: Tamam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853696
+    m_Localized: Kayıt Yükle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853697
+    m_Localized: Bu kaydı yükle?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853698
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853699
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853700
+    m_Localized: Kaydı Sil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853701
+    m_Localized: Bu kaydı KALICI OLARAK silmek istediğine EMİN MİSİN?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853702
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853703
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853704
+    m_Localized: Yedekten Geri Yükle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853705
+    m_Localized: "Bu kaydı, en son yedekleme ile değiştir?\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853706
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853707
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853708
+    m_Localized: Bölgeler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853709
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853710
+    m_Localized: En İyi Bölgeyi Seç
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853711
+    m_Localized: Asya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853712
+    m_Localized: Avustralya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853713
+    m_Localized: Doğu Kanada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853714
+    m_Localized: Çin Anakarası
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853715
+    m_Localized: Avrupa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853716
+    m_Localized: Hong Kong
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853717
+    m_Localized: Hindistan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853718
+    m_Localized: Japonya
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853719
+    m_Localized: Güney Afrika
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853720
+    m_Localized: Güney Amerika
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853721
+    m_Localized: Güney Kore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853722
+    m_Localized: Türkiye
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853723
+    m_Localized: Birleşik Arap Emirlikleri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853724
+    m_Localized: Doğu ABD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853725
+    m_Localized: Batı ABD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5190661053853726
+    m_Localized: Orta Güney ABD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074834644992
+    m_Localized: Herkese Açık Oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810816
+    m_Localized: Rastgele Eşleştirme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810817
+    m_Localized: Sunucu Listesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810818
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810819
+    m_Localized: Sunucu Listesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810820
+    m_Localized: Ara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810821
+    m_Localized: Yeni Oluştur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810822
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810823
+    m_Localized: Ara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810824
+    m_Localized: Onayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810825
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810826
+    m_Localized: Yeni Sunucu Oluştur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810827
+    m_Localized: Onayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 33791074859810828
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343564980224
+    m_Localized: Ayarlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534656
+    m_Localized: Oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534657
+    m_Localized: Grafikler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534658
+    m_Localized: Ses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534659
+    m_Localized: Kontroller
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534660
+    m_Localized: Dil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534661
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534662
+    m_Localized: Açık
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534663
+    m_Localized: Kapalı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534664
+    m_Localized: Aç/Kapat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534665
+    m_Localized: Basılı Tut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938048
+    m_Localized: Kapalı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938049
+    m_Localized: Çok Düşük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938050
+    m_Localized: Düşük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938051
+    m_Localized: Orta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938052
+    m_Localized: Varsayılan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938053
+    m_Localized: Kapalı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938054
+    m_Localized: Minimal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938055
+    m_Localized: Tam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938056
+    m_Localized: Pencere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938057
+    m_Localized: Tam Ekran
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938058
+    m_Localized: Sınırsız
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938059
+    m_Localized: Çok Düşük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938060
+    m_Localized: Düşük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938061
+    m_Localized: Orta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938062
+    m_Localized: Yüksek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938063
+    m_Localized: Çok Yüksek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938064
+    m_Localized: Çok Düşük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938065
+    m_Localized: Düşük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938066
+    m_Localized: Orta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938067
+    m_Localized: Yüksek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938068
+    m_Localized: Çok Yüksek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938069
+    m_Localized: Çok Düşük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938070
+    m_Localized: Düşük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938071
+    m_Localized: Orta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938072
+    m_Localized: Yüksek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938073
+    m_Localized: Çok Yüksek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938074
+    m_Localized: Küçük
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938075
+    m_Localized: Orta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938076
+    m_Localized: Varsayılan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10978902791938077
+    m_Localized: Hiçbiri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534674
+    m_Localized: Oyun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534675
+    m_Localized: Varsayılan Ayarlara Sıfırla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605050462208
+    m_Localized: Oyun Ayarlarını Sıfırla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822336
+    m_Localized: Oyun ayarlarını varsayılana sıfırla?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822337
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822338
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534676
+    m_Localized: İpuçları
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534677
+    m_Localized: Oyuncu İsimleri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534678
+    m_Localized: Işığa Duyarlılık
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534679
+    m_Localized: Araknofobi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534680
+    m_Localized: Nişan Alma Hassasiyeti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534681
+    m_Localized: Kamera Yumuşatma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534682
+    m_Localized: Kamera Sallanması
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534683
+    m_Localized: Kamera Gürültüsü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534684
+    m_Localized: Kamera Animasyonu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 36617102426701824
+    m_Localized: Dikey Ekseni Ters Çevir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534686
+    m_Localized: Kuşanılmayan Eşyaları Otomatikman Sakla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534687
+    m_Localized: Aktivite Bilgisi (Rich Presence)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534688
+    m_Localized: Kozmetikler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822339
+    m_Localized: Grafikler
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534689
+    m_Localized: Varsayılan Ayarlara Sıfırla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822340
+    m_Localized: Grafik Ayarlarını Sıfırla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822341
+    m_Localized: Grafik ayarlarını varsayılana sıfırla?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822342
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11624605079822343
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534690
+    m_Localized: Pencere Modu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534691
+    m_Localized: Dikey Senk.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534692
+    m_Localized: Kontrast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534693
+    m_Localized: Maks FPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534694
+    m_Localized: Işık Mesafesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534695
+    m_Localized: Gölge Kalitesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534696
+    m_Localized: Gölge Mesafesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534697
+    m_Localized: Hareket Bulanıklığı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534698
+    m_Localized: Lens Bozulması
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534699
+    m_Localized: Parlama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534700
+    m_Localized: Renk Sapması
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534701
+    m_Localized: Gren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534702
+    m_Localized: Görüntü Bozukluğu Efekti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534703
+    m_Localized: Pikselleşme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 54361496021958656
+    m_Localized: Yansıma Kalitesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534704
+    m_Localized: Ses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534705
+    m_Localized: Varsayılan Ayarlara Sıfırla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723968
+    m_Localized: Ses Ayarlarını Sıfırla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723969
+    m_Localized: Ses ayarlarını varsayılana sıfırla?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723970
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723971
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534706
+    m_Localized: Ana Ses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534707
+    m_Localized: Müzik Sesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444544
+    m_Localized: Efekt Sesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534709
+    m_Localized: Oyuncu Sesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10942035694444545
+    m_Localized: Metinden Konuşma Sesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534711
+    m_Localized: Mikrofon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534712
+    m_Localized: Mikrofon Sesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534713
+    m_Localized: Bas Konuş
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534714
+    m_Localized: Kontroller
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534715
+    m_Localized: Varsayılan Ayarlara Sıfırla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723972
+    m_Localized: Kontrol Ayarlarını Sıfırla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723973
+    m_Localized: Kontrol ayarlarını varsayılana sıfırla?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723974
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11669347536723975
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 53646107088584704
+    m_Localized: Yeni Bir Düğmeye Bas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534716
+    m_Localized: Hareket
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534717
+    m_Localized: İleri Git
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534718
+    m_Localized: Sola Git
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534719
+    m_Localized: Geri Git
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534720
+    m_Localized: Sağa Git
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534721
+    m_Localized: Zıpla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534722
+    m_Localized: Çömel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534723
+    m_Localized: Depar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534724
+    m_Localized: Fırlama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534725
+    m_Localized: Tutma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534726
+    m_Localized: Tutma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534727
+    m_Localized: Döndür
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534728
+    m_Localized: İt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534729
+    m_Localized: Çek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534730
+    m_Localized: Diğer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534731
+    m_Localized: Harita
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534732
+    m_Localized: Etkileşim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534733
+    m_Localized: Envanter 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534734
+    m_Localized: Envanter 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534735
+    m_Localized: Envanter 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534736
+    m_Localized: Sohbet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534737
+    m_Localized: Onayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534738
+    m_Localized: Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534739
+    m_Localized: Menü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534740
+    m_Localized: Sonraki Oyuncuyu İzle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534741
+    m_Localized: Önceki Oyuncuyu İzle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534742
+    m_Localized: Bas Konuş
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534743
+    m_Localized: Sesi Aç/Kapat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534744
+    m_Localized: Oyuncu Yüz İfadeleri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145570844672
+    m_Localized: Kızgın
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593408
+    m_Localized: Üzgün
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593409
+    m_Localized: Şüpheli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593410
+    m_Localized: Gözü Kapalı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593411
+    m_Localized: Korkmuş
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10625145608593412
+    m_Localized: Mutlu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534751
+    m_Localized: Dil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534752
+    m_Localized: Ön Ayarlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534753
+    m_Localized: Kafa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534754
+    m_Localized: Kol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534755
+    m_Localized: Vücut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534756
+    m_Localized: Bacak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534757
+    m_Localized: Onayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534758
+    m_Localized: Renk Seç
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534759
+    m_Localized: Onayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534760
+    m_Localized: Sil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534761
+    m_Localized: Şapka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534762
+    m_Localized: Sağ Kol Aksesuarı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534763
+    m_Localized: Sol Kol Aksesuarı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534764
+    m_Localized: Sağ Bacak Aksesuarı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534765
+    m_Localized: Sol Bacak Aksesuarı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534766
+    m_Localized: Kafa (Üst)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534767
+    m_Localized: Kafa (Alt)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534768
+    m_Localized: Üst Vücut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534769
+    m_Localized: Alt Vücut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534770
+    m_Localized: Sağ Kol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534771
+    m_Localized: Sol Kol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534772
+    m_Localized: Sağ Bacak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534773
+    m_Localized: Sol Bacak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534774
+    m_Localized: Kavrayıcı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343598534775
+    m_Localized: Sağ Göz Kapağı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728960
+    m_Localized: Sol Göz Kapağı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840070594560
+    m_Localized: Yüz (Üst)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21470840091566080
+    m_Localized: Yüz (Orta)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728962
+    m_Localized: Kulak
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728963
+    m_Localized: Göz Aksesuarı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403103870976
+    m_Localized: Sağ Ayakkabı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728965
+    m_Localized: Üst Giyim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728966
+    m_Localized: Alt Giyim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15231403133231104
+    m_Localized: Sol Ayakkabı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728969
+    m_Localized: Kafa (Üst) Deseni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728970
+    m_Localized: Kafa (Alt) Deseni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728961
+    m_Localized: Üst Vücut Deseni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728968
+    m_Localized: Alt Vücut Deseni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008624496640
+    m_Localized: Sağ Kol Deseni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468160
+    m_Localized: Sol Kol Deseni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468161
+    m_Localized: Sağ Bacak Deseni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15240008645468162
+    m_Localized: Sol Bacak Deseni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16702161813680128
+    m_Localized: Yüz (Alt)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728971
+    m_Localized: Ön Ayarı Sil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728972
+    m_Localized: Bu ön ayarı KALICI OLARAK silmek istediğine EMİN MİSİN?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728973
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10581343602728974
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241957765120
+    m_Localized: Temizle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930944
+    m_Localized: "Tüm vücut parçalarını ve kozmetikleri çıkarmak istediğine emin misin?\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930945
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930946
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930947
+    m_Localized: Temizle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930948
+    m_Localized: "Tüm vücut parçalarını çıkarmak istediğine emin misin?\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930949
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930950
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930951
+    m_Localized: Temizle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930952
+    m_Localized: "Tüm kozmetikleri çıkarmak istediğine emin misin?\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930953
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930954
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930955
+    m_Localized: Rastgele Seç
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930956
+    m_Localized: "Tüm vücut parçalarını ve kozmetikleri rastgele seçmek istediğine emin misin?\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930957
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930958
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930959
+    m_Localized: Rastgele Seç
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930960
+    m_Localized: "Tüm vücut parçalarını rastgele seçmek istediğine emin misin?\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930961
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930962
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930963
+    m_Localized: Rastgele Seç
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930964
+    m_Localized: "Tüm kozmetikleri rastgele seçmek istediğine emin misin?\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930965
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930966
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835840
+    m_Localized: Renk Değiştir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835841
+    m_Localized: "Bu, tüm vücut parçaları ve kozmetiklerin rengini değiştirecek.\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835842
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10892493724835843
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930967
+    m_Localized: Renk Değiştir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930968
+    m_Localized: "Bu, tüm vücut parçalarının rengini değiştirecek.\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930969
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930970
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930971
+    m_Localized: Renk Değiştir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930972
+    m_Localized: "Bu, tüm kozmetiklerin rengini değiştirecek.\n\nBu işlem geri alınamaz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930973
+    m_Localized: Evet! :')
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17747241982930974
+    m_Localized: Hayır...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857783631872
+    m_Localized: Şifre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15590857808797696
+    m_Localized: Atla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15673645669015552
+    m_Localized: Onayla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116045647872
+    m_Localized: Lobi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008000
+    m_Localized: Sohbet etmek için [chat] tuşuna bas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008001
+    m_Localized: Oyunu Başlat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16030297698066432
+    m_Localized: Oyuncu Katılıyor...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008002
+    m_Localized: Davet Et
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008003
+    m_Localized: Ayarlar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008004
+    m_Localized: Özelleştir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008005
+    m_Localized: Çık
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008006
+    m_Localized: Oyunu Başlat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008007
+    m_Localized: "Herkes hazır mı?\n\nOyun başladıktan sonra\nyeni oyuncu katılamaz."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008008
+    m_Localized: Evet!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008009
+    m_Localized: Hayır, bekle!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008010
+    m_Localized: Lobiden Çık
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008011
+    m_Localized: Emin misin?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008012
+    m_Localized: Evet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15661116075008013
+    m_Localized: Hayır
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650059841536
+    m_Localized: Işığa Duyarlılık Uyarısı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007360
+    m_Localized: Bu oyunda yanıp sönen ışıklar bulunur.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26475650085007361
+    m_Localized: Bazı kişiler, belirli ışık türlerine ve yanıp sönen ışıklara maruz kaldığında epilepsi nöbeti geçirebilir. Oyun sırasında bir rahatsızlık hissedersen oyunu hemen durdur ve bir doktora görün.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972608
+    m_Localized: Yükleniyor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972609
+    m_Localized: Yüklenirken takıldı mı?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15592435403972610
+    m_Localized: Ana menüye dönmek için [back] tuşuna bas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829494894592
+    m_Localized: Dükkân
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30862829524254721
+    m_Localized: Oyun Bitti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599407521792
+    m_Localized: Benzinlik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687616
+    m_Localized: Atık Arıtma Arenası
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687617
+    m_Localized: McJannek Tesisi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687618
+    m_Localized: Ağa'nın Malikânesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687619
+    m_Localized: İnsan Sanatları Müzesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30857599432687620
+    m_Localized: Jet Süpürge Akademisi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474048
+    m_Localized: Güntaşı Vadisi Tatil Köyü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 74362528585474049
+    m_Localized: '{hours:conditional:{hours}sa |}{minutes:conditional:{minutes}dk |}{seconds:conditional:{seconds}sn|}'
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324500
+  - m_Id: 74362528585474050
+    m_Localized: Metinden Konuşma Dili
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81298091666300928
+    m_Localized: Eşleşen Dil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856340672512
+    m_Localized: İt / Çek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615552
+    m_Localized: Arayüz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615553
+    m_Localized: Sonraki Sekme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615554
+    m_Localized: Önceki Sekme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 81651856382615555
+    m_Localized: Tıkla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87379731429711872
+    m_Localized: Nişan İvmesi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062029873152
+    m_Localized: Araç
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010496
+    m_Localized: Hızlan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010497
+    m_Localized: Fren / Geri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010498
+    m_Localized: Sola Git
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010499
+    m_Localized: Sağa Git
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010500
+    m_Localized: Araca Binme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91410062076010501
+    m_Localized: Yüz İfadesi Çarkı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269605806080
+    m_Localized: Tutma Kontrolü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166208
+    m_Localized: Tutma Kontrol Hızı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166209
+    m_Localized: Yakın Dövüş Tutma Kontrolü
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166210
+    m_Localized: Yakın Dövüş Tutma Kontrol Hızı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 91676269635166211
+    m_Localized: Rumble
+    m_Metadata:
+      m_Items: []
+  - m_Id: 94776138692288512
+    m_Localized: Titreşim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484512382976
+    m_Localized: Birleşik
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92122484554326016
+    m_Localized: Ayrı
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338642206720
+    m_Localized: Yüz İfadesi Modu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92478338684149760
+    m_Localized: İtme / Çekme Modu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442817417216
+    m_Localized: Sağ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92885442855165952
+    m_Localized: Sol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 93863369772097536
+    m_Localized: Yüz İfadesi Çark Çubuğu
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324500
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 33712689940168712
+        - id: 53350507566661632
+        - id: 5801515992834048
+        - id: 33437954593423360
+        - id: 23207164712574976
+        - id: 23197572767145984
+        - id: 30862829524254720
+        - id: 74362528585474049

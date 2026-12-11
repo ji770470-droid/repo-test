@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mega Semibot - Body
+  m_Shader: {fileID: 4800000, guid: 1de418c63d979f84d9c10a8537f9b985, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _DETAILBUMP_ON
+  - _FOLIAGE_ON
+  - _GRIME_ON
+  m_InvalidKeywords: []
+  m_LightmapFlags: 0
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _AlbedoTexture:
+        m_Texture: {fileID: 2800000, guid: 26b75c323f75bbe4398962a8bd595e5f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _DetailBumpTexture:
+        m_Texture: {fileID: 2800000, guid: 11f4060246c41fd4b9972c29125602ac, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _EmissionTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FoliageBakedMask:
+        m_Texture: {fileID: 2800000, guid: b09987755f68bde479c712a3000ab3d1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FoliageBumpTexture:
+        m_Texture: {fileID: 2800000, guid: faa679fb54248b84d909165b37c00584, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _FoliageTexture:
+        m_Texture: {fileID: 2800000, guid: 50c645f4c9765204db224a2ae631f1e4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _GrimeMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _GrimeTexture:
+        m_Texture: {fileID: 2800000, guid: 50c645f4c9765204db224a2ae631f1e4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MacroTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _MetallicTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _NormalTexture:
+        m_Texture: {fileID: 2800000, guid: b11d05033b67d7546bff9487bbc6dcb9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _RustBumpTexture:
+        m_Texture: {fileID: 2800000, guid: faa679fb54248b84d909165b37c00584, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _RustTexture:
+        m_Texture: {fileID: 2800000, guid: 483fdfcf34e0e4d42a15defa81ea65a7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _SmoothnessTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _ColorOverlayAmount: 0
+      _DetailBumpOn: 1
+      _DetailBumpStrength: 0.78
+      _DetailBumpTiling: 6
+      _EmissionMapOn: 0
+      _FoliageBumpStrength: 0.2
+      _FoliageOn: 1
+      _FoliageTiling: 3
+      _FoliageUpFavor: 0.5
+      _FresnelAmount: 0.1
+      _FresnelBias: 0
+      _FresnelEmission: 0.147
+      _FresnelPower: 3.61
+      _FresnelScale: 7.53
+      _GrimeAmount: 1
+      _GrimeMaskOn: 0
+      _GrimeMetallicDampen: 0.734
+      _GrimeOn: 1
+      _GrimeSmoothnessDampen: 0.521
+      _GrimeTiling: 2
+      _MacroAmount: 0.3
+      _MacroOn: 0
+      _MacroTiling: 0.3
+      _Metallic: 0.35
+      _MetallicMapOn: 0
+      _NormalStrength: 0.45
+      _OffsetX: 1
+      _OffsetY: 1
+      _RustBumpStrength: 0.2
+      _RustStreakFrequency: 1
+      _RustTiling: 3
+      _Smoothness: 0.543
+      _SmoothnessMapOn: 0
+      _TilingX: 1
+      _TilingY: 1
+    m_Colors:
+      _AlbedoColor: {r: 0.30458212, g: 0.30458212, b: 0.30458212, a: 0}
+      _ColorOverlay: {r: 1, g: 0, b: 0, a: 0}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _FoliageColor: {r: 0.32, g: 0.45, b: 0.18, a: 1}
+      _FresnelColor: {r: 0.6495956, g: 0.19869985, b: 0, a: 1}
+      _GrimeColor: {r: 0.99999994, g: 0.49999997, b: 0, a: 1}
+      _RustColor: {r: 0.41239887, g: 0.12689196, b: 0, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

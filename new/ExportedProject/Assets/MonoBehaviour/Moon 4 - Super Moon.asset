@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1219a2328d96adcfc2ac97a4ceb6e439, type: 3}
+  m_Name: Moon 4 - Super Moon
+  m_EditorClassIdentifier:
+  moonName: Super Moon
+  localizedMoonName: {fileID: 11400000, guid: d8d1b69830a33f6409d2975b118da863, type: 2}
+  moonIcon: {fileID: 2800000, guid: 22309c36a370b1148ab1163c0d7f1175, type: 3}
+  moonAttributes:
+  - text: Enemy Orbs now explode when destroyed.
+    LocalizedText: {fileID: 11400000, guid: 3f3e169af0563a748a55a29711412ced, type: 2}
+  - text: Monsters now overcharge your grabber by a total increase of 50%
+    LocalizedText: {fileID: 11400000, guid: 2fa3146dc2059454f87277e4e1b394d9, type: 2}
+  - text: Monsters now take even less damage from pits.
+    LocalizedText: {fileID: 11400000, guid: 944e891eecd9c764f94c5f530a661507, type: 2}

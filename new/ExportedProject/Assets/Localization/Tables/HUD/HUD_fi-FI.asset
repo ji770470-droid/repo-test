@@ -1,0 +1,843 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_fi-FI
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: fi-FI
+  m_SharedData: {fileID: 11400000, guid: b55153d28cbd6634d8f68dac7b4590aa, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 6163163424511229958
+  m_TableData:
+  - m_Id: 2984229311066112
+    m_Localized: Toimituspiste aktivoitu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: Toimituspiste valmis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: Täytä toimituspiste arvoesineillä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: Välttele kranaatteja!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: Etsi seuraava toimituspiste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: Palaa rekkaan!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: Hyvin tehty!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: Paina [move] liikkuaksesi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: Liiku täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: Paina [move] näppäimistössäsi kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: Paina [jump] hyppääksesi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: Hyppää täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: Paina [jump] kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: Paina [crouch] hiipiäksesi. Hirviöt eivät huomaa sinua silloin yhtä helposti.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: Hiivi täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: Paina [crouch] ja liiku painamalla [move] täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: Paina [crouch] ja hiivi huonekalujen alle piiloutuaksesi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: Piiloudu täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: Paina [crouch], hiivi huonekalun alle, ja pysy siellä kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: Paina [sprint] juostaksesi. Tämä käyttää energiaa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: Juokse täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: Paina [sprint] ja liiku käyttämällä [move] kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: Juokse, hyppää ja paina [tumble] heittääksesi itsesi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: Juokse, hyppää ja heitä itsesi täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: Juokse painamalla [sprint], hyppää painamalla [jump], ja paina [tumble] heittääksesi itsesi. Toista tämä kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: Tartu esineisiin painamalla [grab].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: Kanna esinettä täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: Paina ja pidä [grab] pohjassa kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: Käytä [pushAndPull] muuttaaksesi esineen etäisyyttä sinuun.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: Muuta esineen etäisyyttä sinuun!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: Paina ja pidä [grab] pohjassa, ja muuta esineen etäisyyttä käyttämällä [pushAndPull] kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: Kierrä esinettä painamalla [grab2].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: Kierrä esinettä kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: Pidä esinettä kädessäsi pitämällä [grab] pohjassa, ja kierrä esinettä pitämällä [grab2] pohjassa ja liikuttamalla tähtäintäsi. Tee näin kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: Tartu esineeseen, ja paina [interact] pistääksesi se päälle ja pois päältä.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: Pistä esine päälle ja pois päältä kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: Tartu palloon pitämällä [grab] pohjassa, ja pistä esine päälle ja pois päältä painamalla [interact] kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: Tartu esineeseen, ja paina [inventory1]/[inventory2]/[inventory3] pistääksesi esineitä taskuusi!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: Täytä kaikki taskusi!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: Kun pidät tavaraa kädessäsi pitämällä [grab] pohjassa, paina [inventory1]/[inventory2]/[inventory3]. Täytä kaikki taskusi!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: Paina [inventory1]/[inventory2]/[inventory3] ottaaksesi esineet pois taskuistasi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: Tyhjennä kaikki taskusi!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: Tyhjennä kaikki taskusi painamalla [inventory1]/[inventory2]/[inventory3] täyttääksesi edistymispalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: Paina [map] katsoaksesi karttaan. Kartta on <b><u>TÄRKEÄ</u></b> navigointia varten.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: Katso karttaa!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: Pidä [map] pohjassa, ja katso karttaa kunnes edistymispalkki on täynnä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: Tämä on K.Ä.R.R.Y. Tartu siihen kahvasta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: Kävele K.Ä.R.R.Y.n kanssa vähän!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: Tartu K.Ä.R.R.Y.yn painamalla [grab] ja kävele sen kanssa täyttääksesi edistyspalkin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: Täytä K.Ä.R.R.Y arvoesineillä. K.Ä.R.R.Y.t ovat <b><u>TÄRKEITÄ</u></b> tavaroiden kuljettamista varten.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: Täytä K.Ä.R.R.Y. arvoesineillä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: Pistä K.Ä.R.R.Y.yn 3 arvoesinettä.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: Aktivoi ja täytä <b><u>TOIMITUSPISTE</u></b> arvoesineillä.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: Lähetä arvoesineet matkaan!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: HALOO! TÄYTÄ <b><u>TOIMITUSPISTE</u></b> ARVOESINEILLÄ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: Mene <b><u>REKKAAN</u></b> ja lähetä viesti pomollesi lähteäksesi pois.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: Mene rekkaan ja lähetä viesti!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: Mene rekkaan, pidä viestinäytön viestialuetta pohjassa painamalla [grab] ja lähetä viesti pomollesi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: Jaa terveyspisteitä muiden pelaajien kanssa tarttumalla heidän niskoihin!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: Elvytä toiset pelaajan lähettämällä heidän päät toimituspisteellä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: Osta <b><u>ENERGIAKRISTALLEJA LATAUSPISTEELLE</u></b> lataaksesi tavaroitasi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: Vain yksi <b><u>TOIMITUSPISTE</u></b> voi olla aktiivinen kerrallaan. Etsi nykyinen aktiivinen toimituspiste kartallasi!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: Paina [chat] avataksesi chätin. Se on tosi hauskaa! Jee!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: Aika lähteä. Rekka parantaa sinua ja elvyttää kuolleiden kavereittesi päät!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: Tässä tasossa on monta <b><u>TOIMITUSPISTETTÄ</u></b>. Sinun pitää saada kaikki niistä valmiiksi ennen kuin voit lähteä!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: Tämä on <b><u>KAUPPA</u></b>. Toimita tavaroita toimituspisteellä ostaaksesi ne. Mikään vahinko täällä ei ole pysyvää!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: Paina [expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6] vaihtaaksesi ilmettäsi! Voit jopa yhdistellä eri ilmeitä.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: Nyt kun tartut hirviöön, kourasi voi ylikuormittua ja räjähtää.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: Mitä enemmän pelaajia tarttumassa, sitä vähemmän kourat ylikuormittuvat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: Kun pääsi on akku on latautunut tarpeeksi, käytä akkua ohjataksesi päätäsi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: Kun ohjaat päätäsi, pidä [jump] pohjassa hyppääksesi. Pidä nappia pohjassa kauemmin hyppääksesi korkeammalle.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: SILITÄ KOIRAA!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22956499448881152
+    m_Localized: '[back] ohittaaksesi'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: Täytä <b><u>TOIMITUSPISTEET</u></b> arvoesineillä.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: Tämä on <b><u>VAATELAATIKKO</u></b>, toimita se toimituspisteellä ja saat palkinnon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: Jos laatikko vahingoittuu, voit <b><u>KORJATA</u></b> sitä käyttämällä omia terveryspisteitäsi.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: Syötä <b><u>VEROKOLIKKO</u></b> kaupan automaattiin lunastaaksesi palkinnon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: TEHTÄVÄ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: Osta kamaa kaupasta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: Nauti matkasta, lataa kamasi ja VARUSTAUDU!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: Paina [interact] syöttääksesi kolikon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: K.Ä.R.R.Y. Tykki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: K.Ä.R.R.Y. Laaseri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: K.Ä.R.R.Y.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: TASKU K.Ä.R.R.Y.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: Lataus Drooni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: Höyhen Drooni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: Tuhoutumaton Drooni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: Rullaus Drooni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: Nollapainovoimadrooni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: Ankkaämpäri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: Toimituspiste-etsijä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: Jeesusteippikranaatit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: Kranaatti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: Ihmiskranaatti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: Paineaaltokranaatti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: Tainnutuskranaatti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: Pyssy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: Fotonipyssy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: Pulssipistooli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: Haulikko
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: Sähköiskupyssy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: Rauhoitusase
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: Iso ensiapupakkaus (100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: Keskikokoinen ensiapupakkaus (50)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: Pieni ensiapupakkaus (25)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: Lehtipuhallin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: Pesäpallomaila
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: Paistinpannu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: Puhallettava vasara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: Leka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: Sähköiskukeppi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: Miekka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: Miina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: Sähkömiina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: Sähköansa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: Nollapainovoimakenttä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: Silta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: Energiakristalli
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: Defibri
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: Kumiankka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: Rullasauva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: Tyhjyyssauva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: Nollapainovoimasauva
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: Pääakun päivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: Kartan pelaajamääräpäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: Kyykkyhuilauspäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: Staminapäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: Ekstrahyppypäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: Ulottuvuuspäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: Vahvuuspäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: Terveyspäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: Juoksunopeuspäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: Kiipeämispäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: Sinkoutumispäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: Sinkoutumissiipipäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: Arvoesine-etsijä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: Kuormapyörä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: Etsijäpyörä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: Semibottipuhelin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: Semibottipuhelimet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: Päivitykset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: Taso
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: Kyykkyhuilaus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: Pääakku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: Ekstrahyppy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: Terveys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: Sinkoutumishyppy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: Kartan pelaajamääräpäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: Ulottuvuus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: Juoksunopeus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: Stamina
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: Vahvuus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: Kiipeämispäivitys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: Sinkoutumissiivet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: Olento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: Pamauttaja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: Pelle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: Siivoojat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: Rusetti
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: Kurkistaja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: Huippupeto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: Elsa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: Mielinen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: Menninkäinen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: Päämies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: Päävaras
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: Halikasvi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: Piilo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: Metsästäjä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: Töllöttäjä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: Kaapu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: Veitsetär
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: Varjo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: Yrjö
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: Laahus
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: Lotto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: Pimeyden lapsi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: Punkki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: Kellotar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: Kokki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: Ylöshuutaja
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: Kakara
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: Synttärisankari
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26547416404832256
+    m_Localized: Uusi valikoima (pidä pohjassa) ({cost})
+    m_Metadata:
+      m_Items:
+      - rid: 6163163424511229958
+  - m_Id: 26602567563980800
+    m_Localized: Luusereiden kingi!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: Kaikki ovat luusereita!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: Tapa kaikki luuserit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: Peli ohi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 'Rikkoutuneet botit:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: 'Moodi : Vahva'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: 'Moodi : Heikko'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: 'Chätti:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: Paina [interact]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: Poni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: Ei signaalia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: Ostoslista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: Tyhjä
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: Käytä [pushPull] ja tähtää [aim] muuttaaksesi etäisyyttä esineeseen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: "Kun tartut esineeseen painamalla [grab], pidä [pushPull] pohjassa ja muuta esineen etäisyyttä [aim]:lla kunnes edistymispalkki täyttyy.\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: Ihmispyssy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: Lataus Pallo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102925565021904896
+    m_Localized: Ihmisseikkailukaapeli
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 6163163424511229958
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

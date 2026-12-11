@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409054382c13ee7d4e9126c1b58d3c2b, type: 3}
+  m_Name: Level - Arena Race
+  m_EditorClassIdentifier:
+  status: 1
+  NarrativeName: Disposal Arena
+  NarrativeNameLocalized: {fileID: 11400000, guid: 334c496c337ac8f4a928c7f3058a7055, type: 2}
+  ModuleAmount: 0
+  PassageMaxAmount: 0
+  HasEnemies: 0
+  LoadingGraphic01:
+    prefabName: level arena 01
+    resourcePath: Level/Arena/Loading Graphics/level arena 01
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic02:
+    prefabName: level arena 02
+    resourcePath: Level/Arena/Loading Graphics/level arena 02
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic03:
+    prefabName: level arena 03
+    resourcePath: Level/Arena/Loading Graphics/level arena 03
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ConnectObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  BlockObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  StartRooms:
+  - prefabName: Start Room - Arena Race
+    resourcePath: Level/Arena/Start Room/Start Room - Arena Race
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesNormal1: []
+  ModulesPassage1: []
+  ModulesDeadEnd1: []
+  ModulesExtraction1: []
+  ModulesMega1: []
+  ModulesNormal2: []
+  ModulesPassage2: []
+  ModulesDeadEnd2: []
+  ModulesExtraction2: []
+  ModulesMega2: []
+  ModulesNormal3: []
+  ModulesPassage3: []
+  ModulesDeadEnd3: []
+  ModulesExtraction3: []
+  ModulesMega3: []
+  ModulesSpecialAmount: 0
+  ModulesSpecial: []
+  ValuablePresets: []
+  MusicPreset: {fileID: 0}
+  ConstantMusicPreset: {fileID: 0}
+  AmbiencePresets:
+  - {fileID: 11400000, guid: b31ef68aae4959b43ab82129960fd109, type: 2}
+  FogColor: {r: 0.07051773, g: 0.056077, b: 0.1159029, a: 1}
+  FogStartDistance: 45
+  FogEndDistance: 75
+  AmbientColor: {r: 0.08721964, g: 0.22890952, b: 0.5283019, a: 0}
+  AmbientColorAdaptation: {r: 0.1514329, g: 0.2578902, b: 0.38679248, a: 0}
+  ColorTemperature: 1
+  ColorFilter: {r: 1, g: 1, b: 1, a: 0}
+  BloomIntensity: 10
+  BloomThreshold: 1
+  LensDistortionIntensity: 30
+  VignetteColor: {r: 0, g: 0, b: 0, a: 0}
+  VignetteIntensity: 0.121
+  VignetteSmoothness: 0.113
+  DiscordIcon: level_arena

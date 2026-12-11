@@ -1,0 +1,839 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_pl-PL
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: pl-PL
+  m_SharedData: {fileID: 11400000, guid: 93c94f2962b709d4993a3af1e160d6cf, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324462
+  m_TableData:
+  - m_Id: 26547416404832256
+    m_Localized: Przytrzymaj, aby wylosować ponownie ({cost})
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324462
+  - m_Id: 22956499448881152
+    m_Localized: '[back], aby pominąć'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229311066112
+    m_Localized: Aktywowano punkt ekstrakcji
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: Ukończono punkt ekstrakcji
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: ZADANIE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: Wypełnij punkt ekstrakcji wartościowymi przedmiotami
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: Unikaj granatów!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: Znajdź kolejny punkt ekstrakcji
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: Wróć do ciężarówki!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: Kup coś w sklepie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: Ciesz się przejażdżką, podładuj sprzęt i DOZBRÓJ SIĘ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: Dobra robota!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: Użyj [move], aby się poruszyć.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: Poruszaj się, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: Użyj [move] na swoim urządzeniu, aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: Wciśnij [jump], aby podskoczyć.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: Skacz, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: Wciśnij [jump], aby skakać, aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: Wciśnij [crouch], aby się skradać. Wtedy potworom będzie trudniej cię dostrzec.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: Skradaj się, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: Przytrzymaj [crouch] i użyj [move], aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: Użyj [crouch], aby skradać się pod rzeczami i chować się.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: Schowaj się, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: Przytrzymaj [crouch], wejdź pod przedmiot i zostań tam, aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: Przytrzymaj [sprint], aby biec. Ta czynność zużywa energię.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: Biegaj, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: Przytrzymaj [sprint] i użyj [move], aby biegać, aż wypełni się pasek postępu! Jeśli zabraknie ci energii, poczekaj, aż się zregeneruje!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: Biegnij i wciśnij [tumble], aby paść ze stylem. Skok również pomaga!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: Biegaj, skacz i padaj, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: Biegnij [sprint], skocz [jump] i wciśnij [tumble], aby rzucić się do przodu. Rób to, aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: Chwytaj przedmioty za pomocą [grab].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: Noś tę rzecz, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: Wciśnij i trzymaj [grab] na przedmiocie, aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: Użyj [pushAndPull], aby zmienić dystans od niesionego przedmiotu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: Zmieniaj dystans od niesionego przedmiotu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: Wciśnij i przytrzymaj [grab] na przedmiocie i użyj [pushAndPull], aby zmienić dystans od niesionego przedmiotu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: Obracaj trzymane przedmioty za pomocą [grab2].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: Obracaj przedmioty, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: Podczas trzymania przedmiotu za pomocą [grab] wciśnij i przytrzymaj [grab2] i poruszaj celownikiem, aby go obracać. Obracaj przedmiot, aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: Chwyć i wciśnij [interact], aby włączać i wyłączać przedmioty.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: Włącz i wyłącz ten przedmiot!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: Chwyć kulę [grab], a następnie włączaj ją i wyłączaj, używając [interact], aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: Chwyć przedmiot i użyj [inventory1]/[inventory2]/[inventory3], aby odłożyć go do ekwipunku.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: Zapełnij cały ekwipunek!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: Podczas trzymania przedmiotu [grab] wciśnij [inventory1]/[inventory2]/[inventory3]. Zapełnij wszystkie miejsca w ekwipunku, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: Użyj [inventory1]/[inventory2]/[inventory3], aby wyciągać przedmioty z ekwipunku.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: Opróżnij cały ekwipunek!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: Użyj [inventory1]/[inventory2]/[inventory3] i zwolnij wszystkie miejsca w ekwipunku, aby wypełnić pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: Użyj [map], aby spojrzeć na mapę. Mapa jest <b><u>NIEZBĘDNA</u></b> do orientacji w terenie.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: Sprawdź mapę!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: Przytrzymaj [map] i patrz na nią, aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: Oto W.Z.K. Chwyć go za uchwyt.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: Pochodź trochę z W.Z.K.!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: Złap W.Z.K. za uchwyt za pomocą [grab] i pochodź z nim trochę, aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: Wypełniaj W.Z.K.-i wartościowymi przedmiotami. W.Z.K.-i są <b><u>KLUCZOWE</u></b>, jeśli chcesz zabrać więcej rzeczy.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: Wypełnij W.Z.K. wartościowymi przedmiotami!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: Umieść trzy przedmioty w W.Z.K.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: Aktywuj i zapełnij <b><u>PUNKTY EKSTRAKCJI</u></b> wartościowymi przedmiotami.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: Dokonaj ekstrakcji wartościowych przedmiotów!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: CZEŚĆ! ZAPEŁNIJ <b><u>PUNKT EKSTRAKCJI</u></b> WARTOŚCIOWYMI PRZEDMIOTAMI!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: Wejdź do <b><u>CIĘŻARÓWKI</u></b> i prześlij wiadomość do szefa, aby opuścić poziom.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: Wejdź do ciężarówki i wyślij wiadomość!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: Wejdź do ciężarówki, chwyć i przytrzymaj obszar z wiadomościami na wyświetlaczu ciężarówki za pomocą [grab], aby wysłać wiadomość!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: Podziel się zdrowiem z innymi graczami, chwytając ich za szyję!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: Przywracaj do życia innych graczy przez ekstrakcję ich głów!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: Kupuj <b><u>KRYSZTAŁY ENERGII</u></b> do <b><u>STACJI ŁADOWANIA</u></b>, aby naładować i naprawić swój sprzęt!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: Tylko jeden <b><u>PUNKT EKSTRAKCJI</u></b> może być aktywny na raz. Znajdziesz go na mapie!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: Wciśnij [chat], aby otworzyć okno czatu! Ubaw po pachy!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: Czas wracać, ciężarówka cię uleczy i przywróci do życia graczy, których głowy przyniesiesz!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: Ten poziom ma kilka <b><u>PUNKTÓW EKSTRAKCJI</u></b>. Aby opuścić poziom, musisz wypełnić je wszystkie!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: Oto <b><u>SKLEP</u></b>, dokonuj ekstrakcji przedmiotów, aby robić zakupy. Tutaj nikomu nie dzieje się krzywda!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: Użyj [expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6], aby wyrazić swoje emocje. Możesz też je mieszać!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: Chwytanie potwora od teraz będzie powodować przeciążenie. Jeśli pasek się zapełni, otrzymasz obrażenia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: Większa liczba osób zmniejszy efekt przeciążenia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: Gdy zginiesz, twoja głowa się ładuje, użyj tego ładunku, aby na krótką chwilę przejąć nad nią kontrolę.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: Podczas kontrolowania swojej głowy przytrzymaj [jump], aby skoczyć. Przytrzymaj, aby skoczyć wyżej, ale zużyć więcej energii.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: POGŁASZCZ PIESKA!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: Zapełnij <b><u>PUNKTY EKSTRAKCJI</u></b> wartościowymi przedmiotami.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: Oto <b><u>KOSMETYCZKA</u></b>, dostarcz ją do punktu ekstrakcji, aby otrzymać nagrodę.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: Jeśli zostanie uszkodzona, możesz ją <b><u>NAPRAWIĆ</u></b>, poświęcając własne zdrowie.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: Wrzuć <b><u>ŻETON PODATKOWY</u></b> do automatu, aby odebrać nagrodę.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: Wciśnij [interact], aby wrzucić żeton podatkowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: Działko W.Z.K.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: Laser W.Z.K.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: 'Tryb: Silny'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: 'Tryb: Słaby'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: W.Z.K.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: W.Z.K. kieszonkowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: Dron ładujący
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: Dron piórkowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: Dron niezniszczalności
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: Dron turlania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: Dron nieważkości
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: Kacze wiadro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: Detektor punktów ekstrakcji
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: Granaty sklejone taśmą
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: Granat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: Ludzki granat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: Granat wstrząsowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: Granat ogłuszający
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: Pistolet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: Blaster fotonowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: Pistolet pulsacyjny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: Strzelba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: Elektrokusza
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: Pistolet usypiający
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: Duża apteczka (100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: Średnia apteczka (50)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: Mała apteczka (25)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: Dmuchawa do liści
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: Kij bejsbolowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: Patelnia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: Dmuchany młotek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: Młot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: Paralizator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: Miecz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: Mina wybuchowa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: Mina uderzeniowa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: Elektropułapka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: Kula nieważkości
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: Most fazowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: Kryształ energii
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: Defibryloziom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: Gumowa kaczka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: Kostur turlania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: Kostur próżni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: Kostur nieważkości
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: Ulepszenie baterii martwej głowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: Ulepszenie licznika graczy na mapie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: Ulepszenie odpoczynku podczas kucania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: Ulepszenie wytrzymałości
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: Ulepszenie dodatkowego skoku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: Ulepszenie zasięgu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: Ulepszenie siły
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: Ulepszenie zdrowia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: Ulepszenie szybkości biegu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: Ulepszenie skulonej wspinaczki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: Ulepszenie skulonego wyskoku
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: Ulepszenie skulonych skrzydeł
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: Detektor wartościowych przedmiotów
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: Zbieracz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: Zwiadowca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: Krótkofalówka semibota
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: Krótkofalówki semibota
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: Poziom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: Ulepszenia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: Odpoczynek podczas kucania
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: Bateria martwej głowy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: Dodatkowy skok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: Zdrowie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: Skulony wyskok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: Licznik graczy na mapie
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: Zasięg
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: Szybkość biegu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: Wytrzymałość
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: Siła
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: Skulona wspinaczka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: Skulone skrzydła
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: Zwierzę
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: Bomber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: Klaun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: Solenizant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: Ekipa sprzątająca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: Muszka
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: Podglądacz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: Drapieżnik alfa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: Elsa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: Mentalista
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: Gnom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: Głowacki
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: Głowołapacz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: Sercościsk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: Cichociemny
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: Łowczy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: Brziidal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: Szata
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: Żniwiarz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: Zjawa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: Plujek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: Brnący
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: Gambit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: Dziecko cienia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: Kleszcz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: Bella
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: Szef kuchni
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: Wyjec
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: Bachor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: Kucyk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567563980800
+    m_Localized: Król przegranych!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: Sami frajerzy!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: Ostatni frajer na polu bitwy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: Koniec gry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 'Zepsuci:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: 'Czat:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: Wciśnij [interact]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: Brak sygnału
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: Lista zakupów
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: Pusta
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: Użyj [pushPull] oraz celowania [aim], aby zmienić dystans od trzymanego przedmiotu.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: Podczas trzymania przedmiotu za pomocą [grab] przytrzymaj [pushPull], aby zmieniać dystans za pomocą [aim], aż wypełni się pasek postępu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: Ludzki pistolet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: Kula ładowania
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324462
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83d3dfa33e5cb3a6119d9ea1e7d4d714, type: 3}
+  m_Name: Level Ambience - Museum Elevator Shaft
+  m_EditorClassIdentifier:
+  loopClip: {fileID: 8300000, guid: d4f5e5d1731c1914ea740cb5c625249c, type: 3}
+  loopVolume: 0.451
+  breakers:
+  - name: AMBIENCE BREAKER MUSEUM ELEVATOR SHAFT01
+    sound: {fileID: 8300000, guid: 82d02524dfdec964eb759bc641bb42b8, type: 3}
+    volume: 0.5
+  - name: AMBIENCE BREAKER MUSEUM ELEVATOR SHAFT02
+    sound: {fileID: 8300000, guid: effec3576308c75409705650b0403096, type: 3}
+    volume: 0.5
+  - name: AMBIENCE BREAKER MUSEUM ELEVATOR SHAFT03
+    sound: {fileID: 8300000, guid: 14fcf0b401b2fca468c35c5c3d65911e, type: 3}
+    volume: 0.5

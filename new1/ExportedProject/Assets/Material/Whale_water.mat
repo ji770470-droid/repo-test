@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Whale_water
+  m_Shader: {fileID: 4800000, guid: 1f01a8f69fb2dd94aa9845bebebf1176, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ALPHAPREMULTIPLY_ON
+  - _COLOROVERLAY_ON
+  m_LightmapFlags: 0
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2999
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Distort:
+        m_Texture: {fileID: 2800000, guid: 483fdfcf34e0e4d42a15defa81ea65a7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Tex:
+        m_Texture: {fileID: 2800000, guid: 483fdfcf34e0e4d42a15defa81ea65a7, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _BlendOp: 0
+      _BumpScale: 1
+      _CameraFadingEnabled: 0
+      _CameraFarFadeDistance: 2
+      _CameraNearFadeDistance: 1
+      _ColorMode: 3
+      _Cull: 2
+      _Cutoff: 0.5
+      _DetailNormalMapScale: 1
+      _DiscortScale: 0.05
+      _DistortStr: 0
+      _DistortionBlend: 0.5
+      _DistortionEnabled: 0
+      _DistortionStrength: 1
+      _DistortionStrengthScaled: 0
+      _DstBlend: 10
+      _EdgeWidth: 0.13
+      _EmissionEnabled: 0
+      _FlipbookMode: 0
+      _GlossMapScale: 1
+      _Glossiness: 0.5
+      _GlossyReflections: 1
+      _LightingEnabled: 0
+      _Metallic: 0
+      _Mode: 3
+      _NormalStrength: 0.83
+      _OcclusionStrength: 1
+      _OffsetX: 1
+      _OffsetY: 1
+      _Parallax: 0.02
+      _Scale: 0.05
+      _Smoothness: 0.956
+      _SmoothnessTextureChannel: 0
+      _SoftParticlesEnabled: 0
+      _SoftParticlesFarFadeDistance: 1
+      _SoftParticlesNearFadeDistance: 0
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _TilingX: 1
+      _TilingY: 1
+      _UVSec: 0
+      _ZWrite: 0
+      __dirty: 1
+    m_Colors:
+      _AlbedoColor: {r: 1, g: 1, b: 1, a: 0}
+      _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _Color1: {r: 0.6666667, g: 0.5953371, b: 0.37254903, a: 0}
+      _Color2: {r: 0.4509804, g: 0.31859872, b: 0.18823533, a: 0}
+      _ColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
+      _DistortScroll: {r: 0.0025, g: 0.005, b: 0, a: 0}
+      _EdgeColor: {r: 0.14126332, g: 0.116970696, b: 0.1470273, a: 0}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _Scroll: {r: -0.005, g: 0, b: 0, a: 0}
+      _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

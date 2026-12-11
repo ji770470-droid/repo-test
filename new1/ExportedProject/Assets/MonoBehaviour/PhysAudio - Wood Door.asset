@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 328afba7744a086ddaa619a79c16685d, type: 3}
+  m_Name: PhysAudio - Wood Door
+  m_EditorClassIdentifier:
+  impactLight:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: a2c17910fd011614194f7d6c34478bf2, type: 3}
+    - {fileID: 8300000, guid: a536d57f01579c34d9dd078d4fb0f365, type: 3}
+    - {fileID: 8300000, guid: 3cb4d084ed85abd4285f0b3aa01f0828, type: 3}
+    - {fileID: 8300000, guid: 48b396dac49a47d459a5efb2b50b51a5, type: 3}
+    Type: 3
+    Volume: 0.5
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  impactMedium:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 48b396dac49a47d459a5efb2b50b51a5, type: 3}
+    - {fileID: 8300000, guid: 3cb4d084ed85abd4285f0b3aa01f0828, type: 3}
+    - {fileID: 8300000, guid: a536d57f01579c34d9dd078d4fb0f365, type: 3}
+    - {fileID: 8300000, guid: a2c17910fd011614194f7d6c34478bf2, type: 3}
+    Type: 3
+    Volume: 0.399
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  impactHeavy:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 48b396dac49a47d459a5efb2b50b51a5, type: 3}
+    - {fileID: 8300000, guid: 3cb4d084ed85abd4285f0b3aa01f0828, type: 3}
+    - {fileID: 8300000, guid: a536d57f01579c34d9dd078d4fb0f365, type: 3}
+    - {fileID: 8300000, guid: a2c17910fd011614194f7d6c34478bf2, type: 3}
+    Type: 3
+    Volume: 0.693
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  breakLight:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: a2c17910fd011614194f7d6c34478bf2, type: 3}
+    - {fileID: 8300000, guid: a536d57f01579c34d9dd078d4fb0f365, type: 3}
+    - {fileID: 8300000, guid: 3cb4d084ed85abd4285f0b3aa01f0828, type: 3}
+    - {fileID: 8300000, guid: 48b396dac49a47d459a5efb2b50b51a5, type: 3}
+    Type: 3
+    Volume: 0.5
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  breakMedium:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: be23ea5c92204f94e860aba14b94bf59, type: 3}
+    - {fileID: 8300000, guid: a459ef95b100d114396829facaf81d99, type: 3}
+    - {fileID: 8300000, guid: b96e9d1fc1baccf42b572b6d819573c9, type: 3}
+    Type: 3
+    Volume: 0.5
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  breakHeavy:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: be23ea5c92204f94e860aba14b94bf59, type: 3}
+    - {fileID: 8300000, guid: a459ef95b100d114396829facaf81d99, type: 3}
+    - {fileID: 8300000, guid: b96e9d1fc1baccf42b572b6d819573c9, type: 3}
+    Type: 3
+    Volume: 0.5
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []
+  destroy:
+    Source: {fileID: 0}
+    Sounds:
+    - {fileID: 8300000, guid: 596cd7bb9cf8b3e409887b4fa3c553c9, type: 3}
+    - {fileID: 8300000, guid: 6ac4fe2ac57504d4480b7caefe9d13fa, type: 3}
+    - {fileID: 8300000, guid: 8a850cf3df7171d45b87186744747570, type: 3}
+    Type: 3
+    Volume: 0.5
+    VolumeRandom: 0.1
+    Pitch: 1
+    PitchRandom: 0.1
+    SpatialBlend: 1
+    Doppler: 1
+    ReverbMix: 1
+    FalloffMultiplier: 1
+    OffscreenVolume: 1
+    OffscreenFalloff: 1
+    LowPassIgnoreColliders: []
+    onLoopComplete:
+      m_PersistentCalls:
+        m_Calls: []

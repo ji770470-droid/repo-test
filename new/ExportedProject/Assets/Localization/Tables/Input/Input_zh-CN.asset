@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: Input_zh-CN
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: c69adf7ed2590d245bc2fea81168de73, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324481
+  m_TableData:
+  - m_Id: 981428330519
+    m_Localized: 小键盘{value}键
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324481
+  - m_Id: 981428330528
+    m_Localized: 鼠标{value}键
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324481
+  - m_Id: 981386387456
+    m_Localized: Esc键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981424136192
+    m_Localized: 空格键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981424136193
+    m_Localized: 回车键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981424136194
+    m_Localized: Tab键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330496
+    m_Localized: 上箭头键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330497
+    m_Localized: 下箭头键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330498
+    m_Localized: 左箭头键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330499
+    m_Localized: 右箭头键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330500
+    m_Localized: 左Shift键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330501
+    m_Localized: 右Shift键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330502
+    m_Localized: 左Alt键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330503
+    m_Localized: 右Alt键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330504
+    m_Localized: 左Ctrl键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330505
+    m_Localized: 右Ctrl键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330508
+    m_Localized: 菜单键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330509
+    m_Localized: 退格键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330510
+    m_Localized: Page Down键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330511
+    m_Localized: Page Up键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330512
+    m_Localized: Home键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330513
+    m_Localized: End键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330514
+    m_Localized: Insert键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330515
+    m_Localized: Delete键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330516
+    m_Localized: 大写锁定键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330517
+    m_Localized: Pause键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330518
+    m_Localized: 数字锁定键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330520
+    m_Localized: 小键盘Enter键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2676774395904
+    m_Localized: 媒体播放/暂停
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330521
+    m_Localized: 鼠标左键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330522
+    m_Localized: 鼠标中键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330523
+    m_Localized: 鼠标右键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330524
+    m_Localized: 鼠标前侧键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 302213200076800
+    m_Localized: 鼠标后侧键
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330526
+    m_Localized: 鼠标滚轮上下滚动
+    m_Metadata:
+      m_Items: []
+  - m_Id: 981428330527
+    m_Localized: 鼠标滚轮左右滚动
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324481
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 981428330519
+        - id: 981428330528

@@ -1,0 +1,380 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409054382c13ee7d4e9126c1b58d3c2b, type: 3}
+  m_Name: Level - Wizard
+  m_EditorClassIdentifier:
+  status: 1
+  NarrativeName: Swiftbroom Academy
+  NarrativeNameLocalized: {fileID: 11400000, guid: d05d0564c4a863143bec32ba8178e616, type: 2}
+  ModuleAmount: 8
+  PassageMaxAmount: 2
+  HasEnemies: 1
+  LoadingGraphic01:
+    prefabName: level wizard 01
+    resourcePath: Level/Wizard/Loading Graphics/level wizard 01
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic02:
+    prefabName: level wizard 02
+    resourcePath: Level/Wizard/Loading Graphics/level wizard 02
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  LoadingGraphic03:
+    prefabName: level wizard 03
+    resourcePath: Level/Wizard/Loading Graphics/level wizard 03
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ConnectObject:
+    prefabName: Wizard Door
+    resourcePath: Level/Wizard/Other/Wizard Door
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  BlockObject:
+    prefabName:
+    resourcePath:
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  StartRooms:
+  - prefabName: Start Room - Wizard - Storage Dungeon
+    resourcePath: Level/Wizard/Start Room/Start Room - Wizard - Storage Dungeon
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Wizard - Botanical
+    resourcePath: Level/Wizard/Start Room/Start Room - Wizard - Botanical
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Wizard - Small Classroom
+    resourcePath: Level/Wizard/Start Room/Start Room - Wizard - Small Classroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Wizard - Cauldron and shelf
+    resourcePath: Level/Wizard/Start Room/Start Room - Wizard - Cauldron and shelf
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Wizard - Chairs
+    resourcePath: Level/Wizard/Start Room/Start Room - Wizard - Chairs
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Wizard - Tilted Bookshelf
+    resourcePath: Level/Wizard/Start Room/Start Room - Wizard - Tilted Bookshelf
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Wizard - Welcome
+    resourcePath: Level/Wizard/Start Room/Start Room - Wizard - Welcome
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Start Room - Wizard - Entrance Hall
+    resourcePath: Level/Wizard/Start Room/Start Room - Wizard - Entrance Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesNormal1:
+  - prefabName: Module - Wizard - N - 1 - Botanical
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Botanical
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Catwalks
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Catwalks
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Cell
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Cell
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Classroom
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Classroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Cubicles
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Cubicles
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Hallway
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Hallway
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Lecture Hall
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Lecture Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Pillars
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Pillars
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Recreational
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Recreational
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 1 - Storage
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 1 - Storage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage1:
+  - prefabName: Module - Wizard - P - 1 - Dorms Small
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 1 - Dorms Small
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 1 - Dorms Small 2
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 1 - Dorms Small 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 1 - Dungeon passage
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 1 - Dungeon passage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 1 - Stair passage
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 1 - Stair passage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 1 - Storage Corridor
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 1 - Storage Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd1:
+  - prefabName: Module - Wizard - DE - 1 - Barrel closet
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 1 - Barrel closet
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 1 - Botanical
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 1 - Botanical
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 1 - Dorm
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 1 - Dorm
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 1 - Dorm with back room
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 1 - Dorm with back room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 1 - Hat Storage Break Room
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 1 - Hat Storage Break Room
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesExtraction1:
+  - prefabName: Module - Wizard - E - 1 - Broom Closet
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 1 - Broom Closet
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 1 - Corridor
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 1 - Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 1 - Dorm Extract
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 1 - Dorm Extract
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 1 - Pillars
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 1 - Pillars
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 1 - Pillars 2
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 1 - Pillars 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 1 - Wine Cellar
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 1 - Wine Cellar
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega1: []
+  ModulesNormal2:
+  - prefabName: Module - Wizard - N - 2 - Big Cauldron
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 2 - Big Cauldron
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 2 - Botanical Study
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 2 - Botanical Study
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 2 - Lobby
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 2 - Lobby
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 2 - Outside Courtyard 1
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 2 - Outside Courtyard 1
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 2 - Outside Courtyard 2
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 2 - Outside Courtyard 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 2 - Upstairs Classroom
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 2 - Upstairs Classroom
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 2 - Alchemical Study
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 2 - Alchemical Study
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage2:
+  - prefabName: Module - Wizard - P - 2 - Dining Hall
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 2 - Dining Hall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 2 - Outside 3 bushes
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 2 - Outside 3 bushes
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 2 - Outside Alley
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 2 - Outside Alley
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 2 - Outside Diagonal
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 2 - Outside Diagonal
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 2 - Stair Corridor
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 2 - Stair Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 2 - Stairs hangout hall
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 2 - Stairs hangout hall
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd2:
+  - prefabName: Module - Wizard - DE - 2 - Crate Room
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 2 - Crate Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 2 - Dorms Big
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 2 - Dorms Big
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 2 - Great Library
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 2 - Great Library
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 2 - Great Tree
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 2 - Great Tree
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 2 - Outside Garden
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 2 - Outside Garden
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction2:
+  - prefabName: Module - Wizard - E - 2 - Botanical
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 2 - Botanical
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 2 - Class Stair
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 2 - Class Stair
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 2 - Stair Room
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 2 - Stair Room
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 2 - Upstairs
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 2 - Upstairs
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega2:
+  - prefabName: Module - Wizard - M - 2 - Cursed Tree
+    resourcePath: Level/Wizard/Modules/Module - Wizard - M - 2 - Cursed Tree
+    bundle: {fileID: 0}
+    cachedFinalized: 0
+  ModulesNormal3:
+  - prefabName: Module - Wizard - N - 3 - Broken Barricade
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 3 - Broken Barricade
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 3 - Cauldron Storage
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 3 - Cauldron Storage
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 3 - Long Pit
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 3 - Long Pit
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 3 - Pits
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 3 - Pits
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - N - 3 - Pits 1
+    resourcePath: Level/Wizard/Modules/Module - Wizard - N - 3 - Pits 1
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesPassage3:
+  - prefabName: Module - Wizard - P - 3 - Deathpit Corridor
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 3 - Deathpit Corridor
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 3 - Deathpit Corridor 2
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 3 - Deathpit Corridor 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 3 - Deathpit Stairs
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 3 - Deathpit Stairs
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - P - 3 - Lava Hangout Spot
+    resourcePath: Level/Wizard/Modules/Module - Wizard - P - 3 - Lava Hangout Spot
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesDeadEnd3:
+  - prefabName: Module - Wizard - DE - 3 - Dorm hole
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 3 - Dorm hole
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 3 - Headmaster Study
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 3 - Headmaster Study
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 3 - Sludge Pits
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 3 - Sludge Pits
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - DE - 3 - Stairs into hell
+    resourcePath: Level/Wizard/Modules/Module - Wizard - DE - 3 - Stairs into hell
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesExtraction3:
+  - prefabName: Module - Wizard - E - 3 - Down Sludge
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 3 - Down Sludge
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 3 - Lava Pits
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 3 - Lava Pits
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 3 - Lava Pits 2
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 3 - Lava Pits 2
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  - prefabName: Module - Wizard - E - 3 - Sludge Pits
+    resourcePath: Level/Wizard/Modules/Module - Wizard - E - 3 - Sludge Pits
+    bundle: {fileID: 0}
+    cachedFinalized: 1
+  ModulesMega3: []
+  ModulesSpecialAmount: 0
+  ModulesSpecial: []
+  ValuablePresets:
+  - {fileID: 11400000, guid: 131fd2fb3c47e864fbc19f820db3bdf6, type: 2}
+  MusicPreset: {fileID: 11400000, guid: 2c1103c8e8826b24e95e75ae99a0ed95, type: 2}
+  ConstantMusicPreset: {fileID: 0}
+  AmbiencePresets:
+  - {fileID: 11400000, guid: cda99ab9c7695a642b5777ec6ef4be8f, type: 2}
+  - {fileID: 11400000, guid: 272fc165e3dc86e478b16ad6fd593620, type: 2}
+  FogColor: {r: 0.01223745, g: 0.03720185, b: 0.103773594, a: 1}
+  FogStartDistance: 0
+  FogEndDistance: 15
+  AmbientColor: {r: 0.18912424, g: 0.27379963, b: 0.3207547, a: 0}
+  AmbientColorAdaptation: {r: 0.26406196, g: 0.37399748, b: 0.4339623, a: 0}
+  ColorTemperature: -1.5
+  ColorFilter: {r: 0.740566, g: 1, b: 0.8963886, a: 1}
+  BloomIntensity: 10
+  BloomThreshold: 0.9
+  LensDistortionIntensity: 30
+  VignetteColor: {r: 0.11148139, g: 0, b: 0.32941177, a: 0}
+  VignetteIntensity: 0.283
+  VignetteSmoothness: 0.6
+  DiscordIcon: level_wizard

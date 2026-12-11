@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1219a2328d96adcfc2ac97a4ceb6e439, type: 3}
+  m_Name: Moon 3 - Full Moon
+  m_EditorClassIdentifier:
+  moonName: Full Moon
+  localizedMoonName: {fileID: 11400000, guid: d54efc4a934f0b744a4b4eb2dc3894ae, type: 2}
+  moonIcon: {fileID: 2800000, guid: 7cb8f6191e1fcde41aa80a1d609edbda, type: 3}
+  moonAttributes:
+  - text: Monsters now overcharge your grabber by a total increase of 25%
+    LocalizedText: {fileID: 11400000, guid: 006d14f1fad54a143826bc604f188ad3, type: 2}
+  - text: Monsters now take less damage from pits.
+    LocalizedText: {fileID: 11400000, guid: b68deb4190f35cf40b3d888a09d28649, type: 2}

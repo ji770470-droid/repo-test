@@ -1,0 +1,839 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -622809992, guid: 76ad3cbe9d98d83f7de53e0a92768023, type: 3}
+  m_Name: HUD_ar-001
+  m_EditorClassIdentifier:
+  m_LocaleId:
+    m_Code: ar-001
+  m_SharedData: {fileID: 11400000, guid: b55153d28cbd6634d8f68dac7b4590aa, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 2515126557588324463
+  m_TableData:
+  - m_Id: 26547416404832256
+    m_Localized: اضغط مطولًا للتغيير ({cost})
+    m_Metadata:
+      m_Items:
+      - rid: 2515126557588324463
+  - m_Id: 22956499448881152
+    m_Localized: '[back] للتخطي'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229311066112
+    m_Localized: نقطة الاستخراج مفعّلة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231936
+    m_Localized: اكتملت نقطة الاستخراج
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23920995436847104
+    m_Localized: الهدف
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231937
+    m_Localized: املأ نقطة الاستخراج بالأشياء الثمينة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231938
+    m_Localized: تجنب القنابل اليدوية!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231939
+    m_Localized: ابحث عن نقطة الاستخراج التالية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2984229336231940
+    m_Localized: عُد إلى الشاحنة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701263065088
+    m_Localized: اشترِ أغراضًا من المتجر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25797701284036608
+    m_Localized: استمتع بالرحلة، وأعد شحن الأغراض وجهّز عتادك!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442524647424
+    m_Localized: عمل رائع!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813248
+    m_Localized: استخدم [move] للتحرك.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813249
+    m_Localized: تحرك لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813250
+    m_Localized: استخدم [move] على جهازك حتى يمتلئ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813251
+    m_Localized: اضغط على [jump] للقفز.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813252
+    m_Localized: اقفز لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813253
+    m_Localized: اضغط على [jump] للقفز حتى يمتلئ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813254
+    m_Localized: اضغط على [crouch] للتسلل. تقل احتمالية أن يراك الوحوش.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813255
+    m_Localized: تسلل لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813256
+    m_Localized: اضغط مطولًا على [crouch] واستخدم [move] حتى يمتلئ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813257
+    m_Localized: استخدم [crouch] للتسلل تحت الأشياء والاختباء.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813258
+    m_Localized: اختبئ لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813259
+    m_Localized: اضغط مطولًا على [crouch] وامشِ تحت أحد الأغراض، وابقَ هناك حتى تملأ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813260
+    m_Localized: اضغط مطولًا على [sprint] للركض. هذا يستنزف طاقتك.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813261
+    m_Localized: اركض لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813262
+    m_Localized: اضغط مطولًا على [sprint] واستخدم [move] للركض حتى تملأ شريط التقدم! إذا نفدت الطاقة، انتظر حتى تتجدد!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813263
+    m_Localized: اركض واضغط على [tumble] للسقوط بأناقة. القفز يساعد أيضًا!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813264
+    m_Localized: اركض واقفز واسقط لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813265
+    m_Localized: اركض باستخدام [sprint]، واقفز باستخدام [jump]، واضغط على [tumble] لرمي نفسك. كرر ذلك حتى تملأ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813266
+    m_Localized: أمسك الأشياء باستخدام [grab].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813267
+    m_Localized: احمل ذلك الشيء لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813268
+    m_Localized: اضغط مطولًا على [grab] عند أحد الأشياء حتى تملأ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813269
+    m_Localized: استخدم [pushAndPull] لتغيير مسافة الأشياء الممسوكة.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813270
+    m_Localized: غيّر مسافة العنصر الممسوك!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813271
+    m_Localized: اضغط مطولًا على [grab] عند أحد الأشياء واستخدم [pushAndPull] لتغيير مسافة الشيء الذي أمسكت به!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813272
+    m_Localized: أدر الأشياء الممسوكة باستخدام [grab2].
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813273
+    m_Localized: أدر الأشياء لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813274
+    m_Localized: في أثناء الإمساك بشيء باستخدام [grab]، اضغط مطولًا على [grab2] وحرّك هدفك لتدويره. استمر بالتدوير حتى تملأ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813275
+    m_Localized: أمسك بالعناصر واضغط على [interact] لتبديل حالتها.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813276
+    m_Localized: بدّل بين تشغيل ذلك الشيء وإيقافه!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813277
+    m_Localized: أمسك الكرة باستخدام [grab] وبدّل بين تشغيلها وإيقافها باستخدام [interact] حتى تملأ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813278
+    m_Localized: أمسك أحد العناصر واستخدم [inventory1]/[inventory2]/[inventory3] لوضعه في مخزونك.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813279
+    m_Localized: املأ مخزونك بالكامل!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813280
+    m_Localized: في أثناء الإمساك بعنصر باستخدام [grab]، اضغط على [inventory1]/[inventory2]/[inventory3]. املأ جميع الخانات في مخزونك لإكمال شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813281
+    m_Localized: استخدم [inventory1]/[inventory2]/[inventory3] لإخراج العناصر من مخزونك.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813282
+    m_Localized: أفرغ مخزونك بالكامل!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813283
+    m_Localized: استخدم [inventory1]/[inventory2]/[inventory3] وأفرغ جميع الخانات لملء شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813284
+    m_Localized: استخدم [map] لعرض الخريطة. الخريطة <b><u>مهمة جدًا</u></b> للتنقل.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442549813285
+    m_Localized: تفقد الخريطة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201856
+    m_Localized: اضغط مطولًا على [map] وشاهدها حتى تملأ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201857
+    m_Localized: هذه عربة. أمسكها من المقبض.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201858
+    m_Localized: تجوّل قليلاً وأنت تمسك بالعربة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201859
+    m_Localized: أمسك العربة من المقبض باستخدام [grab] وتجوّل بها حتى تملأ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201860
+    m_Localized: املأ العربات بالأشياء الثمينة. العربات <b><u>مهمة جدًا</u></b> لحمل مزيد من الأغراض.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201861
+    m_Localized: املأ العربة بالأشياء الثمينة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201862
+    m_Localized: ضع ثلاثة عناصر في العربة.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201863
+    m_Localized: فعّل <b><u>نقاط الاستخراج</u></b> وامْلأها بالأشياء الثمينة.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201864
+    m_Localized: استخرج الأشياء الثمينة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201865
+    m_Localized: مرحبًا! املأ <b><u>نقطة الاستخراج</u></b> بالأشياء الثمينة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201866
+    m_Localized: ادخل إلى <b><u>الشاحنة</u></b> وأرسل رسالة إلى رئيسك لمغادرة المستوى.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201867
+    m_Localized: ادخل إلى الشاحنة وأرسل رسالة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201868
+    m_Localized: ادخل إلى الشاحنة، وأمسك منطقة الرسالة في شاشة الشاحنة واضغط مطولًا عليها باستخدام [grab] لإرسال رسالة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201869
+    m_Localized: شارك صحتك مع اللاعبين الآخرين بإمساك أعناقهم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201870
+    m_Localized: أعد إحياء اللاعبين الآخرين باستخراج رؤوسهم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201871
+    m_Localized: اشترِ <b><u>بلورات الطاقة</u></b> من أجل <b><u>محطة الشحن</u></b> لإعادة شحن عتادك وإصلاحه!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201872
+    m_Localized: لا يمكن تفعيل إلا <b><u>نقطة استخراج</u></b> واحدة في كل مرة. ابحث عن النقطة الحالية باستخدام خريطتك!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201873
+    m_Localized: اضغط على [chat] لفتح الدردشة! الأمر ممتع!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201874
+    m_Localized: حان وقت المغادرة، الشاحنة تشفيك وتُحيي اللاعبين الذين تحمل رؤوسهم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201875
+    m_Localized: يحتوي هذا المستوى على عدة <b><u>نقاط استخراج</u></b>، يجب عليك إتمامها جميعًا للمغادرة!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201876
+    m_Localized: هذا <b><u>المتجر</u></b>. استخرج الأشياء لشرائها. لا يدوم أي ضرر هنا!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201877
+    m_Localized: استخدم [expression1]/[expression2]/[expression3]/[expression4]/[expression5]/[expression6] لأداء تعبيرات. يمكنك حتى مزجها!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201878
+    m_Localized: سيؤدي الآن إمساك أحد الوحوش إلى تراكم الشحن الزائد، وعند امتلائه ستُصعق.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201879
+    m_Localized: يخفف إمساك عدة أشخاص بالوحش تأثير الشحن الزائد.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201880
+    m_Localized: يُشحن رأسك في أثناء موتك. استخدم تلك الشحنة للتحكم برأسك لفترة وجيزة.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201881
+    m_Localized: أثناء التحكم برأسك، اضغط مطولًا على [jump] للقفز. الضغط المطوّل يجعلك تقفز أعلى مقابل تكلفة أكبر.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18554442558201882
+    m_Localized: داعب الكلب!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23598574554132480
+    m_Localized: املأ <b><u>نقاط الاستخراج</u></b> بالأشياء الثمينة.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344067186688
+    m_Localized: هذا <b><u>صندوق عناصر تجميلية</u></b>، استخرجه للحصول على مكافأة.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23609344088158208
+    m_Localized: إذا تضرر، يمكنك <b><u>شفاؤه</u></b> باستخدام صحتك الخاصة.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23623549780570112
+    m_Localized: أدخل <b><u>عملات الضرائب</u></b> في آلة المتجر للحصول على مكافآتك.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25822090339713024
+    m_Localized: اضغط على [interact] لإدخال عملة الضرائب
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195824295936
+    m_Localized: مدفع العربة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461760
+    m_Localized: ليزر العربة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141892837376
+    m_Localized: 'الوضع: قوي'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 30522141918003200
+    m_Localized: 'الوضع: ضعيف'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461761
+    m_Localized: العربة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461762
+    m_Localized: العربة الصغيرة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461763
+    m_Localized: درون الشحن
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461764
+    m_Localized: درون الريشة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461766
+    m_Localized: الدرون المنيع
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461767
+    m_Localized: درون الدحرجة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461768
+    m_Localized: درون انعدام الجاذبية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461769
+    m_Localized: دلو البطة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461770
+    m_Localized: متتبع نقاط الاستخراج
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461771
+    m_Localized: قنابل ملفوفة بشريط لاصق
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461772
+    m_Localized: قنبلة يدوية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461773
+    m_Localized: قنبلة بشرية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461774
+    m_Localized: قنبلة الموجة الصادمة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461775
+    m_Localized: قنبلة الصعق
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461776
+    m_Localized: مسدس
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461777
+    m_Localized: مدفع الفوتونات
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461778
+    m_Localized: مسدس النبضات
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461779
+    m_Localized: بندقية صيد
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461780
+    m_Localized: نشاب صاعق
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461781
+    m_Localized: مسدس التخدير
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461782
+    m_Localized: علبة إسعافات كبيرة (100)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461783
+    m_Localized: علبة إسعافات متوسطة (50)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461784
+    m_Localized: علبة إسعافات صغيرة (25)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461785
+    m_Localized: منفاخ الأوراق
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461786
+    m_Localized: مضرب بيسبول
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461787
+    m_Localized: مقلاة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461788
+    m_Localized: مطرقة قابلة للنفخ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461789
+    m_Localized: مطرقة ثقيلة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461790
+    m_Localized: صاعق كهربائي
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461791
+    m_Localized: سيف
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461792
+    m_Localized: لغم متفجر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461793
+    m_Localized: لغم الموجة الصادمة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461794
+    m_Localized: مصيدة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461801
+    m_Localized: كرة انعدام الجاذبية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461802
+    m_Localized: جسر متنقل
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461803
+    m_Localized: بلورة الطاقة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461804
+    m_Localized: مزيل الرجفان
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461805
+    m_Localized: بطة مطاطية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461806
+    m_Localized: عصا الدحرجة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461807
+    m_Localized: عصا الدوامة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461808
+    m_Localized: عصا انعدام الجاذبية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461809
+    m_Localized: ترقية بطارية رأس الموت
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461810
+    m_Localized: ترقية عدد اللاعبين على الخريطة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461811
+    m_Localized: ترقية راحة القرفصاء
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461812
+    m_Localized: ترقية التحمل
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461813
+    m_Localized: ترقية القفزة الإضافية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461814
+    m_Localized: ترقية المدى
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461815
+    m_Localized: ترقية القوة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461816
+    m_Localized: ترقية الصحة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461817
+    m_Localized: ترقية سرعة الركض
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461818
+    m_Localized: ترقية التسلق أثناء التقلص
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461819
+    m_Localized: ترقية قفزة التقلص
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461820
+    m_Localized: ترقية أجنحة التقلص
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461821
+    m_Localized: متتبع الأشياء الثمينة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461822
+    m_Localized: الناقلة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461823
+    m_Localized: المستطلعة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461824
+    m_Localized: جهاز اتصال لاسلكي
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26094195849461825
+    m_Localized: أجهزة الاتصال اللاسلكية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26109748462911488
+    m_Localized: المستوى
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26108414590353408
+    m_Localized: الترقيات
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386432
+    m_Localized: راحة القرفصاء
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386433
+    m_Localized: بطارية رأس الموت
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386434
+    m_Localized: قفزة إضافية
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386435
+    m_Localized: الصحة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386436
+    m_Localized: قفزة التقلص
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386437
+    m_Localized: عدد اللاعبين على الخريطة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386438
+    m_Localized: المدى
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386439
+    m_Localized: سرعة الركض
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386440
+    m_Localized: التحمل
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386441
+    m_Localized: القوة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386442
+    m_Localized: تسلق أثناء التقلص
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26173625242386443
+    m_Localized: أجنحة التقلص
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244123594752
+    m_Localized: حيوان
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760576
+    m_Localized: المتفجر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760577
+    m_Localized: المهرج
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760578
+    m_Localized: صبي عيد الميلاد
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760579
+    m_Localized: طاقم التنظيف
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760580
+    m_Localized: ربطة العنق
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760581
+    m_Localized: المتلصص
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760582
+    m_Localized: المفترس الأعلى
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760583
+    m_Localized: إلسا
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244148760584
+    m_Localized: الساحر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954880
+    m_Localized: القزم
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954881
+    m_Localized: الرأس
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954882
+    m_Localized: خاطف الرؤوس
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954883
+    m_Localized: القلب المخادع
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954884
+    m_Localized: الخفي
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954885
+    m_Localized: الصياد
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954886
+    m_Localized: الجاحظ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954887
+    m_Localized: ذو العباءة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954888
+    m_Localized: الحاصد
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954889
+    m_Localized: ذات الرداء الأسود
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954890
+    m_Localized: الباصق
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954891
+    m_Localized: المدرع
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954892
+    m_Localized: عجلة الحظ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954893
+    m_Localized: طفل الظل
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954894
+    m_Localized: الطفيلي
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954895
+    m_Localized: بيلا
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954896
+    m_Localized: الطاهي
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954897
+    m_Localized: العنكبوت الصارخ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26516244152954898
+    m_Localized: الرضيع
+    m_Metadata:
+      m_Items: []
+  - m_Id: 56998176310747136
+    m_Localized: المهر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567563980800
+    m_Localized: ملك الخاسرين!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175104
+    m_Localized: الجميع خاسرون!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175105
+    m_Localized: آخر خاسر صامد
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26602567568175106
+    m_Localized: انتهت اللعبة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 26610272068415488
+    m_Localized: 'المحطّمون:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37110069994258432
+    m_Localized: 'الدردشة:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 37111979069472768
+    m_Localized: اضغط على [interact]
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086219382784
+    m_Localized: لا إشارة
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509706196234240
+    m_Localized: قائمة التسوق
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59509086252937217
+    m_Localized: فارغ
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915759992832
+    m_Localized: استخدم [pushPull] وصوّب باستخدام [aim] لتغيير مسافة الأشياء الملتَقطة.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84133915806130176
+    m_Localized: في أثناء التقاط شيء باستخدام [grab]، اضغط مطولًا على [pushPull] لتغيير المسافة باستخدام [aim] حتى تملأ شريط التقدم!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128640
+    m_Localized: مسدس البشر
+    m_Metadata:
+      m_Items: []
+  - m_Id: 87698885110128641
+    m_Localized: كرة الشحن
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2515126557588324463
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries:
+        m_SharedEntries:
+        - id: 26547416404832256
